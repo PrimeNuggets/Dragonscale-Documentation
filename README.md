@@ -18,11 +18,11 @@ Requires Python 3.10 or newer. From this folder:
 python scripts/export_all.py --game-root "C:/path/to/Pokemon-Dragonscale"
 ```
 
-On Windows, you can also run `export_all.cmd --game-root "C:/path/to/Pokemon-Dragonscale"`.
+On Windows, open `Export Commands` and double-click `export_all.cmd`. The first run asks for the full Essentials game folder path (the folder containing `PBS` and `Graphics`) and saves it to `export-settings.json` in the site root. Later exports reuse it without asking. If the saved folder moves or becomes unavailable, Export All asks for a replacement. You can also pass `--game-root` to replace the saved path. All individual export commands reuse the same saved setting.
 
 This refreshes the seven generated data files and copies the graphics referenced by the site. It preserves manually maintained `data/trainer-blueprint-exports.js`. Graphics are merged; obsolete files are not deleted automatically.
 
-Each `export_*_data.py` script and Windows `.cmd` launcher also accepts `--game-root`. Use `--site-root` to write into another site folder. Individual exporters accept `--output`, relative to the destination site (for example `data/pokemon-data.js`). Input paths are relative to the game root. While this folder is inside the original game, exporters can infer that game root; after moving it, pass `--game-root` explicitly.
+Each `export_*_data.py` script and Windows `.cmd` launcher also accepts `--game-root`. Use `--site-root` to write into another site folder. Individual exporters accept `--output`, relative to the destination site (for example `data/pokemon-data.js`). Input paths are relative to the game root. Run Export All once to configure the source game folder, or pass `--game-root` explicitly.
 
 To refresh only graphics:
 

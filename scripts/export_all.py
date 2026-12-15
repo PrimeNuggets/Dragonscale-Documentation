@@ -11,7 +11,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     add_export_paths(parser, site_root)
     args = parser.parse_args()
-    game_root = resolve_game_root(parser, args.game_root, site_root)
+    game_root = resolve_game_root(parser, args.game_root, site_root, prompt=True)
     scripts = Path(__file__).resolve().parent
     for script in sorted(scripts.glob('export_*_data.py')) + [scripts / 'sync_assets.py']:
         subprocess.run([sys.executable, str(script), '--game-root', str(game_root),
