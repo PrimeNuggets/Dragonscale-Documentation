@@ -1,6 +1,6 @@
 window.dragonscaleData = window.dragonscaleData || {};
 window.dragonscaleData.pokemonIndex = {
-  "generatedAtUtc": "2026-12-15T04:55:57Z",
+  "generatedAtUtc": "2026-12-15T18:46:04Z",
   "sourceFiles": [
     "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/pokemon.txt",
     "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/pokemon_base_Gen_9_Pack.txt",
@@ -51961,8 +51961,8 @@ window.dragonscaleData.pokemonIndex = {
             "EVs": "SPECIAL_ATTACK,3",
             "CatchRate": "3",
             "Happiness": "100",
-            "Abilities": "FLAMEBODY",
-            "HiddenAbilities": "MOLTENSPLASH",
+            "Abilities": "VOLCANICCORE",
+            "HiddenAbilities": "VOLCANICCORE",
             "Moves": "1,FIRESPIN,1,LEER,6,METALCLAW,12,ANCIENTPOWER,18,FIREFANG,24,SCARYFACE,30,IRONHEAD,36,CRUNCH,42,LAVAPLUME,48,METALSOUND,54,EARTHPOWER,60,HEATWAVE,66,STONEEDGE,72,MAGMASTORM",
             "TutorMoves": "TERABLAST,ANCIENTPOWER,ATTRACT,BODYPRESS,BODYSLAM,BUGBITE,BULLDOZE,BURNINGJEALOUSY,CAPTIVATE,CONFIDE,CRUNCH,DARKPULSE,DIG,DOUBLETEAM,DRAGONPULSE,EARTHPOWER,EARTHQUAKE,ENDURE,EXPLOSION,FACADE,FIREBLAST,FIREFANG,FIRESPIN,FLAMECHARGE,FLAMETHROWER,FLASHCANNON,FRUSTRATION,GIGAIMPACT,HEADBUTT,HEATCRASH,HEATWAVE,HEAVYSLAM,HIDDENPOWER,HYPERBEAM,INCINERATE,IRONDEFENSE,IRONHEAD,MIMIC,MUDSLAP,NATURALGIFT,NATUREPOWER,OVERHEAT,PAYBACK,PROTECT,REST,RETURN,ROAR,ROCKCLIMB,ROCKSLIDE,ROCKSMASH,ROCKTOMB,ROUND,SCARYFACE,SCORCHINGSANDS,SECRETPOWER,SELFDESTRUCT,SLEEPTALK,SNORE,SOLARBEAM,STEALTHROCK,STEELBEAM,STEELROLLER,STOMPINGTANTRUM,STONEEDGE,STRENGTH,SUBSTITUTE,SUNNYDAY,SWAGGER,TAUNT,TORMENT,UPROAR,WILLOWISP,POUNCE,SEARINGSHOT",
             "EggMoves": "MATCHAGOTCHA,RECOVER,EXCALIBUR,TORCHSONG",
@@ -51976,15 +51976,15 @@ window.dragonscaleData.pokemonIndex = {
             "Pokedex": "It dwells in volcanic caves. It digs in with its cross-shaped feet to crawl on ceilings and walls.",
             "Generation": "9",
             "Flags": "Legendary,FormPopulation_3",
-            "Innates": "FLAMEABSORB,EARTHEATER,FUELLEDBLAZE",
+            "Innates": "VOLCANICROAR,EARTHEATER,VOLCANICOVERDRIVE",
             "FormName": "Mega Heatran",
             "MegaStone": "HEATRANITE"
           },
           "innateSets": {
             "1": [
-              "FLAMEABSORB",
+              "VOLCANICROAR",
               "EARTHEATER",
-              "FUELLEDBLAZE"
+              "VOLCANICOVERDRIVE"
             ]
           },
           "sourceFiles": [
@@ -52668,6 +52668,11 @@ window.dragonscaleData.pokemonIndex = {
               "POISONABSORB",
               "GRASSYSURGE",
               "HEALER"
+            ],
+            "2": [
+              "POISONABSORB",
+              "GRASSYSURGE",
+              "GRASSPELT"
             ]
           },
           "sourceFiles": [
@@ -52714,6 +52719,11 @@ window.dragonscaleData.pokemonIndex = {
           "innateSets": {
             "1": [
               "SKYFORCE",
+              "GRASSYSURGE",
+              "WINDRIDER"
+            ],
+            "2": [
+              "ASSISTEDWINDS",
               "GRASSYSURGE",
               "WINDRIDER"
             ]
@@ -107165,7 +107175,7 @@ window.dragonscaleData.pokemonIndex = {
         "Pokedex": "The grudge of a person punished for writing the king\u2019s evil deeds upon wooden tablets has clad itself in dead leaves to become a Pok\u00e9mon.",
         "Generation": "9",
         "Flags": "Legendary,FormPopulation_1",
-        "Innates": "VESSELOFRUIN,SAPSIPPER"
+        "Innates": "GRASSPELT,VESSELOFRUIN,SAPSIPPER"
       },
       "forms": [
         {
@@ -107196,10 +107206,11 @@ window.dragonscaleData.pokemonIndex = {
             "Pokedex": "The grudge of a person punished for writing the king\u2019s evil deeds upon wooden tablets has clad itself in dead leaves to become a Pok\u00e9mon.",
             "Generation": "9",
             "Flags": "Legendary,FormPopulation_1",
-            "Innates": "VESSELOFRUIN,SAPSIPPER"
+            "Innates": "GRASSPELT,VESSELOFRUIN,SAPSIPPER"
           },
           "innateSets": {
             "1": [
+              "GRASSPELT",
               "VESSELOFRUIN",
               "SAPSIPPER"
             ]

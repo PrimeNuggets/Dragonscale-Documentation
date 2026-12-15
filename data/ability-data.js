@@ -1,13 +1,13 @@
 window.dragonscaleData = window.dragonscaleData || {};
 window.dragonscaleData.abilityIndex = {
-  "generatedAtUtc": "2026-12-15T04:55:56Z",
+  "generatedAtUtc": "2026-12-15T18:46:03Z",
   "sourceFiles": [
     "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/abilities.txt",
     "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/abilities_Gen_9_Pack.txt",
     "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/abilities_MAG.txt",
     "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/abilities_dragonscale.txt"
   ],
-  "abilityCount": 434,
+  "abilityCount": 435,
   "abilitiesByAbilityId": {
     "ABSOLUTEZERO": 0,
     "ABYSSALDOWNPOUR": 1,
@@ -420,29 +420,30 @@ window.dragonscaleData.abilityIndex = {
     "VESSELOFRUIN": 408,
     "VICTORYSTAR": 409,
     "VITALSPIRIT": 410,
-    "VOLCANICOVERDRIVE": 411,
-    "VOLCANICROAR": 412,
-    "VOLTABSORB": 413,
-    "WANDERINGSPIRIT": 414,
-    "WARRIORDANCER": 415,
-    "WATERABSORB": 416,
-    "WATERBUBBLE": 417,
-    "WATERCOMPACTION": 418,
-    "WATERVEIL": 419,
-    "WEAKARMOR": 420,
-    "WELLBAKEDBODY": 421,
-    "WHIRLPOOLOFJUSTICE": 422,
-    "WHIRLWINDOFJUSTICE": 423,
-    "WHITESMOKE": 424,
-    "WIMPOUT": 425,
-    "WINDPOWER": 426,
-    "WINDRIDER": 427,
-    "WISHMAKER": 428,
-    "WONDERGUARD": 429,
-    "WONDERSKIN": 430,
-    "WONDEROUSWATERS": 431,
-    "ZENMODE": 432,
-    "ZEROTOHERO": 433
+    "VOLCANICCORE": 411,
+    "VOLCANICOVERDRIVE": 412,
+    "VOLCANICROAR": 413,
+    "VOLTABSORB": 414,
+    "WANDERINGSPIRIT": 415,
+    "WARRIORDANCER": 416,
+    "WATERABSORB": 417,
+    "WATERBUBBLE": 418,
+    "WATERCOMPACTION": 419,
+    "WATERVEIL": 420,
+    "WEAKARMOR": 421,
+    "WELLBAKEDBODY": 422,
+    "WHIRLPOOLOFJUSTICE": 423,
+    "WHIRLWINDOFJUSTICE": 424,
+    "WHITESMOKE": 425,
+    "WIMPOUT": 426,
+    "WINDPOWER": 427,
+    "WINDRIDER": 428,
+    "WISHMAKER": 429,
+    "WONDERGUARD": 430,
+    "WONDERSKIN": 431,
+    "WONDEROUSWATERS": 432,
+    "ZENMODE": 433,
+    "ZEROTOHERO": 434
   },
   "abilities": [
     {
@@ -2947,7 +2948,7 @@ window.dragonscaleData.abilityIndex = {
       ],
       "fields": {
         "Name": "Grass Pelt",
-        "Description": "Boosts the Defense stat on Grassy Terrain."
+        "Description": "Boosts the Pok\u00e9mon's Defense stat by 50% on Grassy Terrain."
       },
       "flags": [],
       "meta": {
@@ -7357,7 +7358,7 @@ window.dragonscaleData.abilityIndex = {
       ],
       "fields": {
         "Name": "Thick Fat",
-        "Description": "Ups resistance to Fire- and Ice-type moves."
+        "Description": "Halves the damage the Pok\u00e9mon takes from Fire- and Ice-type moves."
       },
       "flags": [],
       "meta": {
@@ -7893,6 +7894,27 @@ window.dragonscaleData.abilityIndex = {
     },
     {
       "index": 411,
+      "abilityId": "VOLCANICCORE",
+      "name": "Volcanic Core",
+      "sourceFiles": [
+        "abilities_dragonscale.txt"
+      ],
+      "fields": {
+        "Name": "Volcanic Core",
+        "Description": "The Pok\u00e9mon intensifies sunlight upon entering battle. Water-type moves are further weakened by 50% in sunlight, and its Ground-type moves also deal Fire-type effectiveness.",
+        "Flags": "FasterEggHatching"
+      },
+      "flags": [
+        "FasterEggHatching"
+      ],
+      "meta": {
+        "sourceLabels": [
+          "Dragonscale"
+        ]
+      }
+    },
+    {
+      "index": 412,
       "abilityId": "VOLCANICOVERDRIVE",
       "name": "Volcanic Overdrive",
       "sourceFiles": [
@@ -7913,7 +7935,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 412,
+      "index": 413,
       "abilityId": "VOLCANICROAR",
       "name": "Volcanic Roar",
       "sourceFiles": [
@@ -7931,7 +7953,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 413,
+      "index": 414,
       "abilityId": "VOLTABSORB",
       "name": "Volt Absorb",
       "sourceFiles": [
@@ -7949,7 +7971,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 414,
+      "index": 415,
       "abilityId": "WANDERINGSPIRIT",
       "name": "Wandering Spirit",
       "sourceFiles": [
@@ -7967,7 +7989,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 415,
+      "index": 416,
       "abilityId": "WARRIORDANCER",
       "name": "Warrior Dancer",
       "sourceFiles": [
@@ -7985,7 +8007,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 416,
+      "index": 417,
       "abilityId": "WATERABSORB",
       "name": "Water Absorb",
       "sourceFiles": [
@@ -8003,7 +8025,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 417,
+      "index": 418,
       "abilityId": "WATERBUBBLE",
       "name": "Water Bubble",
       "sourceFiles": [
@@ -8021,7 +8043,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 418,
+      "index": 419,
       "abilityId": "WATERCOMPACTION",
       "name": "Water Compaction",
       "sourceFiles": [
@@ -8039,7 +8061,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 419,
+      "index": 420,
       "abilityId": "WATERVEIL",
       "name": "Water Veil",
       "sourceFiles": [
@@ -8057,7 +8079,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 420,
+      "index": 421,
       "abilityId": "WEAKARMOR",
       "name": "Weak Armor",
       "sourceFiles": [
@@ -8075,7 +8097,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 421,
+      "index": 422,
       "abilityId": "WELLBAKEDBODY",
       "name": "Well-Baked Body",
       "sourceFiles": [
@@ -8093,7 +8115,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 422,
+      "index": 423,
       "abilityId": "WHIRLPOOLOFJUSTICE",
       "name": "Whirlpool of Justice",
       "sourceFiles": [
@@ -8111,7 +8133,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 423,
+      "index": 424,
       "abilityId": "WHIRLWINDOFJUSTICE",
       "name": "Whirlwind of Justice",
       "sourceFiles": [
@@ -8129,7 +8151,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 424,
+      "index": 425,
       "abilityId": "WHITESMOKE",
       "name": "White Smoke",
       "sourceFiles": [
@@ -8147,7 +8169,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 425,
+      "index": 426,
       "abilityId": "WIMPOUT",
       "name": "Wimp Out",
       "sourceFiles": [
@@ -8165,7 +8187,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 426,
+      "index": 427,
       "abilityId": "WINDPOWER",
       "name": "Wind Power",
       "sourceFiles": [
@@ -8183,7 +8205,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 427,
+      "index": 428,
       "abilityId": "WINDRIDER",
       "name": "Wind Rider",
       "sourceFiles": [
@@ -8201,7 +8223,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 428,
+      "index": 429,
       "abilityId": "WISHMAKER",
       "name": "Wish Maker",
       "sourceFiles": [
@@ -8219,7 +8241,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 429,
+      "index": 430,
       "abilityId": "WONDERGUARD",
       "name": "Wonder Guard",
       "sourceFiles": [
@@ -8237,7 +8259,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 430,
+      "index": 431,
       "abilityId": "WONDERSKIN",
       "name": "Wonder Skin",
       "sourceFiles": [
@@ -8255,7 +8277,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 431,
+      "index": 432,
       "abilityId": "WONDEROUSWATERS",
       "name": "Wonderous Waters",
       "sourceFiles": [
@@ -8273,7 +8295,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 432,
+      "index": 433,
       "abilityId": "ZENMODE",
       "name": "Zen Mode",
       "sourceFiles": [
@@ -8291,7 +8313,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 433,
+      "index": 434,
       "abilityId": "ZEROTOHERO",
       "name": "Zero to Hero",
       "sourceFiles": [
