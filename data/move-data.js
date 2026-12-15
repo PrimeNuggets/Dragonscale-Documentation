@@ -1,6 +1,6 @@
 window.dragonscaleData = window.dragonscaleData || {};
 window.dragonscaleData.moveIndex = {
-  "generatedAtUtc": "2026-05-28T05:01:50Z",
+  "generatedAtUtc": "2026-12-15T04:55:56Z",
   "sourceFiles": [
     "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/moves.txt",
     "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/moves_zpower.txt",

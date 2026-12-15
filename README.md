@@ -39,3 +39,11 @@ Unity should export a snapshot into this site's `data/` and `assets/graphics/` f
 Keep existing species, form, move, ability, item, trainer and type IDs unchanged. The current `data/*-data.js` files define the existing payload shapes and `window.dragonscaleData` keys; a Unity Editor exporter should emit those same shapes and keys. Keep `data/trainer-blueprint-exports.js` in the site as well.
 
 Preserve the current graphics filenames and subfolders (including capitalization and spaces), or update the site's asset paths together with the Unity exporter. The current Python exporters are an adapter for the original game's PBS data; they do not read Unity assets. A Unity Editor exporter/importer is a separate integration step.
+
+## Pokémon Editor
+
+Open Pokémon → Pokémon Editor to create species and edit existing species/forms. Existing IDs are locked. The editor preserves fields and metadata from the original snapshot, including custom fields. Base-form field edits also update matching inherited values on other forms; differing form values remain overrides. Base stats follow Essentials order: HP, Attack, Defense, Speed, Special Attack, Special Defense.
+
+Save Draft stores each species in this browser under `dragonscale-pokemon-editor-v1`. The editor works independently of the game project. Browser storage can be cleared, so download draft JSON as a backup. Import draft JSON merges saved drafts after confirmation. Exports include saved drafts only.
+
+Export pokemon-data.js downloads the entire current site snapshot with your saved drafts merged in. Replace the site's `data/pokemon-data.js` with the downloaded file to show changes in the documentation. Refreshing data from Essentials will overwrite that file again; re-export the saved drafts afterward if needed. New sprites must be added separately to `assets/graphics/Pokemon/Front/` using existing naming conventions. Draft JSON preserves the site entry schema and IDs for a future Unity importer; it does not write Unity assets or Essentials PBS files.

@@ -1,15 +1,15 @@
 window.dragonscaleData = window.dragonscaleData || {};
 window.dragonscaleData.itemIndex = {
-  "generatedAtUtc": "2026-04-15T21:23:48Z",
+  "generatedAtUtc": "2026-12-15T04:55:56Z",
   "sourceFiles": [
-    "/mnt/c/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/items.txt",
-    "/mnt/c/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/items_Gen_9_Pack.txt",
-    "/mnt/c/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/items_InnateAbilities.txt",
-    "/mnt/c/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/items_dynamax.txt",
-    "/mnt/c/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/items_mark_charm.txt",
-    "/mnt/c/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/items_terastal.txt",
-    "/mnt/c/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/items_zpower.txt",
-    "/mnt/c/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/items_dragonscale.txt"
+    "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/items.txt",
+    "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/items_Gen_9_Pack.txt",
+    "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/items_InnateAbilities.txt",
+    "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/items_dynamax.txt",
+    "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/items_mark_charm.txt",
+    "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/items_terastal.txt",
+    "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/items_zpower.txt",
+    "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/items_dragonscale.txt"
   ],
   "itemCount": 964,
   "itemsByItemId": {

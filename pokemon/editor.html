@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokémon Editor | Pokemon | Dragonscale Documentation</title>
+    <link rel="stylesheet" href="../styles.css">
+    <script defer src="../site-options.js"></script>
+    <script defer src="../data/pokemon-data.js"></script>
+    <script defer src="../data/type-data.js"></script>
+    <link rel="stylesheet" href="editor.css">
+    <script defer src="editor-model.js"></script>
+    <script defer src="editor.js"></script>
+  </head>
+  <body class="site-body">
+    <div class="site-shell">
+      <aside class="site-sidebar">
+        <a class="site-brand" href="../index.html">
+          <span class="site-brand__overline">Documentation</span>
+          <span class="site-brand__title">Dragonscale</span>
+        </a>
+        <nav class="site-nav" aria-label="Documentation sections">
+          <a class="site-nav__link" href="../index.html">Home</a>
+          <a class="site-nav__link is-active" href="../pokemon.html">Pokemon</a>
+          <a class="site-nav__link" href="../trainers.html">Trainers</a>
+          <a class="site-nav__link" href="../items.html">Items</a>
+          <a class="site-nav__link" href="../game.html">Game</a>
+        </nav>
+      </aside>
+
+      <main class="site-main">
+        <header class="site-header">
+          <p class="site-header__eyebrow">Pokemon / Editor</p>
+          <h1 class="site-header__title">Pokémon Editor</h1>
+        </header>
+
+        <p data-dev-off class="editor-intro">Enable Developer Mode in Options to use the Pokémon Editor.</p>
+        <div data-dev-only>
+        <p class="editor-intro">Create Pokémon or edit existing species and forms. Save drafts in this browser, then download them as JSON or export updated site data. Drafts do not change the documentation until you replace its data file. Download a backup before clearing browser data.</p>
+        <div class="editor-toolbar">
+          <button id="new-pokemon" type="button">New Pokémon</button>
+          <button id="export-json" type="button">Download draft JSON</button>
+          <button id="export-site" type="button">Export pokemon-data.js</button>
+          <label class="editor-import">Import draft JSON <input id="import-json" type="file" accept=".json,application/json"></label>
+        </div>
+        <p id="editor-status" class="editor-status" role="status" aria-live="polite"></p>
+        <div class="editor-workspace">
+          <aside class="editor-panel">
+            <label>Find Pokémon<input id="search-pokemon" type="search" placeholder="Name, ID, or Dex number"></label>
+            <label>Species<select id="species-list" size="18"></select></label>
+            <p id="draft-count"></p>
+          </aside>
+          <section class="editor-panel" aria-label="Pokémon editor">
+            <form id="pokemon-editor">
+              <div class="editor-toolbar"><img id="sprite" class="editor-preview" alt=""><h2 id="editing-title">Select a Pokémon</h2></div>
+              <div class="editor-fields">
+                <label>Species ID<input id="species-id" required pattern="[A-Za-z][A-Za-z0-9_]*"></label>
+                <label>National Dex number<input id="national-dex" type="number" min="1" step="1" required></label>
+                <label>Form<select id="form-select"></select></label>
+                <div class="editor-actions"><button id="add-form" type="button">Add form</button></div>
+              </div>
+              <fieldset><legend>Base stats</legend><p class="editor-field-help">Essentials order: HP, Attack, Defense, Speed, Special Attack, Special Defense.</p><div id="stat-fields" class="editor-stats"></div><p id="stat-total"></p></fieldset>
+              <div id="primary-fields" class="editor-fields"></div>
+              <details><summary>More fields</summary><div id="extra-fields" class="editor-fields"></div>
+                <div class="editor-actions"><input id="custom-field" aria-label="New field name" placeholder="Custom field name"><button id="add-field" type="button">Add field</button></div>
+                <p class="editor-field-help">Blank fields are removed when saved. Unknown existing fields and species metadata are preserved.</p>
+              </details>
+              <div class="editor-actions"><button type="submit">Save draft</button><button id="discard-draft" type="button">Discard species draft</button></div>
+            </form>
+          </section>
+        </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

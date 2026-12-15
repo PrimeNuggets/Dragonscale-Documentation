@@ -1,6 +1,6 @@
 window.dragonscaleData = window.dragonscaleData || {};
 window.dragonscaleData.regionalDexIndex = {
-  "generatedAtUtc": "2026-04-17T16:39:30Z",
+  "generatedAtUtc": "2026-12-15T04:55:57Z",
   "sourceFiles": [
     "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/regional_dexes.txt"
   ],

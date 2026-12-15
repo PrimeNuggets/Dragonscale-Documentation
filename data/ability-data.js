@@ -1,13 +1,13 @@
 window.dragonscaleData = window.dragonscaleData || {};
 window.dragonscaleData.abilityIndex = {
-  "generatedAtUtc": "2026-06-19T12:48:26Z",
+  "generatedAtUtc": "2026-12-15T04:55:56Z",
   "sourceFiles": [
     "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/abilities.txt",
     "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/abilities_Gen_9_Pack.txt",
     "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/abilities_MAG.txt",
     "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/abilities_dragonscale.txt"
   ],
-  "abilityCount": 433,
+  "abilityCount": 434,
   "abilitiesByAbilityId": {
     "ABSOLUTEZERO": 0,
     "ABYSSALDOWNPOUR": 1,
@@ -31,417 +31,418 @@ window.dragonscaleData.abilityIndex = {
     "ASONEGRIMNEIGH": 19,
     "ASSISTEDWINDS": 20,
     "AURABREAK": 21,
-    "BADDREAMS": 22,
-    "BALLFETCH": 23,
-    "BATTERY": 24,
-    "BATTLEARMOR": 25,
-    "BATTLEBOND": 26,
-    "BATTLEINSTINCT": 27,
-    "BEADSOFRUIN": 28,
-    "BEASTBOOST": 29,
-    "BEDROCKBODY": 30,
-    "BERSERK": 31,
-    "BIGPECKS": 32,
-    "BLAZE": 33,
-    "BLAZINGMOMENTUM": 34,
-    "BLAZINGWRATH": 35,
-    "BONECHILL": 36,
-    "BULLETPROOF": 37,
-    "CATASTROPHE": 38,
-    "CHARGEOFJUSTICE": 39,
-    "CHEEKPOUCH": 40,
-    "CHILLINGNEIGH": 41,
-    "CHLOROPHYLL": 42,
-    "CHLOROPLAST": 43,
-    "CLEARBODY": 44,
-    "CLOUDNINE": 45,
-    "COLORCHANGE": 46,
-    "COMATOSE": 47,
-    "COMMANDER": 48,
-    "COMPETITIVE": 49,
-    "COMPOUNDEYES": 50,
-    "CONTAMINATE": 51,
-    "CONTRARY": 52,
-    "CORROSION": 53,
-    "COSMICDOMINION": 54,
-    "COSMICDUST": 55,
-    "COSTAR": 56,
-    "COTTONDOWN": 57,
-    "CRACKLINGKICK": 58,
-    "CRYOHEALING": 59,
-    "CRYSTALLIZE": 60,
-    "CUDCHEW": 61,
-    "CURIOUSMEDICINE": 62,
-    "CURSEDBODY": 63,
-    "CURSEDDEPTHS": 64,
-    "CUTECHARM": 65,
-    "DAMP": 66,
-    "DANCER": 67,
-    "DARKAURA": 68,
-    "DAUNTLESSSHIELD": 69,
-    "DAZZLING": 70,
-    "DEFEATIST": 71,
-    "DEFIANT": 72,
-    "DELTASTREAM": 73,
-    "DESOLATELAND": 74,
-    "DIMENSIONALRIFT": 75,
-    "DISGUISE": 76,
-    "DOUBLECROSS": 77,
-    "DOWNLOAD": 78,
-    "DRAGONSMAW": 79,
-    "DRAGONIZE": 80,
-    "DRIZZLE": 81,
-    "DRONINGNOISE": 82,
-    "DROUGHT": 83,
-    "DRYSKIN": 84,
-    "DUALWIELD": 85,
-    "EARLYBIRD": 86,
-    "EARTHEATER": 87,
-    "EELEVATE": 88,
-    "EFFECTSPORE": 89,
-    "ELECTRICGUARDIAN": 90,
-    "ELECTRICSURGE": 91,
-    "ELECTRIFIEDFORCE": 92,
-    "ELECTROMORPHOSIS": 93,
-    "EMBODYASPECT": 94,
-    "EMBODYASPECT_1": 95,
-    "EMBODYASPECT_2": 96,
-    "EMBODYASPECT_3": 97,
-    "EMERGENCYEXIT": 98,
-    "ETERNALPOWER": 99,
-    "EXTERNALDEPENDANCY": 100,
-    "EXTREMEFOCUS": 101,
-    "FAIRYAURA": 102,
-    "FAULTYRECEIVER": 103,
-    "FIERYSPIRIT": 104,
-    "FILTER": 105,
-    "FIREMANE": 106,
-    "FLAMEABSORB": 107,
-    "FLAMEBODY": 108,
-    "FLAMEWING": 109,
-    "FLAREBOOST": 110,
-    "FLAREFLIGHT": 111,
-    "FLASHFIRE": 112,
-    "FLOWERGIFT": 113,
-    "FLOWERVEIL": 114,
-    "FLUFFY": 115,
-    "FORECAST": 116,
-    "FOREWARN": 117,
-    "FOUNDRY": 118,
-    "FRIENDGUARD": 119,
-    "FRISK": 120,
-    "FROSTFLIGHT": 121,
-    "FROZENYANG": 122,
-    "FROZENYIN": 123,
-    "FUELLEDBLAZE": 124,
-    "FULLMETALBODY": 125,
-    "FULLMOON": 126,
-    "FURCOAT": 127,
-    "GALEWINGS": 128,
-    "GALVANIZE": 129,
-    "GLACIALBODY": 130,
-    "GLAREOFJUSTICE": 131,
-    "GLUTTONY": 132,
-    "GOODASGOLD": 133,
-    "GOOEY": 134,
-    "GORILLATACTICS": 135,
-    "GRASSPELT": 136,
-    "GRASSYGUARDIAN": 137,
-    "GRASSYSURGE": 138,
-    "GRIMNEIGH": 139,
-    "GUARDDOG": 140,
-    "GULPMISSILE": 141,
-    "GUTS": 142,
-    "HADRONENGINE": 143,
-    "HARVEST": 144,
-    "HEALER": 145,
-    "HEATPROOF": 146,
-    "HEAVYMETAL": 147,
-    "HELLSBLAZE": 148,
-    "HONEYGATHER": 149,
-    "HOSPITALITY": 150,
-    "HUBRIS": 151,
-    "HUGEPOWER": 152,
-    "HUNGERSWITCH": 153,
-    "HUSTLE": 154,
-    "HYDRATION": 155,
-    "HYPERCUTTER": 156,
-    "ICEBODY": 157,
-    "ICEFACE": 158,
-    "ICESCALES": 159,
-    "ILLUMINATE": 160,
-    "ILLUSION": 161,
-    "IMMUNITY": 162,
-    "IMPOSTER": 163,
-    "INFERNALSURGE": 164,
-    "INFERNALTIDE": 165,
-    "INFILTRATOR": 166,
-    "INNARDSOUT": 167,
-    "INNERFOCUS": 168,
-    "INSOMNIA": 169,
-    "INTIMIDATE": 170,
-    "INTREPIDSWORD": 171,
-    "IRONBARBS": 172,
-    "IRONFIST": 173,
-    "JETSTREAM": 174,
-    "JOAT": 175,
-    "JOLTFLIGHT": 176,
-    "JUSTIFIED": 177,
-    "KEENEYE": 178,
-    "KINGLYORDER": 179,
-    "KLUTZ": 180,
-    "LEAFGUARD": 181,
-    "LERNEAN": 182,
-    "LEVITATE": 183,
-    "LIBERO": 184,
-    "LIGHTMETAL": 185,
-    "LIGHTSIPHON": 186,
-    "LIGHTNINGROD": 187,
-    "LIMBER": 188,
-    "LINGERINGAROMA": 189,
-    "LIQUIDOOZE": 190,
-    "LIQUIDVOICE": 191,
-    "LONGREACH": 192,
-    "LOVINGFORCE": 193,
-    "MAGICBOUNCE": 194,
-    "MAGICGUARD": 195,
-    "MAGICIAN": 196,
-    "MAGMAARMOR": 197,
-    "MAGNETPULL": 198,
-    "MARVELSCALE": 199,
-    "MEGALAUNCHER": 200,
-    "MEGASOL": 201,
-    "MENACING": 202,
-    "MERCILESS": 203,
-    "METALLICBODY": 204,
-    "METALLURGIC": 205,
-    "MIMICRY": 206,
-    "MINDSEYE": 207,
-    "MINERALDEPOSIT": 208,
-    "MINUS": 209,
-    "MIRRORARMOR": 210,
-    "MISTYGUARDIAN": 211,
-    "MISTYSURGE": 212,
-    "MOLDBREAKER": 213,
-    "MOLTENSPLASH": 214,
-    "MONKEYBUSINESS": 215,
-    "MOODY": 216,
-    "MOTORDRIVE": 217,
-    "MOUNTAINEER": 218,
-    "MOXIE": 219,
-    "MULTISCALE": 220,
-    "MULTITYPE": 221,
-    "MUMMY": 222,
-    "MURKYWAKE": 223,
-    "MYCELIUMMIGHT": 224,
-    "MYSTICENERGY": 225,
-    "NATURALCURE": 226,
-    "NEUROFORCE": 227,
-    "NEUTRALIZINGGAS": 228,
-    "NOGUARD": 229,
-    "NORMALIZE": 230,
-    "OBLIVIOUS": 231,
-    "OPPORTUNIST": 232,
-    "ORICHALCUMPULSE": 233,
-    "OVERCHARGE": 234,
-    "OVERCOAT": 235,
-    "OVERGROW": 236,
-    "OVERWHELMINGBLAZE": 237,
-    "OVERWHELMINGFROST": 238,
-    "OVERWHELMINGVOLTAGE": 239,
-    "OWNTEMPO": 240,
-    "PARENTALBOND": 241,
-    "PASTELVEIL": 242,
-    "PERISHBODY": 243,
-    "PETRIFY": 244,
-    "PHANTOMCURRENT": 245,
-    "PICKPOCKET": 246,
-    "PICKUP": 247,
-    "PIERCINGDRILL": 248,
-    "PIXILATE": 249,
-    "PLUS": 250,
-    "POISONABSORB": 251,
-    "POISONHEAL": 252,
-    "POISONPOINT": 253,
-    "POISONPUPPETEER": 254,
-    "POISONTOUCH": 255,
-    "POTENTPOISON": 256,
-    "POWERCONSTRUCT": 257,
-    "POWEROFALCHEMY": 258,
-    "POWERSPOT": 259,
-    "POWERSURGE": 260,
-    "PRANKSTER": 261,
-    "PRESSURE": 262,
-    "PRIMORDIALSEA": 263,
-    "PRISMARMOR": 264,
-    "PRISMGUARD": 265,
-    "PROPELLERTAIL": 266,
-    "PROTEAN": 267,
-    "PROTOSYNTHESIS": 268,
-    "PSYCHICGUARDIAN": 269,
-    "PSYCHICSURGE": 270,
-    "PUNKROCK": 271,
-    "PUREPOWER": 272,
-    "PURIFYINGBARK": 273,
-    "PURIFYINGSALT": 274,
-    "QUARKDRIVE": 275,
-    "QUEENLYMAJESTY": 276,
-    "QUICKDRAW": 277,
-    "QUICKFEET": 278,
-    "RADIANTSUN": 279,
-    "RAINDISH": 280,
-    "RATTLED": 281,
-    "REALITYSHATTER": 282,
-    "RECEIVER": 283,
-    "RECKLESS": 284,
-    "REFRIGERATE": 285,
-    "REGENERATOR": 286,
-    "RIPEN": 287,
-    "RIVALRY": 288,
-    "RKSSYSTEM": 289,
-    "ROCKHEAD": 290,
-    "ROCKYPAYLOAD": 291,
-    "ROUGHSKIN": 292,
-    "RUNAWAY": 293,
-    "SANDFORCE": 294,
-    "SANDRUSH": 295,
-    "SANDSPIT": 296,
-    "SANDSTREAM": 297,
-    "SANDVEIL": 298,
-    "SAPSIPPER": 299,
-    "SCHOOLING": 300,
-    "SCRAPPY": 301,
-    "SCREENCLEANER": 302,
-    "SEADIVER": 303,
-    "SEEDSOWER": 304,
-    "SEISMICFORCE": 305,
-    "SERENEBLESSING": 306,
-    "SERENEGRACE": 307,
-    "SHADOWSHIELD": 308,
-    "SHADOWTAG": 309,
-    "SHADOWVEIL": 310,
-    "SHALLOWNESS": 311,
-    "SHAPESHIFTER": 312,
-    "SHARPNESS": 313,
-    "SHEDSKIN": 314,
-    "SHEERFORCE": 315,
-    "SHELLARMOR": 316,
-    "SHIELDDUST": 317,
-    "SHIELDSDOWN": 318,
-    "SIMPLE": 319,
-    "SINISTERAURA": 320,
-    "SKILLLINK": 321,
-    "SKYFORCE": 322,
-    "SLOWSTART": 323,
-    "SLUSHRUSH": 324,
-    "SNIPER": 325,
-    "SNOWCLOAK": 326,
-    "SNOWWARNING": 327,
-    "SOLARPOWER": 328,
-    "SOLIDROCK": 329,
-    "SOULHEART": 330,
-    "SOUNDPROOF": 331,
-    "SPACIALSHIFT": 332,
-    "SPECTRALIZE": 333,
-    "SPEEDBOOST": 334,
-    "SPICYSPRAY": 335,
-    "STAKEOUT": 336,
-    "STALL": 337,
-    "STALWART": 338,
-    "STAMINA": 339,
-    "STANCECHANGE": 340,
-    "STARLIGHT": 341,
-    "STATIC": 342,
-    "STEADFAST": 343,
-    "STEAMENGINE": 344,
-    "STEELWORKER": 345,
-    "STEELYSPIRIT": 346,
-    "STENCH": 347,
-    "STICKYHOLD": 348,
-    "STORMDRAIN": 349,
-    "STORMFRONT": 350,
-    "STRIKINGFIST": 351,
-    "STRONGJAW": 352,
-    "STURDY": 353,
-    "SUCTIONCUPS": 354,
-    "SUPERLUCK": 355,
-    "SUPERSWEETSYRUP": 356,
-    "SUPREMEOVERLORD": 357,
-    "SURGESURFER": 358,
-    "SWARM": 359,
-    "SWEETDREAMS": 360,
-    "SWEETVEIL": 361,
-    "SWIFTSWIM": 362,
-    "SWORDOFRUIN": 363,
-    "SYMBIOSIS": 364,
-    "SYNCHRONIZE": 365,
-    "TABLETSOFRUIN": 366,
-    "TANGLEDFEET": 367,
-    "TANGLEDROOTS": 368,
-    "TANGLINGHAIR": 369,
-    "TANGLINGROOTS": 370,
-    "TECHNICIAN": 371,
-    "TELEPATHY": 372,
-    "TEMPESTFORCE": 373,
-    "TEMPORALSHIFT": 374,
-    "TERASHELL": 375,
-    "TERASHIFT": 376,
-    "TERAFORMZERO": 377,
-    "TERAVOLT": 378,
-    "THERMALEXCHANGE": 379,
-    "THICKFAT": 380,
-    "THUNDEROUSCRY": 381,
-    "TIMELEAP": 382,
-    "TINTEDLENS": 383,
-    "TITANICGRIP": 384,
-    "TORRENT": 385,
-    "TOUGHCLAWS": 386,
-    "TOXICBOOST": 387,
-    "TOXICCHAIN": 388,
-    "TOXICDEBRIS": 389,
-    "TRACE": 390,
-    "TRANSISTOR": 391,
-    "TREACHORUSDROUGHT": 392,
-    "TRIAGE": 393,
-    "TRUANT": 394,
-    "TURBOBLAZE": 395,
-    "UMBRALWALTZ": 396,
-    "UNAWARE": 397,
-    "UNBURDEN": 398,
-    "UNDERWEATHER": 399,
-    "UNDERHANDED": 400,
-    "UNNERVE": 401,
-    "UNPREDICTABLE": 402,
-    "UNSEENFIST": 403,
-    "VAMPIRICFANG": 404,
-    "VENGEFULSPIRIT": 405,
-    "VENGENCE": 406,
-    "VESSELOFRUIN": 407,
-    "VICTORYSTAR": 408,
-    "VITALSPIRIT": 409,
-    "VOLCANICOVERDRIVE": 410,
-    "VOLCANICROAR": 411,
-    "VOLTABSORB": 412,
-    "WANDERINGSPIRIT": 413,
-    "WARRIORDANCER": 414,
-    "WATERABSORB": 415,
-    "WATERBUBBLE": 416,
-    "WATERCOMPACTION": 417,
-    "WATERVEIL": 418,
-    "WEAKARMOR": 419,
-    "WELLBAKEDBODY": 420,
-    "WHIRLPOOLOFJUSTICE": 421,
-    "WHIRLWINDOFJUSTICE": 422,
-    "WHITESMOKE": 423,
-    "WIMPOUT": 424,
-    "WINDPOWER": 425,
-    "WINDRIDER": 426,
-    "WISHMAKER": 427,
-    "WONDERGUARD": 428,
-    "WONDERSKIN": 429,
-    "WONDEROUSWATERS": 430,
-    "ZENMODE": 431,
-    "ZEROTOHERO": 432
+    "AURABREAK_1": 22,
+    "BADDREAMS": 23,
+    "BALLFETCH": 24,
+    "BATTERY": 25,
+    "BATTLEARMOR": 26,
+    "BATTLEBOND": 27,
+    "BATTLEINSTINCT": 28,
+    "BEADSOFRUIN": 29,
+    "BEASTBOOST": 30,
+    "BEDROCKBODY": 31,
+    "BERSERK": 32,
+    "BIGPECKS": 33,
+    "BLAZE": 34,
+    "BLAZINGMOMENTUM": 35,
+    "BLAZINGWRATH": 36,
+    "BONECHILL": 37,
+    "BULLETPROOF": 38,
+    "CATASTROPHE": 39,
+    "CHARGEOFJUSTICE": 40,
+    "CHEEKPOUCH": 41,
+    "CHILLINGNEIGH": 42,
+    "CHLOROPHYLL": 43,
+    "CHLOROPLAST": 44,
+    "CLEARBODY": 45,
+    "CLOUDNINE": 46,
+    "COLORCHANGE": 47,
+    "COMATOSE": 48,
+    "COMMANDER": 49,
+    "COMPETITIVE": 50,
+    "COMPOUNDEYES": 51,
+    "CONTAMINATE": 52,
+    "CONTRARY": 53,
+    "CORROSION": 54,
+    "COSMICDOMINION": 55,
+    "COSMICDUST": 56,
+    "COSTAR": 57,
+    "COTTONDOWN": 58,
+    "CRACKLINGKICK": 59,
+    "CRYOHEALING": 60,
+    "CRYSTALLIZE": 61,
+    "CUDCHEW": 62,
+    "CURIOUSMEDICINE": 63,
+    "CURSEDBODY": 64,
+    "CURSEDDEPTHS": 65,
+    "CUTECHARM": 66,
+    "DAMP": 67,
+    "DANCER": 68,
+    "DARKAURA": 69,
+    "DAUNTLESSSHIELD": 70,
+    "DAZZLING": 71,
+    "DEFEATIST": 72,
+    "DEFIANT": 73,
+    "DELTASTREAM": 74,
+    "DESOLATELAND": 75,
+    "DIMENSIONALRIFT": 76,
+    "DISGUISE": 77,
+    "DOUBLECROSS": 78,
+    "DOWNLOAD": 79,
+    "DRAGONSMAW": 80,
+    "DRAGONIZE": 81,
+    "DRIZZLE": 82,
+    "DRONINGNOISE": 83,
+    "DROUGHT": 84,
+    "DRYSKIN": 85,
+    "DUALWIELD": 86,
+    "EARLYBIRD": 87,
+    "EARTHEATER": 88,
+    "EELEVATE": 89,
+    "EFFECTSPORE": 90,
+    "ELECTRICGUARDIAN": 91,
+    "ELECTRICSURGE": 92,
+    "ELECTRIFIEDFORCE": 93,
+    "ELECTROMORPHOSIS": 94,
+    "EMBODYASPECT": 95,
+    "EMBODYASPECT_1": 96,
+    "EMBODYASPECT_2": 97,
+    "EMBODYASPECT_3": 98,
+    "EMERGENCYEXIT": 99,
+    "ETERNALPOWER": 100,
+    "EXTERNALDEPENDANCY": 101,
+    "EXTREMEFOCUS": 102,
+    "FAIRYAURA": 103,
+    "FAULTYRECEIVER": 104,
+    "FIERYSPIRIT": 105,
+    "FILTER": 106,
+    "FIREMANE": 107,
+    "FLAMEABSORB": 108,
+    "FLAMEBODY": 109,
+    "FLAMEWING": 110,
+    "FLAREBOOST": 111,
+    "FLAREFLIGHT": 112,
+    "FLASHFIRE": 113,
+    "FLOWERGIFT": 114,
+    "FLOWERVEIL": 115,
+    "FLUFFY": 116,
+    "FORECAST": 117,
+    "FOREWARN": 118,
+    "FOUNDRY": 119,
+    "FRIENDGUARD": 120,
+    "FRISK": 121,
+    "FROSTFLIGHT": 122,
+    "FROZENYANG": 123,
+    "FROZENYIN": 124,
+    "FUELLEDBLAZE": 125,
+    "FULLMETALBODY": 126,
+    "FULLMOON": 127,
+    "FURCOAT": 128,
+    "GALEWINGS": 129,
+    "GALVANIZE": 130,
+    "GLACIALBODY": 131,
+    "GLAREOFJUSTICE": 132,
+    "GLUTTONY": 133,
+    "GOODASGOLD": 134,
+    "GOOEY": 135,
+    "GORILLATACTICS": 136,
+    "GRASSPELT": 137,
+    "GRASSYGUARDIAN": 138,
+    "GRASSYSURGE": 139,
+    "GRIMNEIGH": 140,
+    "GUARDDOG": 141,
+    "GULPMISSILE": 142,
+    "GUTS": 143,
+    "HADRONENGINE": 144,
+    "HARVEST": 145,
+    "HEALER": 146,
+    "HEATPROOF": 147,
+    "HEAVYMETAL": 148,
+    "HELLSBLAZE": 149,
+    "HONEYGATHER": 150,
+    "HOSPITALITY": 151,
+    "HUBRIS": 152,
+    "HUGEPOWER": 153,
+    "HUNGERSWITCH": 154,
+    "HUSTLE": 155,
+    "HYDRATION": 156,
+    "HYPERCUTTER": 157,
+    "ICEBODY": 158,
+    "ICEFACE": 159,
+    "ICESCALES": 160,
+    "ILLUMINATE": 161,
+    "ILLUSION": 162,
+    "IMMUNITY": 163,
+    "IMPOSTER": 164,
+    "INFERNALSURGE": 165,
+    "INFERNALTIDE": 166,
+    "INFILTRATOR": 167,
+    "INNARDSOUT": 168,
+    "INNERFOCUS": 169,
+    "INSOMNIA": 170,
+    "INTIMIDATE": 171,
+    "INTREPIDSWORD": 172,
+    "IRONBARBS": 173,
+    "IRONFIST": 174,
+    "JETSTREAM": 175,
+    "JOAT": 176,
+    "JOLTFLIGHT": 177,
+    "JUSTIFIED": 178,
+    "KEENEYE": 179,
+    "KINGLYORDER": 180,
+    "KLUTZ": 181,
+    "LEAFGUARD": 182,
+    "LERNEAN": 183,
+    "LEVITATE": 184,
+    "LIBERO": 185,
+    "LIGHTMETAL": 186,
+    "LIGHTSIPHON": 187,
+    "LIGHTNINGROD": 188,
+    "LIMBER": 189,
+    "LINGERINGAROMA": 190,
+    "LIQUIDOOZE": 191,
+    "LIQUIDVOICE": 192,
+    "LONGREACH": 193,
+    "LOVINGFORCE": 194,
+    "MAGICBOUNCE": 195,
+    "MAGICGUARD": 196,
+    "MAGICIAN": 197,
+    "MAGMAARMOR": 198,
+    "MAGNETPULL": 199,
+    "MARVELSCALE": 200,
+    "MEGALAUNCHER": 201,
+    "MEGASOL": 202,
+    "MENACING": 203,
+    "MERCILESS": 204,
+    "METALLICBODY": 205,
+    "METALLURGIC": 206,
+    "MIMICRY": 207,
+    "MINDSEYE": 208,
+    "MINERALDEPOSIT": 209,
+    "MINUS": 210,
+    "MIRRORARMOR": 211,
+    "MISTYGUARDIAN": 212,
+    "MISTYSURGE": 213,
+    "MOLDBREAKER": 214,
+    "MOLTENSPLASH": 215,
+    "MONKEYBUSINESS": 216,
+    "MOODY": 217,
+    "MOTORDRIVE": 218,
+    "MOUNTAINEER": 219,
+    "MOXIE": 220,
+    "MULTISCALE": 221,
+    "MULTITYPE": 222,
+    "MUMMY": 223,
+    "MURKYWAKE": 224,
+    "MYCELIUMMIGHT": 225,
+    "MYSTICENERGY": 226,
+    "NATURALCURE": 227,
+    "NEUROFORCE": 228,
+    "NEUTRALIZINGGAS": 229,
+    "NOGUARD": 230,
+    "NORMALIZE": 231,
+    "OBLIVIOUS": 232,
+    "OPPORTUNIST": 233,
+    "ORICHALCUMPULSE": 234,
+    "OVERCHARGE": 235,
+    "OVERCOAT": 236,
+    "OVERGROW": 237,
+    "OVERWHELMINGBLAZE": 238,
+    "OVERWHELMINGFROST": 239,
+    "OVERWHELMINGVOLTAGE": 240,
+    "OWNTEMPO": 241,
+    "PARENTALBOND": 242,
+    "PASTELVEIL": 243,
+    "PERISHBODY": 244,
+    "PETRIFY": 245,
+    "PHANTOMCURRENT": 246,
+    "PICKPOCKET": 247,
+    "PICKUP": 248,
+    "PIERCINGDRILL": 249,
+    "PIXILATE": 250,
+    "PLUS": 251,
+    "POISONABSORB": 252,
+    "POISONHEAL": 253,
+    "POISONPOINT": 254,
+    "POISONPUPPETEER": 255,
+    "POISONTOUCH": 256,
+    "POTENTPOISON": 257,
+    "POWERCONSTRUCT": 258,
+    "POWEROFALCHEMY": 259,
+    "POWERSPOT": 260,
+    "POWERSURGE": 261,
+    "PRANKSTER": 262,
+    "PRESSURE": 263,
+    "PRIMORDIALSEA": 264,
+    "PRISMARMOR": 265,
+    "PRISMGUARD": 266,
+    "PROPELLERTAIL": 267,
+    "PROTEAN": 268,
+    "PROTOSYNTHESIS": 269,
+    "PSYCHICGUARDIAN": 270,
+    "PSYCHICSURGE": 271,
+    "PUNKROCK": 272,
+    "PUREPOWER": 273,
+    "PURIFYINGBARK": 274,
+    "PURIFYINGSALT": 275,
+    "QUARKDRIVE": 276,
+    "QUEENLYMAJESTY": 277,
+    "QUICKDRAW": 278,
+    "QUICKFEET": 279,
+    "RADIANTSUN": 280,
+    "RAINDISH": 281,
+    "RATTLED": 282,
+    "REALITYSHATTER": 283,
+    "RECEIVER": 284,
+    "RECKLESS": 285,
+    "REFRIGERATE": 286,
+    "REGENERATOR": 287,
+    "RIPEN": 288,
+    "RIVALRY": 289,
+    "RKSSYSTEM": 290,
+    "ROCKHEAD": 291,
+    "ROCKYPAYLOAD": 292,
+    "ROUGHSKIN": 293,
+    "RUNAWAY": 294,
+    "SANDFORCE": 295,
+    "SANDRUSH": 296,
+    "SANDSPIT": 297,
+    "SANDSTREAM": 298,
+    "SANDVEIL": 299,
+    "SAPSIPPER": 300,
+    "SCHOOLING": 301,
+    "SCRAPPY": 302,
+    "SCREENCLEANER": 303,
+    "SEADIVER": 304,
+    "SEEDSOWER": 305,
+    "SEISMICFORCE": 306,
+    "SERENEBLESSING": 307,
+    "SERENEGRACE": 308,
+    "SHADOWSHIELD": 309,
+    "SHADOWTAG": 310,
+    "SHADOWVEIL": 311,
+    "SHALLOWNESS": 312,
+    "SHAPESHIFTER": 313,
+    "SHARPNESS": 314,
+    "SHEDSKIN": 315,
+    "SHEERFORCE": 316,
+    "SHELLARMOR": 317,
+    "SHIELDDUST": 318,
+    "SHIELDSDOWN": 319,
+    "SIMPLE": 320,
+    "SINISTERAURA": 321,
+    "SKILLLINK": 322,
+    "SKYFORCE": 323,
+    "SLOWSTART": 324,
+    "SLUSHRUSH": 325,
+    "SNIPER": 326,
+    "SNOWCLOAK": 327,
+    "SNOWWARNING": 328,
+    "SOLARPOWER": 329,
+    "SOLIDROCK": 330,
+    "SOULHEART": 331,
+    "SOUNDPROOF": 332,
+    "SPACIALSHIFT": 333,
+    "SPECTRALIZE": 334,
+    "SPEEDBOOST": 335,
+    "SPICYSPRAY": 336,
+    "STAKEOUT": 337,
+    "STALL": 338,
+    "STALWART": 339,
+    "STAMINA": 340,
+    "STANCECHANGE": 341,
+    "STARLIGHT": 342,
+    "STATIC": 343,
+    "STEADFAST": 344,
+    "STEAMENGINE": 345,
+    "STEELWORKER": 346,
+    "STEELYSPIRIT": 347,
+    "STENCH": 348,
+    "STICKYHOLD": 349,
+    "STORMDRAIN": 350,
+    "STORMFRONT": 351,
+    "STRIKINGFIST": 352,
+    "STRONGJAW": 353,
+    "STURDY": 354,
+    "SUCTIONCUPS": 355,
+    "SUPERLUCK": 356,
+    "SUPERSWEETSYRUP": 357,
+    "SUPREMEOVERLORD": 358,
+    "SURGESURFER": 359,
+    "SWARM": 360,
+    "SWEETDREAMS": 361,
+    "SWEETVEIL": 362,
+    "SWIFTSWIM": 363,
+    "SWORDOFRUIN": 364,
+    "SYMBIOSIS": 365,
+    "SYNCHRONIZE": 366,
+    "TABLETSOFRUIN": 367,
+    "TANGLEDFEET": 368,
+    "TANGLEDROOTS": 369,
+    "TANGLINGHAIR": 370,
+    "TANGLINGROOTS": 371,
+    "TECHNICIAN": 372,
+    "TELEPATHY": 373,
+    "TEMPESTFORCE": 374,
+    "TEMPORALSHIFT": 375,
+    "TERASHELL": 376,
+    "TERASHIFT": 377,
+    "TERAFORMZERO": 378,
+    "TERAVOLT": 379,
+    "THERMALEXCHANGE": 380,
+    "THICKFAT": 381,
+    "THUNDEROUSCRY": 382,
+    "TIMELEAP": 383,
+    "TINTEDLENS": 384,
+    "TITANICGRIP": 385,
+    "TORRENT": 386,
+    "TOUGHCLAWS": 387,
+    "TOXICBOOST": 388,
+    "TOXICCHAIN": 389,
+    "TOXICDEBRIS": 390,
+    "TRACE": 391,
+    "TRANSISTOR": 392,
+    "TREACHORUSDROUGHT": 393,
+    "TRIAGE": 394,
+    "TRUANT": 395,
+    "TURBOBLAZE": 396,
+    "UMBRALWALTZ": 397,
+    "UNAWARE": 398,
+    "UNBURDEN": 399,
+    "UNDERWEATHER": 400,
+    "UNDERHANDED": 401,
+    "UNNERVE": 402,
+    "UNPREDICTABLE": 403,
+    "UNSEENFIST": 404,
+    "VAMPIRICFANG": 405,
+    "VENGEFULSPIRIT": 406,
+    "VENGENCE": 407,
+    "VESSELOFRUIN": 408,
+    "VICTORYSTAR": 409,
+    "VITALSPIRIT": 410,
+    "VOLCANICOVERDRIVE": 411,
+    "VOLCANICROAR": 412,
+    "VOLTABSORB": 413,
+    "WANDERINGSPIRIT": 414,
+    "WARRIORDANCER": 415,
+    "WATERABSORB": 416,
+    "WATERBUBBLE": 417,
+    "WATERCOMPACTION": 418,
+    "WATERVEIL": 419,
+    "WEAKARMOR": 420,
+    "WELLBAKEDBODY": 421,
+    "WHIRLPOOLOFJUSTICE": 422,
+    "WHIRLWINDOFJUSTICE": 423,
+    "WHITESMOKE": 424,
+    "WIMPOUT": 425,
+    "WINDPOWER": 426,
+    "WINDRIDER": 427,
+    "WISHMAKER": 428,
+    "WONDERGUARD": 429,
+    "WONDERSKIN": 430,
+    "WONDEROUSWATERS": 431,
+    "ZENMODE": 432,
+    "ZEROTOHERO": 433
   },
   "abilities": [
     {
@@ -842,6 +843,24 @@ window.dragonscaleData.abilityIndex = {
     },
     {
       "index": 22,
+      "abilityId": "AURABREAK_1",
+      "name": "Aura Break",
+      "sourceFiles": [
+        "abilities_Gen_9_Pack.txt"
+      ],
+      "fields": {
+        "Name": "Aura Break",
+        "Description": "Halves the damage of incoming contact moves."
+      },
+      "flags": [],
+      "meta": {
+        "sourceLabels": [
+          "Gen 9 Pack"
+        ]
+      }
+    },
+    {
+      "index": 23,
       "abilityId": "BADDREAMS",
       "name": "Bad Dreams",
       "sourceFiles": [
@@ -862,7 +881,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 23,
+      "index": 24,
       "abilityId": "BALLFETCH",
       "name": "Ball Fetch",
       "sourceFiles": [
@@ -880,7 +899,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 24,
+      "index": 25,
       "abilityId": "BATTERY",
       "name": "Battery",
       "sourceFiles": [
@@ -898,7 +917,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 25,
+      "index": 26,
       "abilityId": "BATTLEARMOR",
       "name": "Battle Armor",
       "sourceFiles": [
@@ -916,7 +935,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 26,
+      "index": 27,
       "abilityId": "BATTLEBOND",
       "name": "Battle Bond",
       "sourceFiles": [
@@ -934,7 +953,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 27,
+      "index": 28,
       "abilityId": "BATTLEINSTINCT",
       "name": "Battle Instinct",
       "sourceFiles": [
@@ -952,7 +971,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 28,
+      "index": 29,
       "abilityId": "BEADSOFRUIN",
       "name": "Beads of Ruin",
       "sourceFiles": [
@@ -970,7 +989,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 29,
+      "index": 30,
       "abilityId": "BEASTBOOST",
       "name": "Beast Boost",
       "sourceFiles": [
@@ -988,7 +1007,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 30,
+      "index": 31,
       "abilityId": "BEDROCKBODY",
       "name": "Bedrock Body",
       "sourceFiles": [
@@ -1006,7 +1025,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 31,
+      "index": 32,
       "abilityId": "BERSERK",
       "name": "Berserk",
       "sourceFiles": [
@@ -1024,7 +1043,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 32,
+      "index": 33,
       "abilityId": "BIGPECKS",
       "name": "Big Pecks",
       "sourceFiles": [
@@ -1042,7 +1061,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 33,
+      "index": 34,
       "abilityId": "BLAZE",
       "name": "Blaze",
       "sourceFiles": [
@@ -1060,7 +1079,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 34,
+      "index": 35,
       "abilityId": "BLAZINGMOMENTUM",
       "name": "Blazing Momentum",
       "sourceFiles": [
@@ -1081,7 +1100,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 35,
+      "index": 36,
       "abilityId": "BLAZINGWRATH",
       "name": "Blazing Wrath",
       "sourceFiles": [
@@ -1102,7 +1121,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 36,
+      "index": 37,
       "abilityId": "BONECHILL",
       "name": "Bonechill",
       "sourceFiles": [
@@ -1120,7 +1139,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 37,
+      "index": 38,
       "abilityId": "BULLETPROOF",
       "name": "Bulletproof",
       "sourceFiles": [
@@ -1138,7 +1157,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 38,
+      "index": 39,
       "abilityId": "CATASTROPHE",
       "name": "Cat-astrophe",
       "sourceFiles": [
@@ -1156,7 +1175,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 39,
+      "index": 40,
       "abilityId": "CHARGEOFJUSTICE",
       "name": "Charge of Justice",
       "sourceFiles": [
@@ -1174,7 +1193,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 40,
+      "index": 41,
       "abilityId": "CHEEKPOUCH",
       "name": "Cheek Pouch",
       "sourceFiles": [
@@ -1192,7 +1211,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 41,
+      "index": 42,
       "abilityId": "CHILLINGNEIGH",
       "name": "Chilling Neigh",
       "sourceFiles": [
@@ -1210,7 +1229,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 42,
+      "index": 43,
       "abilityId": "CHLOROPHYLL",
       "name": "Chlorophyll",
       "sourceFiles": [
@@ -1228,7 +1247,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 43,
+      "index": 44,
       "abilityId": "CHLOROPLAST",
       "name": "Chloroplast",
       "sourceFiles": [
@@ -1246,7 +1265,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 44,
+      "index": 45,
       "abilityId": "CLEARBODY",
       "name": "Clear Body",
       "sourceFiles": [
@@ -1264,7 +1283,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 45,
+      "index": 46,
       "abilityId": "CLOUDNINE",
       "name": "Cloud Nine",
       "sourceFiles": [
@@ -1282,7 +1301,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 46,
+      "index": 47,
       "abilityId": "COLORCHANGE",
       "name": "Color Change",
       "sourceFiles": [
@@ -1300,7 +1319,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 47,
+      "index": 48,
       "abilityId": "COMATOSE",
       "name": "Comatose",
       "sourceFiles": [
@@ -1318,7 +1337,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 48,
+      "index": 49,
       "abilityId": "COMMANDER",
       "name": "Commander",
       "sourceFiles": [
@@ -1336,7 +1355,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 49,
+      "index": 50,
       "abilityId": "COMPETITIVE",
       "name": "Competitive",
       "sourceFiles": [
@@ -1354,7 +1373,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 50,
+      "index": 51,
       "abilityId": "COMPOUNDEYES",
       "name": "Compound Eyes",
       "sourceFiles": [
@@ -1372,7 +1391,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 51,
+      "index": 52,
       "abilityId": "CONTAMINATE",
       "name": "Contaminate",
       "sourceFiles": [
@@ -1390,7 +1409,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 52,
+      "index": 53,
       "abilityId": "CONTRARY",
       "name": "Contrary",
       "sourceFiles": [
@@ -1408,7 +1427,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 53,
+      "index": 54,
       "abilityId": "CORROSION",
       "name": "Corrosion",
       "sourceFiles": [
@@ -1426,7 +1445,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 54,
+      "index": 55,
       "abilityId": "COSMICDOMINION",
       "name": "Cosmic Dominion",
       "sourceFiles": [
@@ -1444,7 +1463,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 55,
+      "index": 56,
       "abilityId": "COSMICDUST",
       "name": "Cosmic Dust",
       "sourceFiles": [
@@ -1462,7 +1481,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 56,
+      "index": 57,
       "abilityId": "COSTAR",
       "name": "Costar",
       "sourceFiles": [
@@ -1480,7 +1499,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 57,
+      "index": 58,
       "abilityId": "COTTONDOWN",
       "name": "Cotton Down",
       "sourceFiles": [
@@ -1498,7 +1517,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 58,
+      "index": 59,
       "abilityId": "CRACKLINGKICK",
       "name": "Crackling Kick",
       "sourceFiles": [
@@ -1516,7 +1535,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 59,
+      "index": 60,
       "abilityId": "CRYOHEALING",
       "name": "Cryo Healing",
       "sourceFiles": [
@@ -1534,7 +1553,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 60,
+      "index": 61,
       "abilityId": "CRYSTALLIZE",
       "name": "Crystallize",
       "sourceFiles": [
@@ -1552,7 +1571,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 61,
+      "index": 62,
       "abilityId": "CUDCHEW",
       "name": "Cud Chew",
       "sourceFiles": [
@@ -1570,7 +1589,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 62,
+      "index": 63,
       "abilityId": "CURIOUSMEDICINE",
       "name": "Curious Medicine",
       "sourceFiles": [
@@ -1588,7 +1607,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 63,
+      "index": 64,
       "abilityId": "CURSEDBODY",
       "name": "Cursed Body",
       "sourceFiles": [
@@ -1606,7 +1625,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 64,
+      "index": 65,
       "abilityId": "CURSEDDEPTHS",
       "name": "Cursed Depths",
       "sourceFiles": [
@@ -1624,7 +1643,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 65,
+      "index": 66,
       "abilityId": "CUTECHARM",
       "name": "Cute Charm",
       "sourceFiles": [
@@ -1642,7 +1661,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 66,
+      "index": 67,
       "abilityId": "DAMP",
       "name": "Damp",
       "sourceFiles": [
@@ -1660,7 +1679,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 67,
+      "index": 68,
       "abilityId": "DANCER",
       "name": "Dancer",
       "sourceFiles": [
@@ -1678,7 +1697,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 68,
+      "index": 69,
       "abilityId": "DARKAURA",
       "name": "Dark Aura",
       "sourceFiles": [
@@ -1696,7 +1715,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 69,
+      "index": 70,
       "abilityId": "DAUNTLESSSHIELD",
       "name": "Dauntless Shield",
       "sourceFiles": [
@@ -1714,7 +1733,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 70,
+      "index": 71,
       "abilityId": "DAZZLING",
       "name": "Dazzling",
       "sourceFiles": [
@@ -1732,7 +1751,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 71,
+      "index": 72,
       "abilityId": "DEFEATIST",
       "name": "Defeatist",
       "sourceFiles": [
@@ -1750,7 +1769,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 72,
+      "index": 73,
       "abilityId": "DEFIANT",
       "name": "Defiant",
       "sourceFiles": [
@@ -1768,7 +1787,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 73,
+      "index": 74,
       "abilityId": "DELTASTREAM",
       "name": "Delta Stream",
       "sourceFiles": [
@@ -1786,7 +1805,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 74,
+      "index": 75,
       "abilityId": "DESOLATELAND",
       "name": "Desolate Land",
       "sourceFiles": [
@@ -1804,7 +1823,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 75,
+      "index": 76,
       "abilityId": "DIMENSIONALRIFT",
       "name": "Dimensional Rift",
       "sourceFiles": [
@@ -1822,7 +1841,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 76,
+      "index": 77,
       "abilityId": "DISGUISE",
       "name": "Disguise",
       "sourceFiles": [
@@ -1840,7 +1859,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 77,
+      "index": 78,
       "abilityId": "DOUBLECROSS",
       "name": "Double Cross",
       "sourceFiles": [
@@ -1858,7 +1877,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 78,
+      "index": 79,
       "abilityId": "DOWNLOAD",
       "name": "Download",
       "sourceFiles": [
@@ -1876,7 +1895,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 79,
+      "index": 80,
       "abilityId": "DRAGONSMAW",
       "name": "Dragon's Maw",
       "sourceFiles": [
@@ -1894,7 +1913,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 80,
+      "index": 81,
       "abilityId": "DRAGONIZE",
       "name": "Dragonize",
       "sourceFiles": [
@@ -1912,7 +1931,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 81,
+      "index": 82,
       "abilityId": "DRIZZLE",
       "name": "Drizzle",
       "sourceFiles": [
@@ -1930,7 +1949,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 82,
+      "index": 83,
       "abilityId": "DRONINGNOISE",
       "name": "Droning Noise",
       "sourceFiles": [
@@ -1948,7 +1967,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 83,
+      "index": 84,
       "abilityId": "DROUGHT",
       "name": "Drought",
       "sourceFiles": [
@@ -1966,7 +1985,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 84,
+      "index": 85,
       "abilityId": "DRYSKIN",
       "name": "Dry Skin",
       "sourceFiles": [
@@ -1984,7 +2003,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 85,
+      "index": 86,
       "abilityId": "DUALWIELD",
       "name": "Dual Wield",
       "sourceFiles": [
@@ -2002,7 +2021,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 86,
+      "index": 87,
       "abilityId": "EARLYBIRD",
       "name": "Early Bird",
       "sourceFiles": [
@@ -2020,7 +2039,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 87,
+      "index": 88,
       "abilityId": "EARTHEATER",
       "name": "Earth Eater",
       "sourceFiles": [
@@ -2038,7 +2057,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 88,
+      "index": 89,
       "abilityId": "EELEVATE",
       "name": "Eelevate",
       "sourceFiles": [
@@ -2056,7 +2075,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 89,
+      "index": 90,
       "abilityId": "EFFECTSPORE",
       "name": "Effect Spore",
       "sourceFiles": [
@@ -2074,7 +2093,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 90,
+      "index": 91,
       "abilityId": "ELECTRICGUARDIAN",
       "name": "Electric Guardian",
       "sourceFiles": [
@@ -2092,7 +2111,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 91,
+      "index": 92,
       "abilityId": "ELECTRICSURGE",
       "name": "Electric Surge",
       "sourceFiles": [
@@ -2110,7 +2129,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 92,
+      "index": 93,
       "abilityId": "ELECTRIFIEDFORCE",
       "name": "Electrified Force",
       "sourceFiles": [
@@ -2128,7 +2147,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 93,
+      "index": 94,
       "abilityId": "ELECTROMORPHOSIS",
       "name": "Electromorphosis",
       "sourceFiles": [
@@ -2146,7 +2165,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 94,
+      "index": 95,
       "abilityId": "EMBODYASPECT",
       "name": "Embody Aspect",
       "sourceFiles": [
@@ -2164,7 +2183,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 95,
+      "index": 96,
       "abilityId": "EMBODYASPECT_1",
       "name": "Embody Aspect",
       "sourceFiles": [
@@ -2182,7 +2201,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 96,
+      "index": 97,
       "abilityId": "EMBODYASPECT_2",
       "name": "Embody Aspect",
       "sourceFiles": [
@@ -2200,7 +2219,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 97,
+      "index": 98,
       "abilityId": "EMBODYASPECT_3",
       "name": "Embody Aspect",
       "sourceFiles": [
@@ -2218,7 +2237,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 98,
+      "index": 99,
       "abilityId": "EMERGENCYEXIT",
       "name": "Emergency Exit",
       "sourceFiles": [
@@ -2236,7 +2255,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 99,
+      "index": 100,
       "abilityId": "ETERNALPOWER",
       "name": "Eternal Power",
       "sourceFiles": [
@@ -2254,7 +2273,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 100,
+      "index": 101,
       "abilityId": "EXTERNALDEPENDANCY",
       "name": "External Dependency",
       "sourceFiles": [
@@ -2272,7 +2291,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 101,
+      "index": 102,
       "abilityId": "EXTREMEFOCUS",
       "name": "Extreme Focus",
       "sourceFiles": [
@@ -2290,7 +2309,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 102,
+      "index": 103,
       "abilityId": "FAIRYAURA",
       "name": "Fairy Aura",
       "sourceFiles": [
@@ -2308,7 +2327,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 103,
+      "index": 104,
       "abilityId": "FAULTYRECEIVER",
       "name": "Faulty Receiver",
       "sourceFiles": [
@@ -2326,7 +2345,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 104,
+      "index": 105,
       "abilityId": "FIERYSPIRIT",
       "name": "Fiery Spirit",
       "sourceFiles": [
@@ -2344,7 +2363,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 105,
+      "index": 106,
       "abilityId": "FILTER",
       "name": "Filter",
       "sourceFiles": [
@@ -2362,7 +2381,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 106,
+      "index": 107,
       "abilityId": "FIREMANE",
       "name": "Fire Mane",
       "sourceFiles": [
@@ -2380,7 +2399,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 107,
+      "index": 108,
       "abilityId": "FLAMEABSORB",
       "name": "Flame Absorb",
       "sourceFiles": [
@@ -2401,7 +2420,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 108,
+      "index": 109,
       "abilityId": "FLAMEBODY",
       "name": "Flame Body",
       "sourceFiles": [
@@ -2422,7 +2441,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 109,
+      "index": 110,
       "abilityId": "FLAMEWING",
       "name": "Flame Wing",
       "sourceFiles": [
@@ -2443,7 +2462,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 110,
+      "index": 111,
       "abilityId": "FLAREBOOST",
       "name": "Flare Boost",
       "sourceFiles": [
@@ -2461,7 +2480,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 111,
+      "index": 112,
       "abilityId": "FLAREFLIGHT",
       "name": "Flare Flight",
       "sourceFiles": [
@@ -2482,7 +2501,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 112,
+      "index": 113,
       "abilityId": "FLASHFIRE",
       "name": "Flash Fire",
       "sourceFiles": [
@@ -2500,7 +2519,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 113,
+      "index": 114,
       "abilityId": "FLOWERGIFT",
       "name": "Flower Gift",
       "sourceFiles": [
@@ -2518,7 +2537,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 114,
+      "index": 115,
       "abilityId": "FLOWERVEIL",
       "name": "Flower Veil",
       "sourceFiles": [
@@ -2536,7 +2555,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 115,
+      "index": 116,
       "abilityId": "FLUFFY",
       "name": "Fluffy",
       "sourceFiles": [
@@ -2554,7 +2573,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 116,
+      "index": 117,
       "abilityId": "FORECAST",
       "name": "Forecast",
       "sourceFiles": [
@@ -2572,7 +2591,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 117,
+      "index": 118,
       "abilityId": "FOREWARN",
       "name": "Forewarn",
       "sourceFiles": [
@@ -2590,7 +2609,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 118,
+      "index": 119,
       "abilityId": "FOUNDRY",
       "name": "Foundry",
       "sourceFiles": [
@@ -2611,7 +2630,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 119,
+      "index": 120,
       "abilityId": "FRIENDGUARD",
       "name": "Friend Guard",
       "sourceFiles": [
@@ -2629,7 +2648,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 120,
+      "index": 121,
       "abilityId": "FRISK",
       "name": "Frisk",
       "sourceFiles": [
@@ -2647,7 +2666,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 121,
+      "index": 122,
       "abilityId": "FROSTFLIGHT",
       "name": "Frost Flight",
       "sourceFiles": [
@@ -2665,7 +2684,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 122,
+      "index": 123,
       "abilityId": "FROZENYANG",
       "name": "Frozen Yang",
       "sourceFiles": [
@@ -2683,7 +2702,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 123,
+      "index": 124,
       "abilityId": "FROZENYIN",
       "name": "Frozen Yin",
       "sourceFiles": [
@@ -2701,7 +2720,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 124,
+      "index": 125,
       "abilityId": "FUELLEDBLAZE",
       "name": "Fuelled Blaze",
       "sourceFiles": [
@@ -2722,7 +2741,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 125,
+      "index": 126,
       "abilityId": "FULLMETALBODY",
       "name": "Full Metal Body",
       "sourceFiles": [
@@ -2740,7 +2759,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 126,
+      "index": 127,
       "abilityId": "FULLMOON",
       "name": "Full Moon",
       "sourceFiles": [
@@ -2758,7 +2777,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 127,
+      "index": 128,
       "abilityId": "FURCOAT",
       "name": "Fur Coat",
       "sourceFiles": [
@@ -2776,7 +2795,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 128,
+      "index": 129,
       "abilityId": "GALEWINGS",
       "name": "Gale Wings",
       "sourceFiles": [
@@ -2794,7 +2813,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 129,
+      "index": 130,
       "abilityId": "GALVANIZE",
       "name": "Galvanize",
       "sourceFiles": [
@@ -2812,7 +2831,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 130,
+      "index": 131,
       "abilityId": "GLACIALBODY",
       "name": "Glacial Body",
       "sourceFiles": [
@@ -2830,7 +2849,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 131,
+      "index": 132,
       "abilityId": "GLAREOFJUSTICE",
       "name": "Glare of Justice",
       "sourceFiles": [
@@ -2848,7 +2867,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 132,
+      "index": 133,
       "abilityId": "GLUTTONY",
       "name": "Gluttony",
       "sourceFiles": [
@@ -2866,7 +2885,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 133,
+      "index": 134,
       "abilityId": "GOODASGOLD",
       "name": "Good as Gold",
       "sourceFiles": [
@@ -2884,7 +2903,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 134,
+      "index": 135,
       "abilityId": "GOOEY",
       "name": "Gooey",
       "sourceFiles": [
@@ -2902,7 +2921,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 135,
+      "index": 136,
       "abilityId": "GORILLATACTICS",
       "name": "Gorilla Tactics",
       "sourceFiles": [
@@ -2920,7 +2939,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 136,
+      "index": 137,
       "abilityId": "GRASSPELT",
       "name": "Grass Pelt",
       "sourceFiles": [
@@ -2938,7 +2957,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 137,
+      "index": 138,
       "abilityId": "GRASSYGUARDIAN",
       "name": "Grassy Guardian",
       "sourceFiles": [
@@ -2956,7 +2975,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 138,
+      "index": 139,
       "abilityId": "GRASSYSURGE",
       "name": "Grassy Surge",
       "sourceFiles": [
@@ -2974,7 +2993,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 139,
+      "index": 140,
       "abilityId": "GRIMNEIGH",
       "name": "Grim Neigh",
       "sourceFiles": [
@@ -2992,7 +3011,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 140,
+      "index": 141,
       "abilityId": "GUARDDOG",
       "name": "Guard Dog",
       "sourceFiles": [
@@ -3010,7 +3029,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 141,
+      "index": 142,
       "abilityId": "GULPMISSILE",
       "name": "Gulp Missile",
       "sourceFiles": [
@@ -3028,7 +3047,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 142,
+      "index": 143,
       "abilityId": "GUTS",
       "name": "Guts",
       "sourceFiles": [
@@ -3046,7 +3065,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 143,
+      "index": 144,
       "abilityId": "HADRONENGINE",
       "name": "Hadron Engine",
       "sourceFiles": [
@@ -3064,7 +3083,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 144,
+      "index": 145,
       "abilityId": "HARVEST",
       "name": "Harvest",
       "sourceFiles": [
@@ -3082,7 +3101,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 145,
+      "index": 146,
       "abilityId": "HEALER",
       "name": "Healer",
       "sourceFiles": [
@@ -3100,7 +3119,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 146,
+      "index": 147,
       "abilityId": "HEATPROOF",
       "name": "Heatproof",
       "sourceFiles": [
@@ -3118,7 +3137,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 147,
+      "index": 148,
       "abilityId": "HEAVYMETAL",
       "name": "Heavy Metal",
       "sourceFiles": [
@@ -3136,7 +3155,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 148,
+      "index": 149,
       "abilityId": "HELLSBLAZE",
       "name": "Hell's Blaze",
       "sourceFiles": [
@@ -3157,7 +3176,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 149,
+      "index": 150,
       "abilityId": "HONEYGATHER",
       "name": "Honey Gather",
       "sourceFiles": [
@@ -3175,7 +3194,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 150,
+      "index": 151,
       "abilityId": "HOSPITALITY",
       "name": "Hospitality",
       "sourceFiles": [
@@ -3193,7 +3212,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 151,
+      "index": 152,
       "abilityId": "HUBRIS",
       "name": "Hubris",
       "sourceFiles": [
@@ -3211,7 +3230,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 152,
+      "index": 153,
       "abilityId": "HUGEPOWER",
       "name": "Huge Power",
       "sourceFiles": [
@@ -3229,7 +3248,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 153,
+      "index": 154,
       "abilityId": "HUNGERSWITCH",
       "name": "Hunger Switch",
       "sourceFiles": [
@@ -3247,7 +3266,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 154,
+      "index": 155,
       "abilityId": "HUSTLE",
       "name": "Hustle",
       "sourceFiles": [
@@ -3265,7 +3284,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 155,
+      "index": 156,
       "abilityId": "HYDRATION",
       "name": "Hydration",
       "sourceFiles": [
@@ -3283,7 +3302,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 156,
+      "index": 157,
       "abilityId": "HYPERCUTTER",
       "name": "Hyper Cutter",
       "sourceFiles": [
@@ -3301,7 +3320,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 157,
+      "index": 158,
       "abilityId": "ICEBODY",
       "name": "Ice Body",
       "sourceFiles": [
@@ -3319,7 +3338,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 158,
+      "index": 159,
       "abilityId": "ICEFACE",
       "name": "Ice Face",
       "sourceFiles": [
@@ -3337,7 +3356,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 159,
+      "index": 160,
       "abilityId": "ICESCALES",
       "name": "Ice Scales",
       "sourceFiles": [
@@ -3355,7 +3374,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 160,
+      "index": 161,
       "abilityId": "ILLUMINATE",
       "name": "Illuminate",
       "sourceFiles": [
@@ -3373,7 +3392,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 161,
+      "index": 162,
       "abilityId": "ILLUSION",
       "name": "Illusion",
       "sourceFiles": [
@@ -3391,7 +3410,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 162,
+      "index": 163,
       "abilityId": "IMMUNITY",
       "name": "Immunity",
       "sourceFiles": [
@@ -3409,7 +3428,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 163,
+      "index": 164,
       "abilityId": "IMPOSTER",
       "name": "Imposter",
       "sourceFiles": [
@@ -3427,7 +3446,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 164,
+      "index": 165,
       "abilityId": "INFERNALSURGE",
       "name": "Infernal Surge",
       "sourceFiles": [
@@ -3448,7 +3467,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 165,
+      "index": 166,
       "abilityId": "INFERNALTIDE",
       "name": "Infernal Tide",
       "sourceFiles": [
@@ -3469,7 +3488,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 166,
+      "index": 167,
       "abilityId": "INFILTRATOR",
       "name": "Infiltrator",
       "sourceFiles": [
@@ -3487,7 +3506,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 167,
+      "index": 168,
       "abilityId": "INNARDSOUT",
       "name": "Innards Out",
       "sourceFiles": [
@@ -3505,7 +3524,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 168,
+      "index": 169,
       "abilityId": "INNERFOCUS",
       "name": "Inner Focus",
       "sourceFiles": [
@@ -3523,7 +3542,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 169,
+      "index": 170,
       "abilityId": "INSOMNIA",
       "name": "Insomnia",
       "sourceFiles": [
@@ -3541,7 +3560,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 170,
+      "index": 171,
       "abilityId": "INTIMIDATE",
       "name": "Intimidate",
       "sourceFiles": [
@@ -3559,7 +3578,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 171,
+      "index": 172,
       "abilityId": "INTREPIDSWORD",
       "name": "Intrepid Sword",
       "sourceFiles": [
@@ -3577,7 +3596,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 172,
+      "index": 173,
       "abilityId": "IRONBARBS",
       "name": "Iron Barbs",
       "sourceFiles": [
@@ -3595,7 +3614,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 173,
+      "index": 174,
       "abilityId": "IRONFIST",
       "name": "Iron Fist",
       "sourceFiles": [
@@ -3613,7 +3632,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 174,
+      "index": 175,
       "abilityId": "JETSTREAM",
       "name": "Jetstream",
       "sourceFiles": [
@@ -3631,7 +3650,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 175,
+      "index": 176,
       "abilityId": "JOAT",
       "name": "Joat",
       "sourceFiles": [
@@ -3649,7 +3668,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 176,
+      "index": 177,
       "abilityId": "JOLTFLIGHT",
       "name": "Jolt Flight",
       "sourceFiles": [
@@ -3667,7 +3686,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 177,
+      "index": 178,
       "abilityId": "JUSTIFIED",
       "name": "Justified",
       "sourceFiles": [
@@ -3685,7 +3704,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 178,
+      "index": 179,
       "abilityId": "KEENEYE",
       "name": "Keen Eye",
       "sourceFiles": [
@@ -3703,7 +3722,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 179,
+      "index": 180,
       "abilityId": "KINGLYORDER",
       "name": "Kingly Order",
       "sourceFiles": [
@@ -3721,7 +3740,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 180,
+      "index": 181,
       "abilityId": "KLUTZ",
       "name": "Klutz",
       "sourceFiles": [
@@ -3739,7 +3758,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 181,
+      "index": 182,
       "abilityId": "LEAFGUARD",
       "name": "Leaf Guard",
       "sourceFiles": [
@@ -3757,7 +3776,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 182,
+      "index": 183,
       "abilityId": "LERNEAN",
       "name": "Lernean",
       "sourceFiles": [
@@ -3775,7 +3794,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 183,
+      "index": 184,
       "abilityId": "LEVITATE",
       "name": "Levitate",
       "sourceFiles": [
@@ -3793,7 +3812,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 184,
+      "index": 185,
       "abilityId": "LIBERO",
       "name": "Libero",
       "sourceFiles": [
@@ -3811,7 +3830,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 185,
+      "index": 186,
       "abilityId": "LIGHTMETAL",
       "name": "Light Metal",
       "sourceFiles": [
@@ -3829,7 +3848,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 186,
+      "index": 187,
       "abilityId": "LIGHTSIPHON",
       "name": "Light Siphon",
       "sourceFiles": [
@@ -3847,7 +3866,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 187,
+      "index": 188,
       "abilityId": "LIGHTNINGROD",
       "name": "Lightning Rod",
       "sourceFiles": [
@@ -3865,7 +3884,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 188,
+      "index": 189,
       "abilityId": "LIMBER",
       "name": "Limber",
       "sourceFiles": [
@@ -3883,7 +3902,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 189,
+      "index": 190,
       "abilityId": "LINGERINGAROMA",
       "name": "Lingering Aroma",
       "sourceFiles": [
@@ -3901,7 +3920,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 190,
+      "index": 191,
       "abilityId": "LIQUIDOOZE",
       "name": "Liquid Ooze",
       "sourceFiles": [
@@ -3919,7 +3938,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 191,
+      "index": 192,
       "abilityId": "LIQUIDVOICE",
       "name": "Liquid Voice",
       "sourceFiles": [
@@ -3937,7 +3956,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 192,
+      "index": 193,
       "abilityId": "LONGREACH",
       "name": "Long Reach",
       "sourceFiles": [
@@ -3955,7 +3974,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 193,
+      "index": 194,
       "abilityId": "LOVINGFORCE",
       "name": "Loving Force",
       "sourceFiles": [
@@ -3973,7 +3992,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 194,
+      "index": 195,
       "abilityId": "MAGICBOUNCE",
       "name": "Magic Bounce",
       "sourceFiles": [
@@ -3991,7 +4010,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 195,
+      "index": 196,
       "abilityId": "MAGICGUARD",
       "name": "Magic Guard",
       "sourceFiles": [
@@ -4009,7 +4028,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 196,
+      "index": 197,
       "abilityId": "MAGICIAN",
       "name": "Magician",
       "sourceFiles": [
@@ -4027,7 +4046,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 197,
+      "index": 198,
       "abilityId": "MAGMAARMOR",
       "name": "Magma Armor",
       "sourceFiles": [
@@ -4048,7 +4067,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 198,
+      "index": 199,
       "abilityId": "MAGNETPULL",
       "name": "Magnet Pull",
       "sourceFiles": [
@@ -4066,7 +4085,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 199,
+      "index": 200,
       "abilityId": "MARVELSCALE",
       "name": "Marvel Scale",
       "sourceFiles": [
@@ -4084,7 +4103,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 200,
+      "index": 201,
       "abilityId": "MEGALAUNCHER",
       "name": "Mega Launcher",
       "sourceFiles": [
@@ -4102,7 +4121,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 201,
+      "index": 202,
       "abilityId": "MEGASOL",
       "name": "Mega Sol",
       "sourceFiles": [
@@ -4123,7 +4142,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 202,
+      "index": 203,
       "abilityId": "MENACING",
       "name": "Menacing",
       "sourceFiles": [
@@ -4141,7 +4160,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 203,
+      "index": 204,
       "abilityId": "MERCILESS",
       "name": "Merciless",
       "sourceFiles": [
@@ -4159,7 +4178,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 204,
+      "index": 205,
       "abilityId": "METALLICBODY",
       "name": "Metallic Body",
       "sourceFiles": [
@@ -4177,7 +4196,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 205,
+      "index": 206,
       "abilityId": "METALLURGIC",
       "name": "Metallurgic",
       "sourceFiles": [
@@ -4195,7 +4214,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 206,
+      "index": 207,
       "abilityId": "MIMICRY",
       "name": "Mimicry",
       "sourceFiles": [
@@ -4213,7 +4232,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 207,
+      "index": 208,
       "abilityId": "MINDSEYE",
       "name": "Mind's Eye",
       "sourceFiles": [
@@ -4231,7 +4250,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 208,
+      "index": 209,
       "abilityId": "MINERALDEPOSIT",
       "name": "Mineral Deposit",
       "sourceFiles": [
@@ -4249,7 +4268,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 209,
+      "index": 210,
       "abilityId": "MINUS",
       "name": "Minus",
       "sourceFiles": [
@@ -4267,7 +4286,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 210,
+      "index": 211,
       "abilityId": "MIRRORARMOR",
       "name": "Mirror Armor",
       "sourceFiles": [
@@ -4285,7 +4304,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 211,
+      "index": 212,
       "abilityId": "MISTYGUARDIAN",
       "name": "Misty Guardian",
       "sourceFiles": [
@@ -4303,7 +4322,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 212,
+      "index": 213,
       "abilityId": "MISTYSURGE",
       "name": "Misty Surge",
       "sourceFiles": [
@@ -4321,7 +4340,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 213,
+      "index": 214,
       "abilityId": "MOLDBREAKER",
       "name": "Mold Breaker",
       "sourceFiles": [
@@ -4339,7 +4358,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 214,
+      "index": 215,
       "abilityId": "MOLTENSPLASH",
       "name": "Molten Splash",
       "sourceFiles": [
@@ -4357,7 +4376,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 215,
+      "index": 216,
       "abilityId": "MONKEYBUSINESS",
       "name": "Monkey Business",
       "sourceFiles": [
@@ -4375,7 +4394,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 216,
+      "index": 217,
       "abilityId": "MOODY",
       "name": "Moody",
       "sourceFiles": [
@@ -4393,7 +4412,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 217,
+      "index": 218,
       "abilityId": "MOTORDRIVE",
       "name": "Motor Drive",
       "sourceFiles": [
@@ -4411,7 +4430,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 218,
+      "index": 219,
       "abilityId": "MOUNTAINEER",
       "name": "Mountaineer",
       "sourceFiles": [
@@ -4429,7 +4448,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 219,
+      "index": 220,
       "abilityId": "MOXIE",
       "name": "Moxie",
       "sourceFiles": [
@@ -4447,7 +4466,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 220,
+      "index": 221,
       "abilityId": "MULTISCALE",
       "name": "Multiscale",
       "sourceFiles": [
@@ -4465,7 +4484,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 221,
+      "index": 222,
       "abilityId": "MULTITYPE",
       "name": "Multitype",
       "sourceFiles": [
@@ -4483,7 +4502,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 222,
+      "index": 223,
       "abilityId": "MUMMY",
       "name": "Mummy",
       "sourceFiles": [
@@ -4501,7 +4520,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 223,
+      "index": 224,
       "abilityId": "MURKYWAKE",
       "name": "Murky Wake",
       "sourceFiles": [
@@ -4519,7 +4538,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 224,
+      "index": 225,
       "abilityId": "MYCELIUMMIGHT",
       "name": "Mycelium Might",
       "sourceFiles": [
@@ -4537,7 +4556,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 225,
+      "index": 226,
       "abilityId": "MYSTICENERGY",
       "name": "Mystic Energy",
       "sourceFiles": [
@@ -4555,7 +4574,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 226,
+      "index": 227,
       "abilityId": "NATURALCURE",
       "name": "Natural Cure",
       "sourceFiles": [
@@ -4573,7 +4592,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 227,
+      "index": 228,
       "abilityId": "NEUROFORCE",
       "name": "Neuroforce",
       "sourceFiles": [
@@ -4591,7 +4610,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 228,
+      "index": 229,
       "abilityId": "NEUTRALIZINGGAS",
       "name": "Neutralizing Gas",
       "sourceFiles": [
@@ -4609,7 +4628,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 229,
+      "index": 230,
       "abilityId": "NOGUARD",
       "name": "No Guard",
       "sourceFiles": [
@@ -4627,7 +4646,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 230,
+      "index": 231,
       "abilityId": "NORMALIZE",
       "name": "Normalize",
       "sourceFiles": [
@@ -4645,7 +4664,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 231,
+      "index": 232,
       "abilityId": "OBLIVIOUS",
       "name": "Oblivious",
       "sourceFiles": [
@@ -4663,7 +4682,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 232,
+      "index": 233,
       "abilityId": "OPPORTUNIST",
       "name": "Opportunist",
       "sourceFiles": [
@@ -4681,7 +4700,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 233,
+      "index": 234,
       "abilityId": "ORICHALCUMPULSE",
       "name": "Orichalcum Pulse",
       "sourceFiles": [
@@ -4699,7 +4718,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 234,
+      "index": 235,
       "abilityId": "OVERCHARGE",
       "name": "Overcharge",
       "sourceFiles": [
@@ -4717,7 +4736,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 235,
+      "index": 236,
       "abilityId": "OVERCOAT",
       "name": "Overcoat",
       "sourceFiles": [
@@ -4735,7 +4754,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 236,
+      "index": 237,
       "abilityId": "OVERGROW",
       "name": "Overgrow",
       "sourceFiles": [
@@ -4753,7 +4772,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 237,
+      "index": 238,
       "abilityId": "OVERWHELMINGBLAZE",
       "name": "Overwhelming Blaze",
       "sourceFiles": [
@@ -4771,7 +4790,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 238,
+      "index": 239,
       "abilityId": "OVERWHELMINGFROST",
       "name": "Overwhelming Frost",
       "sourceFiles": [
@@ -4789,7 +4808,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 239,
+      "index": 240,
       "abilityId": "OVERWHELMINGVOLTAGE",
       "name": "Overwhelming Voltage",
       "sourceFiles": [
@@ -4807,7 +4826,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 240,
+      "index": 241,
       "abilityId": "OWNTEMPO",
       "name": "Own Tempo",
       "sourceFiles": [
@@ -4825,7 +4844,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 241,
+      "index": 242,
       "abilityId": "PARENTALBOND",
       "name": "Parental Bond",
       "sourceFiles": [
@@ -4843,7 +4862,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 242,
+      "index": 243,
       "abilityId": "PASTELVEIL",
       "name": "Pastel Veil",
       "sourceFiles": [
@@ -4861,7 +4880,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 243,
+      "index": 244,
       "abilityId": "PERISHBODY",
       "name": "Perish Body",
       "sourceFiles": [
@@ -4879,7 +4898,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 244,
+      "index": 245,
       "abilityId": "PETRIFY",
       "name": "Petrify",
       "sourceFiles": [
@@ -4897,7 +4916,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 245,
+      "index": 246,
       "abilityId": "PHANTOMCURRENT",
       "name": "Phantom Current",
       "sourceFiles": [
@@ -4915,7 +4934,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 246,
+      "index": 247,
       "abilityId": "PICKPOCKET",
       "name": "Pickpocket",
       "sourceFiles": [
@@ -4933,7 +4952,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 247,
+      "index": 248,
       "abilityId": "PICKUP",
       "name": "Pickup",
       "sourceFiles": [
@@ -4951,7 +4970,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 248,
+      "index": 249,
       "abilityId": "PIERCINGDRILL",
       "name": "Piercing Drill",
       "sourceFiles": [
@@ -4969,7 +4988,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 249,
+      "index": 250,
       "abilityId": "PIXILATE",
       "name": "Pixilate",
       "sourceFiles": [
@@ -4987,7 +5006,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 250,
+      "index": 251,
       "abilityId": "PLUS",
       "name": "Plus",
       "sourceFiles": [
@@ -5005,7 +5024,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 251,
+      "index": 252,
       "abilityId": "POISONABSORB",
       "name": "Poison Absorb",
       "sourceFiles": [
@@ -5023,7 +5042,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 252,
+      "index": 253,
       "abilityId": "POISONHEAL",
       "name": "Poison Heal",
       "sourceFiles": [
@@ -5041,7 +5060,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 253,
+      "index": 254,
       "abilityId": "POISONPOINT",
       "name": "Poison Point",
       "sourceFiles": [
@@ -5059,7 +5078,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 254,
+      "index": 255,
       "abilityId": "POISONPUPPETEER",
       "name": "Poison Puppeteer",
       "sourceFiles": [
@@ -5077,7 +5096,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 255,
+      "index": 256,
       "abilityId": "POISONTOUCH",
       "name": "Poison Touch",
       "sourceFiles": [
@@ -5095,7 +5114,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 256,
+      "index": 257,
       "abilityId": "POTENTPOISON",
       "name": "Potent Poison",
       "sourceFiles": [
@@ -5113,7 +5132,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 257,
+      "index": 258,
       "abilityId": "POWERCONSTRUCT",
       "name": "Power Construct",
       "sourceFiles": [
@@ -5131,7 +5150,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 258,
+      "index": 259,
       "abilityId": "POWEROFALCHEMY",
       "name": "Power of Alchemy",
       "sourceFiles": [
@@ -5149,7 +5168,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 259,
+      "index": 260,
       "abilityId": "POWERSPOT",
       "name": "Power Spot",
       "sourceFiles": [
@@ -5167,7 +5186,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 260,
+      "index": 261,
       "abilityId": "POWERSURGE",
       "name": "Power Surge",
       "sourceFiles": [
@@ -5185,7 +5204,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 261,
+      "index": 262,
       "abilityId": "PRANKSTER",
       "name": "Prankster",
       "sourceFiles": [
@@ -5203,7 +5222,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 262,
+      "index": 263,
       "abilityId": "PRESSURE",
       "name": "Pressure",
       "sourceFiles": [
@@ -5221,7 +5240,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 263,
+      "index": 264,
       "abilityId": "PRIMORDIALSEA",
       "name": "Primordial Sea",
       "sourceFiles": [
@@ -5239,7 +5258,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 264,
+      "index": 265,
       "abilityId": "PRISMARMOR",
       "name": "Prism Armor",
       "sourceFiles": [
@@ -5257,7 +5276,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 265,
+      "index": 266,
       "abilityId": "PRISMGUARD",
       "name": "Prism Guard",
       "sourceFiles": [
@@ -5275,7 +5294,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 266,
+      "index": 267,
       "abilityId": "PROPELLERTAIL",
       "name": "Propeller Tail",
       "sourceFiles": [
@@ -5293,7 +5312,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 267,
+      "index": 268,
       "abilityId": "PROTEAN",
       "name": "Protean",
       "sourceFiles": [
@@ -5311,7 +5330,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 268,
+      "index": 269,
       "abilityId": "PROTOSYNTHESIS",
       "name": "Protosynthesis",
       "sourceFiles": [
@@ -5329,7 +5348,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 269,
+      "index": 270,
       "abilityId": "PSYCHICGUARDIAN",
       "name": "Psychic Guardian",
       "sourceFiles": [
@@ -5347,7 +5366,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 270,
+      "index": 271,
       "abilityId": "PSYCHICSURGE",
       "name": "Psychic Surge",
       "sourceFiles": [
@@ -5365,7 +5384,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 271,
+      "index": 272,
       "abilityId": "PUNKROCK",
       "name": "Punk Rock",
       "sourceFiles": [
@@ -5383,7 +5402,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 272,
+      "index": 273,
       "abilityId": "PUREPOWER",
       "name": "Pure Power",
       "sourceFiles": [
@@ -5401,7 +5420,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 273,
+      "index": 274,
       "abilityId": "PURIFYINGBARK",
       "name": "Purifying Bark",
       "sourceFiles": [
@@ -5419,7 +5438,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 274,
+      "index": 275,
       "abilityId": "PURIFYINGSALT",
       "name": "Purifying Salt",
       "sourceFiles": [
@@ -5437,7 +5456,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 275,
+      "index": 276,
       "abilityId": "QUARKDRIVE",
       "name": "Quark Drive",
       "sourceFiles": [
@@ -5455,7 +5474,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 276,
+      "index": 277,
       "abilityId": "QUEENLYMAJESTY",
       "name": "Queenly Majesty",
       "sourceFiles": [
@@ -5473,7 +5492,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 277,
+      "index": 278,
       "abilityId": "QUICKDRAW",
       "name": "Quick Draw",
       "sourceFiles": [
@@ -5491,7 +5510,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 278,
+      "index": 279,
       "abilityId": "QUICKFEET",
       "name": "Quick Feet",
       "sourceFiles": [
@@ -5509,7 +5528,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 279,
+      "index": 280,
       "abilityId": "RADIANTSUN",
       "name": "Radiant Sun",
       "sourceFiles": [
@@ -5527,7 +5546,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 280,
+      "index": 281,
       "abilityId": "RAINDISH",
       "name": "Rain Dish",
       "sourceFiles": [
@@ -5545,7 +5564,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 281,
+      "index": 282,
       "abilityId": "RATTLED",
       "name": "Rattled",
       "sourceFiles": [
@@ -5563,7 +5582,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 282,
+      "index": 283,
       "abilityId": "REALITYSHATTER",
       "name": "Reality Shatter",
       "sourceFiles": [
@@ -5581,7 +5600,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 283,
+      "index": 284,
       "abilityId": "RECEIVER",
       "name": "Receiver",
       "sourceFiles": [
@@ -5599,7 +5618,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 284,
+      "index": 285,
       "abilityId": "RECKLESS",
       "name": "Reckless",
       "sourceFiles": [
@@ -5617,7 +5636,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 285,
+      "index": 286,
       "abilityId": "REFRIGERATE",
       "name": "Refrigerate",
       "sourceFiles": [
@@ -5635,7 +5654,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 286,
+      "index": 287,
       "abilityId": "REGENERATOR",
       "name": "Regenerator",
       "sourceFiles": [
@@ -5653,7 +5672,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 287,
+      "index": 288,
       "abilityId": "RIPEN",
       "name": "Ripen",
       "sourceFiles": [
@@ -5671,7 +5690,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 288,
+      "index": 289,
       "abilityId": "RIVALRY",
       "name": "Rivalry",
       "sourceFiles": [
@@ -5689,7 +5708,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 289,
+      "index": 290,
       "abilityId": "RKSSYSTEM",
       "name": "RKS System",
       "sourceFiles": [
@@ -5707,7 +5726,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 290,
+      "index": 291,
       "abilityId": "ROCKHEAD",
       "name": "Rock Head",
       "sourceFiles": [
@@ -5725,7 +5744,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 291,
+      "index": 292,
       "abilityId": "ROCKYPAYLOAD",
       "name": "Rocky Payload",
       "sourceFiles": [
@@ -5743,7 +5762,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 292,
+      "index": 293,
       "abilityId": "ROUGHSKIN",
       "name": "Rough Skin",
       "sourceFiles": [
@@ -5761,7 +5780,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 293,
+      "index": 294,
       "abilityId": "RUNAWAY",
       "name": "Run Away",
       "sourceFiles": [
@@ -5779,7 +5798,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 294,
+      "index": 295,
       "abilityId": "SANDFORCE",
       "name": "Sand Force",
       "sourceFiles": [
@@ -5797,7 +5816,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 295,
+      "index": 296,
       "abilityId": "SANDRUSH",
       "name": "Sand Rush",
       "sourceFiles": [
@@ -5815,7 +5834,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 296,
+      "index": 297,
       "abilityId": "SANDSPIT",
       "name": "Sand Spit",
       "sourceFiles": [
@@ -5833,7 +5852,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 297,
+      "index": 298,
       "abilityId": "SANDSTREAM",
       "name": "Sand Stream",
       "sourceFiles": [
@@ -5851,7 +5870,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 298,
+      "index": 299,
       "abilityId": "SANDVEIL",
       "name": "Sand Veil",
       "sourceFiles": [
@@ -5869,7 +5888,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 299,
+      "index": 300,
       "abilityId": "SAPSIPPER",
       "name": "Sap Sipper",
       "sourceFiles": [
@@ -5887,7 +5906,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 300,
+      "index": 301,
       "abilityId": "SCHOOLING",
       "name": "Schooling",
       "sourceFiles": [
@@ -5905,7 +5924,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 301,
+      "index": 302,
       "abilityId": "SCRAPPY",
       "name": "Scrappy",
       "sourceFiles": [
@@ -5923,7 +5942,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 302,
+      "index": 303,
       "abilityId": "SCREENCLEANER",
       "name": "Screen Cleaner",
       "sourceFiles": [
@@ -5941,7 +5960,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 303,
+      "index": 304,
       "abilityId": "SEADIVER",
       "name": "Sea Diver",
       "sourceFiles": [
@@ -5959,7 +5978,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 304,
+      "index": 305,
       "abilityId": "SEEDSOWER",
       "name": "Seed Sower",
       "sourceFiles": [
@@ -5977,7 +5996,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 305,
+      "index": 306,
       "abilityId": "SEISMICFORCE",
       "name": "Seismic Force",
       "sourceFiles": [
@@ -5995,7 +6014,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 306,
+      "index": 307,
       "abilityId": "SERENEBLESSING",
       "name": "Serene Blessing",
       "sourceFiles": [
@@ -6013,7 +6032,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 307,
+      "index": 308,
       "abilityId": "SERENEGRACE",
       "name": "Serene Grace",
       "sourceFiles": [
@@ -6031,7 +6050,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 308,
+      "index": 309,
       "abilityId": "SHADOWSHIELD",
       "name": "Shadow Shield",
       "sourceFiles": [
@@ -6049,7 +6068,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 309,
+      "index": 310,
       "abilityId": "SHADOWTAG",
       "name": "Shadow Tag",
       "sourceFiles": [
@@ -6067,7 +6086,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 310,
+      "index": 311,
       "abilityId": "SHADOWVEIL",
       "name": "Shadow Veil",
       "sourceFiles": [
@@ -6085,7 +6104,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 311,
+      "index": 312,
       "abilityId": "SHALLOWNESS",
       "name": "Shallowness",
       "sourceFiles": [
@@ -6103,7 +6122,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 312,
+      "index": 313,
       "abilityId": "SHAPESHIFTER",
       "name": "Shape-Shifter",
       "sourceFiles": [
@@ -6121,7 +6140,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 313,
+      "index": 314,
       "abilityId": "SHARPNESS",
       "name": "Sharpness",
       "sourceFiles": [
@@ -6139,7 +6158,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 314,
+      "index": 315,
       "abilityId": "SHEDSKIN",
       "name": "Shed Skin",
       "sourceFiles": [
@@ -6157,7 +6176,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 315,
+      "index": 316,
       "abilityId": "SHEERFORCE",
       "name": "Sheer Force",
       "sourceFiles": [
@@ -6175,7 +6194,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 316,
+      "index": 317,
       "abilityId": "SHELLARMOR",
       "name": "Shell Armor",
       "sourceFiles": [
@@ -6193,7 +6212,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 317,
+      "index": 318,
       "abilityId": "SHIELDDUST",
       "name": "Shield Dust",
       "sourceFiles": [
@@ -6211,7 +6230,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 318,
+      "index": 319,
       "abilityId": "SHIELDSDOWN",
       "name": "Shields Down",
       "sourceFiles": [
@@ -6229,7 +6248,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 319,
+      "index": 320,
       "abilityId": "SIMPLE",
       "name": "Simple",
       "sourceFiles": [
@@ -6247,7 +6266,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 320,
+      "index": 321,
       "abilityId": "SINISTERAURA",
       "name": "Sinister Aura",
       "sourceFiles": [
@@ -6265,7 +6284,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 321,
+      "index": 322,
       "abilityId": "SKILLLINK",
       "name": "Skill Link",
       "sourceFiles": [
@@ -6283,7 +6302,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 322,
+      "index": 323,
       "abilityId": "SKYFORCE",
       "name": "Sky Force",
       "sourceFiles": [
@@ -6301,7 +6320,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 323,
+      "index": 324,
       "abilityId": "SLOWSTART",
       "name": "Slow Start",
       "sourceFiles": [
@@ -6319,7 +6338,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 324,
+      "index": 325,
       "abilityId": "SLUSHRUSH",
       "name": "Slush Rush",
       "sourceFiles": [
@@ -6337,7 +6356,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 325,
+      "index": 326,
       "abilityId": "SNIPER",
       "name": "Sniper",
       "sourceFiles": [
@@ -6355,7 +6374,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 326,
+      "index": 327,
       "abilityId": "SNOWCLOAK",
       "name": "Snow Cloak",
       "sourceFiles": [
@@ -6373,7 +6392,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 327,
+      "index": 328,
       "abilityId": "SNOWWARNING",
       "name": "Snow Warning",
       "sourceFiles": [
@@ -6391,7 +6410,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 328,
+      "index": 329,
       "abilityId": "SOLARPOWER",
       "name": "Solar Power",
       "sourceFiles": [
@@ -6409,7 +6428,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 329,
+      "index": 330,
       "abilityId": "SOLIDROCK",
       "name": "Solid Rock",
       "sourceFiles": [
@@ -6427,7 +6446,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 330,
+      "index": 331,
       "abilityId": "SOULHEART",
       "name": "Soul-Heart",
       "sourceFiles": [
@@ -6445,7 +6464,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 331,
+      "index": 332,
       "abilityId": "SOUNDPROOF",
       "name": "Soundproof",
       "sourceFiles": [
@@ -6463,7 +6482,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 332,
+      "index": 333,
       "abilityId": "SPACIALSHIFT",
       "name": "Spacial Shift",
       "sourceFiles": [
@@ -6481,7 +6500,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 333,
+      "index": 334,
       "abilityId": "SPECTRALIZE",
       "name": "Spectralize",
       "sourceFiles": [
@@ -6499,7 +6518,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 334,
+      "index": 335,
       "abilityId": "SPEEDBOOST",
       "name": "Speed Boost",
       "sourceFiles": [
@@ -6517,7 +6536,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 335,
+      "index": 336,
       "abilityId": "SPICYSPRAY",
       "name": "Spicy Spray",
       "sourceFiles": [
@@ -6535,7 +6554,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 336,
+      "index": 337,
       "abilityId": "STAKEOUT",
       "name": "Stakeout",
       "sourceFiles": [
@@ -6553,7 +6572,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 337,
+      "index": 338,
       "abilityId": "STALL",
       "name": "Stall",
       "sourceFiles": [
@@ -6571,7 +6590,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 338,
+      "index": 339,
       "abilityId": "STALWART",
       "name": "Stalwart",
       "sourceFiles": [
@@ -6589,7 +6608,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 339,
+      "index": 340,
       "abilityId": "STAMINA",
       "name": "Stamina",
       "sourceFiles": [
@@ -6607,7 +6626,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 340,
+      "index": 341,
       "abilityId": "STANCECHANGE",
       "name": "Stance Change",
       "sourceFiles": [
@@ -6625,7 +6644,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 341,
+      "index": 342,
       "abilityId": "STARLIGHT",
       "name": "Starlight",
       "sourceFiles": [
@@ -6643,7 +6662,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 342,
+      "index": 343,
       "abilityId": "STATIC",
       "name": "Static",
       "sourceFiles": [
@@ -6661,7 +6680,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 343,
+      "index": 344,
       "abilityId": "STEADFAST",
       "name": "Steadfast",
       "sourceFiles": [
@@ -6679,7 +6698,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 344,
+      "index": 345,
       "abilityId": "STEAMENGINE",
       "name": "Steam Engine",
       "sourceFiles": [
@@ -6700,7 +6719,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 345,
+      "index": 346,
       "abilityId": "STEELWORKER",
       "name": "Steelworker",
       "sourceFiles": [
@@ -6718,7 +6737,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 346,
+      "index": 347,
       "abilityId": "STEELYSPIRIT",
       "name": "Steely Spirit",
       "sourceFiles": [
@@ -6736,7 +6755,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 347,
+      "index": 348,
       "abilityId": "STENCH",
       "name": "Stench",
       "sourceFiles": [
@@ -6754,7 +6773,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 348,
+      "index": 349,
       "abilityId": "STICKYHOLD",
       "name": "Sticky Hold",
       "sourceFiles": [
@@ -6772,7 +6791,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 349,
+      "index": 350,
       "abilityId": "STORMDRAIN",
       "name": "Storm Drain",
       "sourceFiles": [
@@ -6790,7 +6809,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 350,
+      "index": 351,
       "abilityId": "STORMFRONT",
       "name": "Storm Front",
       "sourceFiles": [
@@ -6808,7 +6827,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 351,
+      "index": 352,
       "abilityId": "STRIKINGFIST",
       "name": "Striking Fist",
       "sourceFiles": [
@@ -6826,7 +6845,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 352,
+      "index": 353,
       "abilityId": "STRONGJAW",
       "name": "Strong Jaw",
       "sourceFiles": [
@@ -6844,7 +6863,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 353,
+      "index": 354,
       "abilityId": "STURDY",
       "name": "Sturdy",
       "sourceFiles": [
@@ -6862,7 +6881,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 354,
+      "index": 355,
       "abilityId": "SUCTIONCUPS",
       "name": "Suction Cups",
       "sourceFiles": [
@@ -6880,7 +6899,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 355,
+      "index": 356,
       "abilityId": "SUPERLUCK",
       "name": "Super Luck",
       "sourceFiles": [
@@ -6898,7 +6917,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 356,
+      "index": 357,
       "abilityId": "SUPERSWEETSYRUP",
       "name": "Supersweet Syrup",
       "sourceFiles": [
@@ -6916,7 +6935,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 357,
+      "index": 358,
       "abilityId": "SUPREMEOVERLORD",
       "name": "Supreme Overlord",
       "sourceFiles": [
@@ -6934,7 +6953,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 358,
+      "index": 359,
       "abilityId": "SURGESURFER",
       "name": "Surge Surfer",
       "sourceFiles": [
@@ -6952,7 +6971,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 359,
+      "index": 360,
       "abilityId": "SWARM",
       "name": "Swarm",
       "sourceFiles": [
@@ -6970,7 +6989,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 360,
+      "index": 361,
       "abilityId": "SWEETDREAMS",
       "name": "Sweet Dreams",
       "sourceFiles": [
@@ -6988,7 +7007,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 361,
+      "index": 362,
       "abilityId": "SWEETVEIL",
       "name": "Sweet Veil",
       "sourceFiles": [
@@ -7006,7 +7025,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 362,
+      "index": 363,
       "abilityId": "SWIFTSWIM",
       "name": "Swift Swim",
       "sourceFiles": [
@@ -7024,7 +7043,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 363,
+      "index": 364,
       "abilityId": "SWORDOFRUIN",
       "name": "Sword of Ruin",
       "sourceFiles": [
@@ -7042,7 +7061,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 364,
+      "index": 365,
       "abilityId": "SYMBIOSIS",
       "name": "Symbiosis",
       "sourceFiles": [
@@ -7060,7 +7079,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 365,
+      "index": 366,
       "abilityId": "SYNCHRONIZE",
       "name": "Synchronize",
       "sourceFiles": [
@@ -7078,7 +7097,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 366,
+      "index": 367,
       "abilityId": "TABLETSOFRUIN",
       "name": "Tablets of Ruin",
       "sourceFiles": [
@@ -7096,7 +7115,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 367,
+      "index": 368,
       "abilityId": "TANGLEDFEET",
       "name": "Tangled Feet",
       "sourceFiles": [
@@ -7114,7 +7133,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 368,
+      "index": 369,
       "abilityId": "TANGLEDROOTS",
       "name": "Tangled Roots",
       "sourceFiles": [
@@ -7132,7 +7151,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 369,
+      "index": 370,
       "abilityId": "TANGLINGHAIR",
       "name": "Tangling Hair",
       "sourceFiles": [
@@ -7150,7 +7169,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 370,
+      "index": 371,
       "abilityId": "TANGLINGROOTS",
       "name": "Tangling Roots",
       "sourceFiles": [
@@ -7168,7 +7187,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 371,
+      "index": 372,
       "abilityId": "TECHNICIAN",
       "name": "Technician",
       "sourceFiles": [
@@ -7186,7 +7205,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 372,
+      "index": 373,
       "abilityId": "TELEPATHY",
       "name": "Telepathy",
       "sourceFiles": [
@@ -7204,7 +7223,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 373,
+      "index": 374,
       "abilityId": "TEMPESTFORCE",
       "name": "Tempest Force",
       "sourceFiles": [
@@ -7222,7 +7241,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 374,
+      "index": 375,
       "abilityId": "TEMPORALSHIFT",
       "name": "Temporal Shift",
       "sourceFiles": [
@@ -7240,7 +7259,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 375,
+      "index": 376,
       "abilityId": "TERASHELL",
       "name": "Tera Shell",
       "sourceFiles": [
@@ -7258,7 +7277,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 376,
+      "index": 377,
       "abilityId": "TERASHIFT",
       "name": "Tera Shift",
       "sourceFiles": [
@@ -7276,7 +7295,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 377,
+      "index": 378,
       "abilityId": "TERAFORMZERO",
       "name": "Teraform Zero",
       "sourceFiles": [
@@ -7294,7 +7313,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 378,
+      "index": 379,
       "abilityId": "TERAVOLT",
       "name": "Teravolt",
       "sourceFiles": [
@@ -7312,7 +7331,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 379,
+      "index": 380,
       "abilityId": "THERMALEXCHANGE",
       "name": "Thermal Exchange",
       "sourceFiles": [
@@ -7330,7 +7349,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 380,
+      "index": 381,
       "abilityId": "THICKFAT",
       "name": "Thick Fat",
       "sourceFiles": [
@@ -7348,7 +7367,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 381,
+      "index": 382,
       "abilityId": "THUNDEROUSCRY",
       "name": "Thunderous Cry",
       "sourceFiles": [
@@ -7366,7 +7385,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 382,
+      "index": 383,
       "abilityId": "TIMELEAP",
       "name": "Time Leap",
       "sourceFiles": [
@@ -7384,7 +7403,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 383,
+      "index": 384,
       "abilityId": "TINTEDLENS",
       "name": "Tinted Lens",
       "sourceFiles": [
@@ -7402,7 +7421,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 384,
+      "index": 385,
       "abilityId": "TITANICGRIP",
       "name": "Titanic Grip",
       "sourceFiles": [
@@ -7420,7 +7439,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 385,
+      "index": 386,
       "abilityId": "TORRENT",
       "name": "Torrent",
       "sourceFiles": [
@@ -7438,7 +7457,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 386,
+      "index": 387,
       "abilityId": "TOUGHCLAWS",
       "name": "Tough Claws",
       "sourceFiles": [
@@ -7456,7 +7475,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 387,
+      "index": 388,
       "abilityId": "TOXICBOOST",
       "name": "Toxic Boost",
       "sourceFiles": [
@@ -7474,7 +7493,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 388,
+      "index": 389,
       "abilityId": "TOXICCHAIN",
       "name": "Toxic Chain",
       "sourceFiles": [
@@ -7492,7 +7511,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 389,
+      "index": 390,
       "abilityId": "TOXICDEBRIS",
       "name": "Toxic Debris",
       "sourceFiles": [
@@ -7510,7 +7529,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 390,
+      "index": 391,
       "abilityId": "TRACE",
       "name": "Trace",
       "sourceFiles": [
@@ -7528,7 +7547,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 391,
+      "index": 392,
       "abilityId": "TRANSISTOR",
       "name": "Transistor",
       "sourceFiles": [
@@ -7546,7 +7565,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 392,
+      "index": 393,
       "abilityId": "TREACHORUSDROUGHT",
       "name": "Treacherous Drought",
       "sourceFiles": [
@@ -7564,7 +7583,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 393,
+      "index": 394,
       "abilityId": "TRIAGE",
       "name": "Triage",
       "sourceFiles": [
@@ -7582,7 +7601,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 394,
+      "index": 395,
       "abilityId": "TRUANT",
       "name": "Truant",
       "sourceFiles": [
@@ -7600,7 +7619,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 395,
+      "index": 396,
       "abilityId": "TURBOBLAZE",
       "name": "Turboblaze",
       "sourceFiles": [
@@ -7618,7 +7637,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 396,
+      "index": 397,
       "abilityId": "UMBRALWALTZ",
       "name": "Umbral Waltz",
       "sourceFiles": [
@@ -7636,7 +7655,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 397,
+      "index": 398,
       "abilityId": "UNAWARE",
       "name": "Unaware",
       "sourceFiles": [
@@ -7654,7 +7673,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 398,
+      "index": 399,
       "abilityId": "UNBURDEN",
       "name": "Unburden",
       "sourceFiles": [
@@ -7672,7 +7691,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 399,
+      "index": 400,
       "abilityId": "UNDERWEATHER",
       "name": "Under Weather",
       "sourceFiles": [
@@ -7690,7 +7709,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 400,
+      "index": 401,
       "abilityId": "UNDERHANDED",
       "name": "Underhanded",
       "sourceFiles": [
@@ -7708,7 +7727,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 401,
+      "index": 402,
       "abilityId": "UNNERVE",
       "name": "Unnerve",
       "sourceFiles": [
@@ -7726,7 +7745,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 402,
+      "index": 403,
       "abilityId": "UNPREDICTABLE",
       "name": "Unpredictable",
       "sourceFiles": [
@@ -7744,7 +7763,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 403,
+      "index": 404,
       "abilityId": "UNSEENFIST",
       "name": "Unseen Fist",
       "sourceFiles": [
@@ -7762,7 +7781,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 404,
+      "index": 405,
       "abilityId": "VAMPIRICFANG",
       "name": "Vampiric Fang",
       "sourceFiles": [
@@ -7780,7 +7799,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 405,
+      "index": 406,
       "abilityId": "VENGEFULSPIRIT",
       "name": "Vengeful Spirit",
       "sourceFiles": [
@@ -7798,7 +7817,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 406,
+      "index": 407,
       "abilityId": "VENGENCE",
       "name": "Vengence",
       "sourceFiles": [
@@ -7816,7 +7835,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 407,
+      "index": 408,
       "abilityId": "VESSELOFRUIN",
       "name": "Vessel of Ruin",
       "sourceFiles": [
@@ -7834,7 +7853,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 408,
+      "index": 409,
       "abilityId": "VICTORYSTAR",
       "name": "Victory Star",
       "sourceFiles": [
@@ -7855,7 +7874,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 409,
+      "index": 410,
       "abilityId": "VITALSPIRIT",
       "name": "Vital Spirit",
       "sourceFiles": [
@@ -7873,7 +7892,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 410,
+      "index": 411,
       "abilityId": "VOLCANICOVERDRIVE",
       "name": "Volcanic Overdrive",
       "sourceFiles": [
@@ -7894,7 +7913,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 411,
+      "index": 412,
       "abilityId": "VOLCANICROAR",
       "name": "Volcanic Roar",
       "sourceFiles": [
@@ -7912,7 +7931,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 412,
+      "index": 413,
       "abilityId": "VOLTABSORB",
       "name": "Volt Absorb",
       "sourceFiles": [
@@ -7930,7 +7949,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 413,
+      "index": 414,
       "abilityId": "WANDERINGSPIRIT",
       "name": "Wandering Spirit",
       "sourceFiles": [
@@ -7948,7 +7967,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 414,
+      "index": 415,
       "abilityId": "WARRIORDANCER",
       "name": "Warrior Dancer",
       "sourceFiles": [
@@ -7966,7 +7985,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 415,
+      "index": 416,
       "abilityId": "WATERABSORB",
       "name": "Water Absorb",
       "sourceFiles": [
@@ -7984,7 +8003,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 416,
+      "index": 417,
       "abilityId": "WATERBUBBLE",
       "name": "Water Bubble",
       "sourceFiles": [
@@ -8002,7 +8021,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 417,
+      "index": 418,
       "abilityId": "WATERCOMPACTION",
       "name": "Water Compaction",
       "sourceFiles": [
@@ -8020,7 +8039,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 418,
+      "index": 419,
       "abilityId": "WATERVEIL",
       "name": "Water Veil",
       "sourceFiles": [
@@ -8038,7 +8057,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 419,
+      "index": 420,
       "abilityId": "WEAKARMOR",
       "name": "Weak Armor",
       "sourceFiles": [
@@ -8056,7 +8075,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 420,
+      "index": 421,
       "abilityId": "WELLBAKEDBODY",
       "name": "Well-Baked Body",
       "sourceFiles": [
@@ -8074,7 +8093,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 421,
+      "index": 422,
       "abilityId": "WHIRLPOOLOFJUSTICE",
       "name": "Whirlpool of Justice",
       "sourceFiles": [
@@ -8092,7 +8111,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 422,
+      "index": 423,
       "abilityId": "WHIRLWINDOFJUSTICE",
       "name": "Whirlwind of Justice",
       "sourceFiles": [
@@ -8110,7 +8129,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 423,
+      "index": 424,
       "abilityId": "WHITESMOKE",
       "name": "White Smoke",
       "sourceFiles": [
@@ -8128,7 +8147,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 424,
+      "index": 425,
       "abilityId": "WIMPOUT",
       "name": "Wimp Out",
       "sourceFiles": [
@@ -8146,7 +8165,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 425,
+      "index": 426,
       "abilityId": "WINDPOWER",
       "name": "Wind Power",
       "sourceFiles": [
@@ -8164,7 +8183,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 426,
+      "index": 427,
       "abilityId": "WINDRIDER",
       "name": "Wind Rider",
       "sourceFiles": [
@@ -8182,7 +8201,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 427,
+      "index": 428,
       "abilityId": "WISHMAKER",
       "name": "Wish Maker",
       "sourceFiles": [
@@ -8200,7 +8219,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 428,
+      "index": 429,
       "abilityId": "WONDERGUARD",
       "name": "Wonder Guard",
       "sourceFiles": [
@@ -8218,7 +8237,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 429,
+      "index": 430,
       "abilityId": "WONDERSKIN",
       "name": "Wonder Skin",
       "sourceFiles": [
@@ -8236,7 +8255,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 430,
+      "index": 431,
       "abilityId": "WONDEROUSWATERS",
       "name": "Wonderous Waters",
       "sourceFiles": [
@@ -8254,7 +8273,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 431,
+      "index": 432,
       "abilityId": "ZENMODE",
       "name": "Zen Mode",
       "sourceFiles": [
@@ -8272,7 +8291,7 @@ window.dragonscaleData.abilityIndex = {
       }
     },
     {
-      "index": 432,
+      "index": 433,
       "abilityId": "ZEROTOHERO",
       "name": "Zero to Hero",
       "sourceFiles": [

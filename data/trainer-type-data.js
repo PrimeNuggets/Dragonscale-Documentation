@@ -1,6 +1,6 @@
 window.dragonscaleData = window.dragonscaleData || {};
 window.dragonscaleData.trainerTypeIndex = {
-  "generatedAtUtc": "2026-06-10T22:26:43Z",
+  "generatedAtUtc": "2026-12-15T04:55:57Z",
   "sourceFiles": [
     "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/trainer_types.txt",
     "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/trainer_types_rivals.txt",

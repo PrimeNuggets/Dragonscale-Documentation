@@ -6178,3 +6178,11 @@ body {
     width: 100%;
   }
 }
+
+/* Developer tools default to hidden, including before site options initialize. */
+html:not(.is-developer-mode) [data-dev-only] {
+  display: none !important;
+}
+html.is-developer-mode [data-dev-off] {
+  display: none !important;
+}
