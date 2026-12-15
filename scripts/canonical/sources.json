@@ -1,0 +1,68 @@
+{
+  "profile": "mainline",
+  "baseline": "Latest per-species mainline data through Legends: Z-A and Mega Dimension",
+  "retrievedOn": "2026-12-15",
+  "snapshotSha256": "a72708dee17e163b9c18d390ca9583badfe72f93c3610632860ddda6f7b79caf",
+  "sources": [
+    {
+      "url": "https://github.com/Scotts-Thoughts/pokemon-data",
+      "files": {
+        "megastones.js": "a2f65f2d65158e63011cf57a508f9d9136b02fd502ae5c1930954746e9d17233",
+        "region-kanto.js": "5ea204a2418656a903468602f26211dc22f6b11a8bd46d8d0b5acdc26fb75c7b",
+        "regional-za.js": "77dd5882cb8e6ae9844de1800b6bcc2f8e78de53b6960e45f512b1807b49299d",
+        "moves.js": "eff68b2eb964b9e30bdb2027569976bd772156af982b3bfba637ac2c94782138",
+        "sv.js": "7ed2230a85f71f6066cf7abd65fc48a4cefce2590e5af5e7a5eb5a689e035834",
+        "region-sinnoh.js": "4132e9049d97e6a392485fa9092c41509fc7a783e151181e86c29cec974db17a",
+        "region-paldea.js": "7aec06c6dae7a59f13e5a30f75a8ea48737cb83cd3d5b5353da60b87cd2bd5e1",
+        "ss.js": "a69a40f30dc6294f9578f3ac4aad5958c5d4c1ad2c1f9d0618a217ef231f5cff",
+        "la.js": "80576d56346354f95b9ea1dfd6b017c3510d017734bbcf9082fcaefaa28d141e",
+        "region-galar.js": "2084de1daaee473044c086d1c1bdbe1cd1235dcdd2542d300c7278021ccb9b3e",
+        "bdsp.js": "683623f12524b3cbefb82d4390f9dc1e7d8d946a583dee216e743a7f3185cece",
+        "region-hoenn.js": "8736a64e0b51e68ab94b3eeeb9c381fe71b2f6603c69dd7680f267803787e48b",
+        "za.js": "3b73cddca491247e53864c764294b16c527e1977e2060241e1d19261f309601c",
+        "region-alola.js": "42a67a6cabe182d3d22b8673cc27346c7b14c3db966f5b78605f75395b67feed",
+        "region-johto.js": "95785eb0a7df46cf82e231c7d9b8798dd58701bf692ae25762399923499278a4",
+        "usum.js": "8a1d2cb797a1ca0a23a4c4bef057c8c424b146c71c87ab4b08fd54f93433ba3a",
+        "region-unova.js": "d8ee6845f08543735b7f93446227b0fd2b15442bf9b75e9832b07bc7df544163",
+        "megas.js": "c34377a172f4e2be0032bfce345b2f99e5668757cc47fb4516353a19d98125a4",
+        "types.js": "b7f5e721d41b7bfb1da6f8947085514c5b2e787664a4d650fbaec9ba62d9e00f",
+        "region-kalos.js": "a1b063256fae8f1acd8c45e9db3387574d24da09b422ad21fe4e06df6e78a630"
+      }
+    },
+    {
+      "url": "https://github.com/smogon/pokemon-showdown/blob/master/data/pokedex.ts",
+      "sha256": "ba2ccdbbcf29a8242f4de6f48cb64135b696559ff24fa789c4c83da3bf5a0850"
+    },
+    {
+      "source": "Unmodified local Essentials/Gen 9 pack backups",
+      "files": {
+        "PBS/Gen 9 backup/Vanilla PBS Files (with updates)/abilities.txt": "c64e30e33663a9c4d1777ec3f7579c2e8abc673790ffe48082290910dcf104d4",
+        "PBS/Gen 9 backup/Vanilla PBS Files (with updates)/items.txt": "c1b54e217b1845e9e47cd69e1eb9b5ef399ebff7f700a8484ba047d47c583e79",
+        "PBS/Gen 9 backup/Vanilla PBS Files (with updates)/moves.txt": "9ddc72cd4a68b24086551b2c0e6fc34d5b296b672e03c134e169a6061d64b82d",
+        "PBS/Gen 9 backup/Vanilla PBS Files (with updates)/pokemon.txt": "d0391a6ed6ad2b5c92b8a566ec96ca0589cbb5042c7a20d0ef6c93640b88175e",
+        "PBS/Gen 9 backup/Vanilla PBS Files (with updates)/pokemon_forms.txt": "fa6d6d75d804d17cac066dadb0101d5643505d6a996fd0131fa9890ca32d942d",
+        "PBS/Gen 9 backup/Gen 9 Content (Standalone)/abilities_Gen_9_Pack.txt": "eaa2af3347fbfc04ab361c56bb2c48a07578b99c13ce01b160431111adbe99a4",
+        "PBS/Gen 9 backup/Gen 9 Content (Standalone)/items_Gen_9_Pack.txt": "e4681c4d345ffbdfd3fcfd62b0193f45b8041d3d3a1c984c2088923dbb22edb0",
+        "PBS/Gen 9 backup/Gen 9 Content (Standalone)/moves_Gen_9_Pack.txt": "df959ebc4ba41961633f62846fee6bb9cc9d6a51fe1896608c48127ddf984d2b",
+        "PBS/Gen 9 backup/Gen 9 Content (Standalone)/pokemon_base_Gen_9_Pack.txt": "188d53e88ff64e7b7a17cce886bdb5375a14820e53bb6a79eee671c8a6dc6e05",
+        "PBS/Gen 9 backup/Gen 9 Content (Standalone)/pokemon_forms_Gen_9_Pack.txt": "818a67de323fab97c21343a78ca945c8d5196653532d026feb4d1bd4dc89593a",
+        "PBS/Gen 9 backup/Gen 9 Content (Standalone)/pokemon_metrics_Gen_9_Pack.txt": "19b9884e21ac8bee39a54a038ff3f7eb0cbc3ed89a4c1d8854861aee53fa9812"
+      }
+    },
+    {
+      "url": "https://github.com/smogon/pokemon-showdown/tree/master/data",
+      "files": {
+        "showdown-moves.ts": "2f65fb16bc8431e14c6032149ae8790b8926562b44eda6cc47a9feee7a922fa2",
+        "showdown-text-moves.ts": "b069bbd9b565b27bc94dade0ae4d35276e5e7c33adce831fa169b7f91d0b1efe"
+      }
+    }
+  ],
+  "policy": [
+    "Each species/form uses its latest available per-game source, falling back to earlier mainline games when absent.",
+    "New Z-A Mega forms with no official ability keep an empty ability list. Existing historical Mega abilities are retained.",
+    "Move metadata uses Gen 9 turn-based values; Z-A real-time cooldown mechanics are not simulated.",
+    "Legacy/cosmetic forms use unmodified canonical pack records and inherit current base learnsets where applicable.",
+    "No Dragonscale innate abilities, custom egg groups, population rules or hybrid breeding.",
+    "Canonical species IDs and raw form indices follow Essentials; non-playable internal evolution helpers and ??? type placeholders are removed."
+  ]
+}

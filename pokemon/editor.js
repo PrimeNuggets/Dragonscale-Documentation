@@ -1,11 +1,11 @@
 (function () {
   'use strict';
   const M = window.pokemonEditorModel, index = window.dragonscaleData.pokemonIndex;
-  const KEY = 'dragonscale-pokemon-editor-v1';
+  const KEY = 'dragonscale-pokemon-editor-mainline-v1';
   const $ = id => document.getElementById(id);
   const original = new Map(index.pokemon.map(p => [p.speciesId, p]));
   let drafts = new Map(), current = null, formIndex = 0, dirty = false, isNew = false;
-  const primary = ['Name','FormName','Types','Abilities','HiddenAbilities','Innates','Moves','TutorMoves','EggMoves','Evolutions','EggGroups','Pokedex'];
+  const primary = ['Name','FormName','Types','Abilities','HiddenAbilities','Moves','TutorMoves','EggMoves','Evolutions','EggGroups','Pokedex'];
   const longFields = new Set(['Moves','TutorMoves','EggMoves','Evolutions','Pokedex','Flags']);
   const statNames = ['HP','Attack','Defense','Speed','Special Attack','Special Defense'];
   function status(text) { $('editor-status').textContent = text; }

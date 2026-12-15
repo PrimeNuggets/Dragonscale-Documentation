@@ -7,6 +7,9 @@ from export_paths import add_export_paths, resolve_game_root
 
 
 def main() -> int:
+    from export_canonical_data import run_if_mainline
+    if run_if_mainline():
+        return 0
     site_root = Path(__file__).resolve().parents[1]
     parser = argparse.ArgumentParser(description=__doc__)
     add_export_paths(parser, site_root)

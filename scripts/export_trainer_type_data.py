@@ -415,6 +415,9 @@ def write_javascript(payload: dict, output_path: Path) -> None:
 
 
 def main() -> int:
+    from export_canonical_data import run_if_mainline
+    if run_if_mainline('trainer-type'):
+        return 0
     from export_paths import add_export_paths, resolve_game_root
 
     site_root = Path(__file__).resolve().parents[1]

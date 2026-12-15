@@ -1,510 +1,329 @@
 window.dragonscaleData = window.dragonscaleData || {};
 window.dragonscaleData.abilityIndex = {
-  "generatedAtUtc": "2026-12-15T04:55:56Z",
+  "generatedAtUtc": "2026-12-15T00:00:00Z",
   "sourceFiles": [
-    "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/abilities.txt",
-    "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/abilities_Gen_9_Pack.txt",
-    "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/abilities_MAG.txt",
-    "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/abilities_dragonscale.txt"
+    "canonical-mainline-snapshot"
   ],
-  "abilityCount": 434,
+  "abilityCount": 310,
   "abilitiesByAbilityId": {
-    "ABSOLUTEZERO": 0,
-    "ABYSSALDOWNPOUR": 1,
-    "ABYSSALRIFT": 2,
-    "ADAPTABILITY": 3,
-    "AERILATE": 4,
-    "AFTERMATH": 5,
-    "AIRLOCK": 6,
-    "ANALYTIC": 7,
-    "ANGERPOINT": 8,
-    "ANGERSHELL": 9,
-    "ANTICIPATION": 10,
-    "ARCANEMAGE": 11,
-    "ARCHAICEMOTION": 12,
-    "ARCHAICKNOWLEDGE": 13,
-    "ARCHAICWILLPOWER": 14,
-    "ARENATRAP": 15,
-    "ARMORTAIL": 16,
-    "AROMAVEIL": 17,
-    "ASONECHILLINGNEIGH": 18,
-    "ASONEGRIMNEIGH": 19,
-    "ASSISTEDWINDS": 20,
-    "AURABREAK": 21,
-    "AURABREAK_1": 22,
-    "BADDREAMS": 23,
-    "BALLFETCH": 24,
-    "BATTERY": 25,
-    "BATTLEARMOR": 26,
-    "BATTLEBOND": 27,
-    "BATTLEINSTINCT": 28,
-    "BEADSOFRUIN": 29,
-    "BEASTBOOST": 30,
-    "BEDROCKBODY": 31,
-    "BERSERK": 32,
-    "BIGPECKS": 33,
-    "BLAZE": 34,
-    "BLAZINGMOMENTUM": 35,
-    "BLAZINGWRATH": 36,
-    "BONECHILL": 37,
-    "BULLETPROOF": 38,
-    "CATASTROPHE": 39,
-    "CHARGEOFJUSTICE": 40,
-    "CHEEKPOUCH": 41,
-    "CHILLINGNEIGH": 42,
-    "CHLOROPHYLL": 43,
-    "CHLOROPLAST": 44,
-    "CLEARBODY": 45,
-    "CLOUDNINE": 46,
-    "COLORCHANGE": 47,
-    "COMATOSE": 48,
-    "COMMANDER": 49,
-    "COMPETITIVE": 50,
-    "COMPOUNDEYES": 51,
-    "CONTAMINATE": 52,
-    "CONTRARY": 53,
-    "CORROSION": 54,
-    "COSMICDOMINION": 55,
-    "COSMICDUST": 56,
-    "COSTAR": 57,
-    "COTTONDOWN": 58,
-    "CRACKLINGKICK": 59,
-    "CRYOHEALING": 60,
-    "CRYSTALLIZE": 61,
-    "CUDCHEW": 62,
-    "CURIOUSMEDICINE": 63,
-    "CURSEDBODY": 64,
-    "CURSEDDEPTHS": 65,
-    "CUTECHARM": 66,
-    "DAMP": 67,
-    "DANCER": 68,
-    "DARKAURA": 69,
-    "DAUNTLESSSHIELD": 70,
-    "DAZZLING": 71,
-    "DEFEATIST": 72,
-    "DEFIANT": 73,
-    "DELTASTREAM": 74,
-    "DESOLATELAND": 75,
-    "DIMENSIONALRIFT": 76,
-    "DISGUISE": 77,
-    "DOUBLECROSS": 78,
-    "DOWNLOAD": 79,
-    "DRAGONSMAW": 80,
-    "DRAGONIZE": 81,
-    "DRIZZLE": 82,
-    "DRONINGNOISE": 83,
-    "DROUGHT": 84,
-    "DRYSKIN": 85,
-    "DUALWIELD": 86,
-    "EARLYBIRD": 87,
-    "EARTHEATER": 88,
-    "EELEVATE": 89,
-    "EFFECTSPORE": 90,
-    "ELECTRICGUARDIAN": 91,
-    "ELECTRICSURGE": 92,
-    "ELECTRIFIEDFORCE": 93,
-    "ELECTROMORPHOSIS": 94,
-    "EMBODYASPECT": 95,
-    "EMBODYASPECT_1": 96,
-    "EMBODYASPECT_2": 97,
-    "EMBODYASPECT_3": 98,
-    "EMERGENCYEXIT": 99,
-    "ETERNALPOWER": 100,
-    "EXTERNALDEPENDANCY": 101,
-    "EXTREMEFOCUS": 102,
-    "FAIRYAURA": 103,
-    "FAULTYRECEIVER": 104,
-    "FIERYSPIRIT": 105,
-    "FILTER": 106,
-    "FIREMANE": 107,
-    "FLAMEABSORB": 108,
-    "FLAMEBODY": 109,
-    "FLAMEWING": 110,
-    "FLAREBOOST": 111,
-    "FLAREFLIGHT": 112,
-    "FLASHFIRE": 113,
-    "FLOWERGIFT": 114,
-    "FLOWERVEIL": 115,
-    "FLUFFY": 116,
-    "FORECAST": 117,
-    "FOREWARN": 118,
-    "FOUNDRY": 119,
-    "FRIENDGUARD": 120,
-    "FRISK": 121,
-    "FROSTFLIGHT": 122,
-    "FROZENYANG": 123,
-    "FROZENYIN": 124,
-    "FUELLEDBLAZE": 125,
-    "FULLMETALBODY": 126,
-    "FULLMOON": 127,
-    "FURCOAT": 128,
-    "GALEWINGS": 129,
-    "GALVANIZE": 130,
-    "GLACIALBODY": 131,
-    "GLAREOFJUSTICE": 132,
-    "GLUTTONY": 133,
-    "GOODASGOLD": 134,
-    "GOOEY": 135,
-    "GORILLATACTICS": 136,
-    "GRASSPELT": 137,
-    "GRASSYGUARDIAN": 138,
-    "GRASSYSURGE": 139,
-    "GRIMNEIGH": 140,
-    "GUARDDOG": 141,
-    "GULPMISSILE": 142,
-    "GUTS": 143,
-    "HADRONENGINE": 144,
-    "HARVEST": 145,
-    "HEALER": 146,
-    "HEATPROOF": 147,
-    "HEAVYMETAL": 148,
-    "HELLSBLAZE": 149,
-    "HONEYGATHER": 150,
-    "HOSPITALITY": 151,
-    "HUBRIS": 152,
-    "HUGEPOWER": 153,
-    "HUNGERSWITCH": 154,
-    "HUSTLE": 155,
-    "HYDRATION": 156,
-    "HYPERCUTTER": 157,
-    "ICEBODY": 158,
-    "ICEFACE": 159,
-    "ICESCALES": 160,
-    "ILLUMINATE": 161,
-    "ILLUSION": 162,
-    "IMMUNITY": 163,
-    "IMPOSTER": 164,
-    "INFERNALSURGE": 165,
-    "INFERNALTIDE": 166,
-    "INFILTRATOR": 167,
-    "INNARDSOUT": 168,
-    "INNERFOCUS": 169,
-    "INSOMNIA": 170,
-    "INTIMIDATE": 171,
-    "INTREPIDSWORD": 172,
-    "IRONBARBS": 173,
-    "IRONFIST": 174,
-    "JETSTREAM": 175,
-    "JOAT": 176,
-    "JOLTFLIGHT": 177,
-    "JUSTIFIED": 178,
-    "KEENEYE": 179,
-    "KINGLYORDER": 180,
-    "KLUTZ": 181,
-    "LEAFGUARD": 182,
-    "LERNEAN": 183,
-    "LEVITATE": 184,
-    "LIBERO": 185,
-    "LIGHTMETAL": 186,
-    "LIGHTSIPHON": 187,
-    "LIGHTNINGROD": 188,
-    "LIMBER": 189,
-    "LINGERINGAROMA": 190,
-    "LIQUIDOOZE": 191,
-    "LIQUIDVOICE": 192,
-    "LONGREACH": 193,
-    "LOVINGFORCE": 194,
-    "MAGICBOUNCE": 195,
-    "MAGICGUARD": 196,
-    "MAGICIAN": 197,
-    "MAGMAARMOR": 198,
-    "MAGNETPULL": 199,
-    "MARVELSCALE": 200,
-    "MEGALAUNCHER": 201,
-    "MEGASOL": 202,
-    "MENACING": 203,
-    "MERCILESS": 204,
-    "METALLICBODY": 205,
-    "METALLURGIC": 206,
-    "MIMICRY": 207,
-    "MINDSEYE": 208,
-    "MINERALDEPOSIT": 209,
-    "MINUS": 210,
-    "MIRRORARMOR": 211,
-    "MISTYGUARDIAN": 212,
-    "MISTYSURGE": 213,
-    "MOLDBREAKER": 214,
-    "MOLTENSPLASH": 215,
-    "MONKEYBUSINESS": 216,
-    "MOODY": 217,
-    "MOTORDRIVE": 218,
-    "MOUNTAINEER": 219,
-    "MOXIE": 220,
-    "MULTISCALE": 221,
-    "MULTITYPE": 222,
-    "MUMMY": 223,
-    "MURKYWAKE": 224,
-    "MYCELIUMMIGHT": 225,
-    "MYSTICENERGY": 226,
-    "NATURALCURE": 227,
-    "NEUROFORCE": 228,
-    "NEUTRALIZINGGAS": 229,
-    "NOGUARD": 230,
-    "NORMALIZE": 231,
-    "OBLIVIOUS": 232,
-    "OPPORTUNIST": 233,
-    "ORICHALCUMPULSE": 234,
-    "OVERCHARGE": 235,
-    "OVERCOAT": 236,
-    "OVERGROW": 237,
-    "OVERWHELMINGBLAZE": 238,
-    "OVERWHELMINGFROST": 239,
-    "OVERWHELMINGVOLTAGE": 240,
-    "OWNTEMPO": 241,
-    "PARENTALBOND": 242,
-    "PASTELVEIL": 243,
-    "PERISHBODY": 244,
-    "PETRIFY": 245,
-    "PHANTOMCURRENT": 246,
-    "PICKPOCKET": 247,
-    "PICKUP": 248,
-    "PIERCINGDRILL": 249,
-    "PIXILATE": 250,
-    "PLUS": 251,
-    "POISONABSORB": 252,
-    "POISONHEAL": 253,
-    "POISONPOINT": 254,
-    "POISONPUPPETEER": 255,
-    "POISONTOUCH": 256,
-    "POTENTPOISON": 257,
-    "POWERCONSTRUCT": 258,
-    "POWEROFALCHEMY": 259,
-    "POWERSPOT": 260,
-    "POWERSURGE": 261,
-    "PRANKSTER": 262,
-    "PRESSURE": 263,
-    "PRIMORDIALSEA": 264,
-    "PRISMARMOR": 265,
-    "PRISMGUARD": 266,
-    "PROPELLERTAIL": 267,
-    "PROTEAN": 268,
-    "PROTOSYNTHESIS": 269,
-    "PSYCHICGUARDIAN": 270,
-    "PSYCHICSURGE": 271,
-    "PUNKROCK": 272,
-    "PUREPOWER": 273,
-    "PURIFYINGBARK": 274,
-    "PURIFYINGSALT": 275,
-    "QUARKDRIVE": 276,
-    "QUEENLYMAJESTY": 277,
-    "QUICKDRAW": 278,
-    "QUICKFEET": 279,
-    "RADIANTSUN": 280,
-    "RAINDISH": 281,
-    "RATTLED": 282,
-    "REALITYSHATTER": 283,
-    "RECEIVER": 284,
-    "RECKLESS": 285,
-    "REFRIGERATE": 286,
-    "REGENERATOR": 287,
-    "RIPEN": 288,
-    "RIVALRY": 289,
-    "RKSSYSTEM": 290,
-    "ROCKHEAD": 291,
-    "ROCKYPAYLOAD": 292,
-    "ROUGHSKIN": 293,
-    "RUNAWAY": 294,
-    "SANDFORCE": 295,
-    "SANDRUSH": 296,
-    "SANDSPIT": 297,
-    "SANDSTREAM": 298,
-    "SANDVEIL": 299,
-    "SAPSIPPER": 300,
-    "SCHOOLING": 301,
-    "SCRAPPY": 302,
-    "SCREENCLEANER": 303,
-    "SEADIVER": 304,
-    "SEEDSOWER": 305,
-    "SEISMICFORCE": 306,
-    "SERENEBLESSING": 307,
-    "SERENEGRACE": 308,
-    "SHADOWSHIELD": 309,
-    "SHADOWTAG": 310,
-    "SHADOWVEIL": 311,
-    "SHALLOWNESS": 312,
-    "SHAPESHIFTER": 313,
-    "SHARPNESS": 314,
-    "SHEDSKIN": 315,
-    "SHEERFORCE": 316,
-    "SHELLARMOR": 317,
-    "SHIELDDUST": 318,
-    "SHIELDSDOWN": 319,
-    "SIMPLE": 320,
-    "SINISTERAURA": 321,
-    "SKILLLINK": 322,
-    "SKYFORCE": 323,
-    "SLOWSTART": 324,
-    "SLUSHRUSH": 325,
-    "SNIPER": 326,
-    "SNOWCLOAK": 327,
-    "SNOWWARNING": 328,
-    "SOLARPOWER": 329,
-    "SOLIDROCK": 330,
-    "SOULHEART": 331,
-    "SOUNDPROOF": 332,
-    "SPACIALSHIFT": 333,
-    "SPECTRALIZE": 334,
-    "SPEEDBOOST": 335,
-    "SPICYSPRAY": 336,
-    "STAKEOUT": 337,
-    "STALL": 338,
-    "STALWART": 339,
-    "STAMINA": 340,
-    "STANCECHANGE": 341,
-    "STARLIGHT": 342,
-    "STATIC": 343,
-    "STEADFAST": 344,
-    "STEAMENGINE": 345,
-    "STEELWORKER": 346,
-    "STEELYSPIRIT": 347,
-    "STENCH": 348,
-    "STICKYHOLD": 349,
-    "STORMDRAIN": 350,
-    "STORMFRONT": 351,
-    "STRIKINGFIST": 352,
-    "STRONGJAW": 353,
-    "STURDY": 354,
-    "SUCTIONCUPS": 355,
-    "SUPERLUCK": 356,
-    "SUPERSWEETSYRUP": 357,
-    "SUPREMEOVERLORD": 358,
-    "SURGESURFER": 359,
-    "SWARM": 360,
-    "SWEETDREAMS": 361,
-    "SWEETVEIL": 362,
-    "SWIFTSWIM": 363,
-    "SWORDOFRUIN": 364,
-    "SYMBIOSIS": 365,
-    "SYNCHRONIZE": 366,
-    "TABLETSOFRUIN": 367,
-    "TANGLEDFEET": 368,
-    "TANGLEDROOTS": 369,
-    "TANGLINGHAIR": 370,
-    "TANGLINGROOTS": 371,
-    "TECHNICIAN": 372,
-    "TELEPATHY": 373,
-    "TEMPESTFORCE": 374,
-    "TEMPORALSHIFT": 375,
-    "TERASHELL": 376,
-    "TERASHIFT": 377,
-    "TERAFORMZERO": 378,
-    "TERAVOLT": 379,
-    "THERMALEXCHANGE": 380,
-    "THICKFAT": 381,
-    "THUNDEROUSCRY": 382,
-    "TIMELEAP": 383,
-    "TINTEDLENS": 384,
-    "TITANICGRIP": 385,
-    "TORRENT": 386,
-    "TOUGHCLAWS": 387,
-    "TOXICBOOST": 388,
-    "TOXICCHAIN": 389,
-    "TOXICDEBRIS": 390,
-    "TRACE": 391,
-    "TRANSISTOR": 392,
-    "TREACHORUSDROUGHT": 393,
-    "TRIAGE": 394,
-    "TRUANT": 395,
-    "TURBOBLAZE": 396,
-    "UMBRALWALTZ": 397,
-    "UNAWARE": 398,
-    "UNBURDEN": 399,
-    "UNDERWEATHER": 400,
-    "UNDERHANDED": 401,
-    "UNNERVE": 402,
-    "UNPREDICTABLE": 403,
-    "UNSEENFIST": 404,
-    "VAMPIRICFANG": 405,
-    "VENGEFULSPIRIT": 406,
-    "VENGENCE": 407,
-    "VESSELOFRUIN": 408,
-    "VICTORYSTAR": 409,
-    "VITALSPIRIT": 410,
-    "VOLCANICOVERDRIVE": 411,
-    "VOLCANICROAR": 412,
-    "VOLTABSORB": 413,
-    "WANDERINGSPIRIT": 414,
-    "WARRIORDANCER": 415,
-    "WATERABSORB": 416,
-    "WATERBUBBLE": 417,
-    "WATERCOMPACTION": 418,
-    "WATERVEIL": 419,
-    "WEAKARMOR": 420,
-    "WELLBAKEDBODY": 421,
-    "WHIRLPOOLOFJUSTICE": 422,
-    "WHIRLWINDOFJUSTICE": 423,
-    "WHITESMOKE": 424,
-    "WIMPOUT": 425,
-    "WINDPOWER": 426,
-    "WINDRIDER": 427,
-    "WISHMAKER": 428,
-    "WONDERGUARD": 429,
-    "WONDERSKIN": 430,
-    "WONDEROUSWATERS": 431,
-    "ZENMODE": 432,
-    "ZEROTOHERO": 433
+    "ADAPTABILITY": 0,
+    "AERILATE": 1,
+    "AFTERMATH": 2,
+    "AIRLOCK": 3,
+    "ANALYTIC": 4,
+    "ANGERPOINT": 5,
+    "ANGERSHELL": 6,
+    "ANTICIPATION": 7,
+    "ARENATRAP": 8,
+    "ARMORTAIL": 9,
+    "AROMAVEIL": 10,
+    "ASONECHILLINGNEIGH": 11,
+    "ASONEGRIMNEIGH": 12,
+    "AURABREAK": 13,
+    "BADDREAMS": 14,
+    "BALLFETCH": 15,
+    "BATTERY": 16,
+    "BATTLEARMOR": 17,
+    "BATTLEBOND": 18,
+    "BEADSOFRUIN": 19,
+    "BEASTBOOST": 20,
+    "BERSERK": 21,
+    "BIGPECKS": 22,
+    "BLAZE": 23,
+    "BULLETPROOF": 24,
+    "CHEEKPOUCH": 25,
+    "CHILLINGNEIGH": 26,
+    "CHLOROPHYLL": 27,
+    "CLEARBODY": 28,
+    "CLOUDNINE": 29,
+    "COLORCHANGE": 30,
+    "COMATOSE": 31,
+    "COMMANDER": 32,
+    "COMPETITIVE": 33,
+    "COMPOUNDEYES": 34,
+    "CONTRARY": 35,
+    "CORROSION": 36,
+    "COSTAR": 37,
+    "COTTONDOWN": 38,
+    "CUDCHEW": 39,
+    "CURIOUSMEDICINE": 40,
+    "CURSEDBODY": 41,
+    "CUTECHARM": 42,
+    "DAMP": 43,
+    "DANCER": 44,
+    "DARKAURA": 45,
+    "DAUNTLESSSHIELD": 46,
+    "DAZZLING": 47,
+    "DEFEATIST": 48,
+    "DEFIANT": 49,
+    "DELTASTREAM": 50,
+    "DESOLATELAND": 51,
+    "DISGUISE": 52,
+    "DOWNLOAD": 53,
+    "DRAGONSMAW": 54,
+    "DRIZZLE": 55,
+    "DROUGHT": 56,
+    "DRYSKIN": 57,
+    "EARLYBIRD": 58,
+    "EARTHEATER": 59,
+    "EFFECTSPORE": 60,
+    "ELECTRICSURGE": 61,
+    "ELECTROMORPHOSIS": 62,
+    "EMBODYASPECT": 63,
+    "EMBODYASPECT_1": 64,
+    "EMBODYASPECT_2": 65,
+    "EMBODYASPECT_3": 66,
+    "EMERGENCYEXIT": 67,
+    "FAIRYAURA": 68,
+    "FILTER": 69,
+    "FLAMEBODY": 70,
+    "FLAREBOOST": 71,
+    "FLASHFIRE": 72,
+    "FLOWERGIFT": 73,
+    "FLOWERVEIL": 74,
+    "FLUFFY": 75,
+    "FORECAST": 76,
+    "FOREWARN": 77,
+    "FRIENDGUARD": 78,
+    "FRISK": 79,
+    "FULLMETALBODY": 80,
+    "FURCOAT": 81,
+    "GALEWINGS": 82,
+    "GALVANIZE": 83,
+    "GLUTTONY": 84,
+    "GOODASGOLD": 85,
+    "GOOEY": 86,
+    "GORILLATACTICS": 87,
+    "GRASSPELT": 88,
+    "GRASSYSURGE": 89,
+    "GRIMNEIGH": 90,
+    "GUARDDOG": 91,
+    "GULPMISSILE": 92,
+    "GUTS": 93,
+    "HADRONENGINE": 94,
+    "HARVEST": 95,
+    "HEALER": 96,
+    "HEATPROOF": 97,
+    "HEAVYMETAL": 98,
+    "HONEYGATHER": 99,
+    "HOSPITALITY": 100,
+    "HUGEPOWER": 101,
+    "HUNGERSWITCH": 102,
+    "HUSTLE": 103,
+    "HYDRATION": 104,
+    "HYPERCUTTER": 105,
+    "ICEBODY": 106,
+    "ICEFACE": 107,
+    "ICESCALES": 108,
+    "ILLUMINATE": 109,
+    "ILLUSION": 110,
+    "IMMUNITY": 111,
+    "IMPOSTER": 112,
+    "INFILTRATOR": 113,
+    "INNARDSOUT": 114,
+    "INNERFOCUS": 115,
+    "INSOMNIA": 116,
+    "INTIMIDATE": 117,
+    "INTREPIDSWORD": 118,
+    "IRONBARBS": 119,
+    "IRONFIST": 120,
+    "JUSTIFIED": 121,
+    "KEENEYE": 122,
+    "KLUTZ": 123,
+    "LEAFGUARD": 124,
+    "LEVITATE": 125,
+    "LIBERO": 126,
+    "LIGHTMETAL": 127,
+    "LIGHTNINGROD": 128,
+    "LIMBER": 129,
+    "LINGERINGAROMA": 130,
+    "LIQUIDOOZE": 131,
+    "LIQUIDVOICE": 132,
+    "LONGREACH": 133,
+    "MAGICBOUNCE": 134,
+    "MAGICGUARD": 135,
+    "MAGICIAN": 136,
+    "MAGMAARMOR": 137,
+    "MAGNETPULL": 138,
+    "MARVELSCALE": 139,
+    "MEGALAUNCHER": 140,
+    "MERCILESS": 141,
+    "MIMICRY": 142,
+    "MINDSEYE": 143,
+    "MINUS": 144,
+    "MIRRORARMOR": 145,
+    "MISTYSURGE": 146,
+    "MOLDBREAKER": 147,
+    "MOODY": 148,
+    "MOTORDRIVE": 149,
+    "MOXIE": 150,
+    "MULTISCALE": 151,
+    "MULTITYPE": 152,
+    "MUMMY": 153,
+    "MYCELIUMMIGHT": 154,
+    "NATURALCURE": 155,
+    "NEUROFORCE": 156,
+    "NEUTRALIZINGGAS": 157,
+    "NOGUARD": 158,
+    "NORMALIZE": 159,
+    "OBLIVIOUS": 160,
+    "OPPORTUNIST": 161,
+    "ORICHALCUMPULSE": 162,
+    "OVERCOAT": 163,
+    "OVERGROW": 164,
+    "OWNTEMPO": 165,
+    "PARENTALBOND": 166,
+    "PASTELVEIL": 167,
+    "PERISHBODY": 168,
+    "PICKPOCKET": 169,
+    "PICKUP": 170,
+    "PIXILATE": 171,
+    "PLUS": 172,
+    "POISONHEAL": 173,
+    "POISONPOINT": 174,
+    "POISONPUPPETEER": 175,
+    "POISONTOUCH": 176,
+    "POWERCONSTRUCT": 177,
+    "POWEROFALCHEMY": 178,
+    "POWERSPOT": 179,
+    "PRANKSTER": 180,
+    "PRESSURE": 181,
+    "PRIMORDIALSEA": 182,
+    "PRISMARMOR": 183,
+    "PROPELLERTAIL": 184,
+    "PROTEAN": 185,
+    "PROTOSYNTHESIS": 186,
+    "PSYCHICSURGE": 187,
+    "PUNKROCK": 188,
+    "PUREPOWER": 189,
+    "PURIFYINGSALT": 190,
+    "QUARKDRIVE": 191,
+    "QUEENLYMAJESTY": 192,
+    "QUICKDRAW": 193,
+    "QUICKFEET": 194,
+    "RAINDISH": 195,
+    "RATTLED": 196,
+    "RECEIVER": 197,
+    "RECKLESS": 198,
+    "REFRIGERATE": 199,
+    "REGENERATOR": 200,
+    "RIPEN": 201,
+    "RIVALRY": 202,
+    "RKSSYSTEM": 203,
+    "ROCKHEAD": 204,
+    "ROCKYPAYLOAD": 205,
+    "ROUGHSKIN": 206,
+    "RUNAWAY": 207,
+    "SANDFORCE": 208,
+    "SANDRUSH": 209,
+    "SANDSPIT": 210,
+    "SANDSTREAM": 211,
+    "SANDVEIL": 212,
+    "SAPSIPPER": 213,
+    "SCHOOLING": 214,
+    "SCRAPPY": 215,
+    "SCREENCLEANER": 216,
+    "SEEDSOWER": 217,
+    "SERENEGRACE": 218,
+    "SHADOWSHIELD": 219,
+    "SHADOWTAG": 220,
+    "SHARPNESS": 221,
+    "SHEDSKIN": 222,
+    "SHEERFORCE": 223,
+    "SHELLARMOR": 224,
+    "SHIELDDUST": 225,
+    "SHIELDSDOWN": 226,
+    "SIMPLE": 227,
+    "SKILLLINK": 228,
+    "SLOWSTART": 229,
+    "SLUSHRUSH": 230,
+    "SNIPER": 231,
+    "SNOWCLOAK": 232,
+    "SNOWWARNING": 233,
+    "SOLARPOWER": 234,
+    "SOLIDROCK": 235,
+    "SOULHEART": 236,
+    "SOUNDPROOF": 237,
+    "SPEEDBOOST": 238,
+    "STAKEOUT": 239,
+    "STALL": 240,
+    "STALWART": 241,
+    "STAMINA": 242,
+    "STANCECHANGE": 243,
+    "STATIC": 244,
+    "STEADFAST": 245,
+    "STEAMENGINE": 246,
+    "STEELWORKER": 247,
+    "STEELYSPIRIT": 248,
+    "STENCH": 249,
+    "STICKYHOLD": 250,
+    "STORMDRAIN": 251,
+    "STRONGJAW": 252,
+    "STURDY": 253,
+    "SUCTIONCUPS": 254,
+    "SUPERLUCK": 255,
+    "SUPERSWEETSYRUP": 256,
+    "SUPREMEOVERLORD": 257,
+    "SURGESURFER": 258,
+    "SWARM": 259,
+    "SWEETVEIL": 260,
+    "SWIFTSWIM": 261,
+    "SWORDOFRUIN": 262,
+    "SYMBIOSIS": 263,
+    "SYNCHRONIZE": 264,
+    "TABLETSOFRUIN": 265,
+    "TANGLEDFEET": 266,
+    "TANGLINGHAIR": 267,
+    "TECHNICIAN": 268,
+    "TELEPATHY": 269,
+    "TERASHELL": 270,
+    "TERASHIFT": 271,
+    "TERAFORMZERO": 272,
+    "TERAVOLT": 273,
+    "THERMALEXCHANGE": 274,
+    "THICKFAT": 275,
+    "TINTEDLENS": 276,
+    "TORRENT": 277,
+    "TOUGHCLAWS": 278,
+    "TOXICBOOST": 279,
+    "TOXICCHAIN": 280,
+    "TOXICDEBRIS": 281,
+    "TRACE": 282,
+    "TRANSISTOR": 283,
+    "TRIAGE": 284,
+    "TRUANT": 285,
+    "TURBOBLAZE": 286,
+    "UNAWARE": 287,
+    "UNBURDEN": 288,
+    "UNNERVE": 289,
+    "UNSEENFIST": 290,
+    "VESSELOFRUIN": 291,
+    "VICTORYSTAR": 292,
+    "VITALSPIRIT": 293,
+    "VOLTABSORB": 294,
+    "WANDERINGSPIRIT": 295,
+    "WATERABSORB": 296,
+    "WATERBUBBLE": 297,
+    "WATERCOMPACTION": 298,
+    "WATERVEIL": 299,
+    "WEAKARMOR": 300,
+    "WELLBAKEDBODY": 301,
+    "WHITESMOKE": 302,
+    "WIMPOUT": 303,
+    "WINDPOWER": 304,
+    "WINDRIDER": 305,
+    "WONDERGUARD": 306,
+    "WONDERSKIN": 307,
+    "ZENMODE": 308,
+    "ZEROTOHERO": 309
   },
   "abilities": [
     {
       "index": 0,
-      "abilityId": "ABSOLUTEZERO",
-      "name": "Absolute Zero",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Absolute Zero",
-        "Description": "Powers up Ice-type moves."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 1,
-      "abilityId": "ABYSSALDOWNPOUR",
-      "name": "Abyssal Downpour",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Abyssal Downpour",
-        "Description": "The Pok\u00e9mon makes it rain when it enters a battle. Fire-type moves have no effect on this Pok\u00e9mon while rain is active."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 2,
-      "abilityId": "ABYSSALRIFT",
-      "name": "Abyssal Rift",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Abyssal Rift",
-        "Description": "The Pok\u00e9mon changes the environment into an underwater abyss."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 3,
       "abilityId": "ADAPTABILITY",
       "name": "Adaptability",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Adaptability",
@@ -513,16 +332,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 4,
+      "index": 1,
       "abilityId": "AERILATE",
       "name": "Aerilate",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Aerilate",
@@ -531,16 +350,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 5,
+      "index": 2,
       "abilityId": "AFTERMATH",
       "name": "Aftermath",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Aftermath",
@@ -549,16 +368,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 6,
+      "index": 3,
       "abilityId": "AIRLOCK",
       "name": "Air Lock",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Air Lock",
@@ -567,34 +386,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 7,
+      "index": 4,
       "abilityId": "ANALYTIC",
       "name": "Analytic",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Analytic",
-        "Description": "Boosts move power when the Pok\u00e9mon moves last."
+        "Description": "Boosts move power when the Pokémon moves last."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 8,
+      "index": 5,
       "abilityId": "ANGERPOINT",
       "name": "Anger Point",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Anger Point",
@@ -603,16 +422,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 9,
+      "index": 6,
       "abilityId": "ANGERSHELL",
       "name": "Anger Shell",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Anger Shell",
@@ -621,106 +440,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 10,
+      "index": 7,
       "abilityId": "ANTICIPATION",
       "name": "Anticipation",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Anticipation",
-        "Description": "Senses a foe's dangerous moves. Reduces damage from super-effective attacks at full health."
+        "Description": "Senses a foe's dangerous moves."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 11,
-      "abilityId": "ARCANEMAGE",
-      "name": "Arcane Mage",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Arcane Mage",
-        "Description": "Restores HP if hit by a Poison-type move."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 12,
-      "abilityId": "ARCHAICEMOTION",
-      "name": "Archiac Emotion",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Archiac Emotion",
-        "Description": "On switch-in, the user boosts defenses or offenses based on which stats are higher."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 13,
-      "abilityId": "ARCHAICKNOWLEDGE",
-      "name": "Archiac Knowledge",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Archiac Knowledge",
-        "Description": "The user is immune to status moves and secondary effects."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 14,
-      "abilityId": "ARCHAICWILLPOWER",
-      "name": "Archiac Willpower",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Archiac Willpower",
-        "Description": "The user ignores type immunities."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 15,
+      "index": 8,
       "abilityId": "ARENATRAP",
       "name": "Arena Trap",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Arena Trap",
@@ -729,34 +476,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 16,
+      "index": 9,
       "abilityId": "ARMORTAIL",
       "name": "Armor Tail",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Armor Tail",
-        "Description": "Prevents opposing Pok\u00e9mon from using priority moves."
+        "Description": "Prevents opposing Pokémon from using priority moves."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 17,
+      "index": 10,
       "abilityId": "AROMAVEIL",
       "name": "Aroma Veil",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Aroma Veil",
@@ -765,16 +512,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 18,
+      "index": 11,
       "abilityId": "ASONECHILLINGNEIGH",
       "name": "As One",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "As One",
@@ -783,16 +530,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 19,
+      "index": 12,
       "abilityId": "ASONEGRIMNEIGH",
       "name": "As One",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "As One",
@@ -801,34 +548,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 20,
-      "abilityId": "ASSISTEDWINDS",
-      "name": "Assisted Winds",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Assisted Winds",
-        "Description": "The user summons a tailwind on their side upon switch-in."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 21,
+      "index": 13,
       "abilityId": "AURABREAK",
       "name": "Aura Break",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Aura Break",
@@ -837,163 +566,124 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 22,
-      "abilityId": "AURABREAK_1",
-      "name": "Aura Break",
-      "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
-      ],
-      "fields": {
-        "Name": "Aura Break",
-        "Description": "Halves the damage of incoming contact moves."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Gen 9 Pack"
-        ]
-      }
-    },
-    {
-      "index": 23,
+      "index": 14,
       "abilityId": "BADDREAMS",
       "name": "Bad Dreams",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Bad Dreams",
-        "Description": "Reduces a sleeping foe's HP. Also lowering their stats by 1 stage.",
-        "Flags": "PartiallyFunctional"
+        "Description": "Reduces a sleeping foe's HP."
       },
-      "flags": [
-        "PartiallyFunctional"
-      ],
+      "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 24,
+      "index": 15,
       "abilityId": "BALLFETCH",
       "name": "Ball Fetch",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Ball Fetch",
-        "Description": "Retrieves the first thrown Pok\u00e9 Ball if it failed."
+        "Description": "Retrieves the first thrown Poké Ball if it failed."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 25,
+      "index": 16,
       "abilityId": "BATTERY",
       "name": "Battery",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Battery",
-        "Description": "Powers up ally Pok\u00e9mon's special moves."
+        "Description": "Powers up ally Pokémon's special moves."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 26,
+      "index": 17,
       "abilityId": "BATTLEARMOR",
       "name": "Battle Armor",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Battle Armor",
-        "Description": "The Pok\u00e9mon is protected against critical hits."
+        "Description": "The Pokémon is protected against critical hits."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 27,
+      "index": 18,
       "abilityId": "BATTLEBOND",
       "name": "Battle Bond",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Battle Bond",
-        "Description": "Defeating a foe lets it become Ash-Greninja."
+        "Description": "Defeating a foe powers up the user one time."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 28,
-      "abilityId": "BATTLEINSTINCT",
-      "name": "Battle Instinct",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Battle Instinct",
-        "Description": "Boost the user's special attack when an opponent is knocked out. 20% chance to cause flinch on any move."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 29,
+      "index": 19,
       "abilityId": "BEADSOFRUIN",
       "name": "Beads of Ruin",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Beads of Ruin",
-        "Description": "Lowers the Sp. Def of all Pok\u00e9mon except the user."
+        "Description": "Lowers the Sp. Def of all Pokémon except the user."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 30,
+      "index": 20,
       "abilityId": "BEASTBOOST",
       "name": "Beast Boost",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Beast Boost",
@@ -1002,34 +692,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 31,
-      "abilityId": "BEDROCKBODY",
-      "name": "Bedrock Body",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Bedrock Body",
-        "Description": "A Sandstorm brews when this Pokemon enters battle. It restores HP from Rock-type moves while Sandstorm is active."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 32,
+      "index": 21,
       "abilityId": "BERSERK",
       "name": "Berserk",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Berserk",
@@ -1038,16 +710,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 33,
+      "index": 22,
       "abilityId": "BIGPECKS",
       "name": "Big Pecks",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Big Pecks",
@@ -1056,16 +728,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 34,
+      "index": 23,
       "abilityId": "BLAZE",
       "name": "Blaze",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Blaze",
@@ -1074,148 +746,52 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 35,
-      "abilityId": "BLAZINGMOMENTUM",
-      "name": "Blazing Momentum",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Blazing Momentum",
-        "Description": "Boost the user's speed by one stage when it successfully lands a Fire-type move.",
-        "Flags": "FasterEggHatching"
-      },
-      "flags": [
-        "FasterEggHatching"
-      ],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 36,
-      "abilityId": "BLAZINGWRATH",
-      "name": "Blazing Wrath",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Blazing Wrath",
-        "Description": "Fire-type moves have a chance to inflict torment on the target and deal neutral damage to Water-type Pok\u00e9mon.",
-        "Flags": "FasterEggHatching"
-      },
-      "flags": [
-        "FasterEggHatching"
-      ],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 37,
-      "abilityId": "BONECHILL",
-      "name": "Bonechill",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Bonechill",
-        "Description": "May frostbite targets when a Pok\u00e9mon makes contact."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 38,
+      "index": 24,
       "abilityId": "BULLETPROOF",
       "name": "Bulletproof",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Bulletproof",
-        "Description": "Protects the Pok\u00e9mon from some ball and bomb moves."
+        "Description": "Protects the Pokémon from some ball and bomb moves."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 39,
-      "abilityId": "CATASTROPHE",
-      "name": "Cat-astrophe",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Cat-astrophe",
-        "Description": "Powers up dark-type moves by 75% but lowers priority. Priorty moves ignore this ability."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 40,
-      "abilityId": "CHARGEOFJUSTICE",
-      "name": "Charge of Justice",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Charge of Justice",
-        "Description": "This Pokemon's physical moves have 50% chance to crit."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 41,
+      "index": 25,
       "abilityId": "CHEEKPOUCH",
       "name": "Cheek Pouch",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Cheek Pouch",
-        "Description": "Restores HP as well when the Pok\u00e9mon eats a Berry."
+        "Description": "Restores HP as well when the Pokémon eats a Berry."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 42,
+      "index": 26,
       "abilityId": "CHILLINGNEIGH",
       "name": "Chilling Neigh",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Chilling Neigh",
@@ -1224,70 +800,52 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 43,
+      "index": 27,
       "abilityId": "CHLOROPHYLL",
       "name": "Chlorophyll",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Chlorophyll",
-        "Description": "Boosts the Pok\u00e9mon's Speed in sunshine."
+        "Description": "Boosts the Pokémon's Speed in sunshine."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 44,
-      "abilityId": "CHLOROPLAST",
-      "name": "Chloroplast",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Chloroplast",
-        "Description": "Acts as if the sun is up."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 45,
+      "index": 28,
       "abilityId": "CLEARBODY",
       "name": "Clear Body",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Clear Body",
-        "Description": "Prevents other Pok\u00e9mon from lowering its stats."
+        "Description": "Prevents other Pokémon from lowering its stats."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 46,
+      "index": 29,
       "abilityId": "CLOUDNINE",
       "name": "Cloud Nine",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Cloud Nine",
@@ -1296,34 +854,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 47,
+      "index": 30,
       "abilityId": "COLORCHANGE",
       "name": "Color Change",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Color Change",
-        "Description": "Changes the Pok\u00e9mon's type to the foe's move."
+        "Description": "Changes the Pokémon's type to the foe's move."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 48,
+      "index": 31,
       "abilityId": "COMATOSE",
       "name": "Comatose",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Comatose",
@@ -1332,16 +890,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 49,
+      "index": 32,
       "abilityId": "COMMANDER",
       "name": "Commander",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Commander",
@@ -1350,16 +908,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 50,
+      "index": 33,
       "abilityId": "COMPETITIVE",
       "name": "Competitive",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Competitive",
@@ -1368,52 +926,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 51,
+      "index": 34,
       "abilityId": "COMPOUNDEYES",
       "name": "Compound Eyes",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Compound Eyes",
-        "Description": "The Pok\u00e9mon's accuracy is boosted."
+        "Description": "The Pokémon's accuracy is boosted."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 52,
-      "abilityId": "CONTAMINATE",
-      "name": "Contaminate",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Contaminate",
-        "Description": "Normal-type moves become Poison-type and powered."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 53,
+      "index": 35,
       "abilityId": "CONTRARY",
       "name": "Contrary",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Contrary",
@@ -1422,16 +962,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 54,
+      "index": 36,
       "abilityId": "CORROSION",
       "name": "Corrosion",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Corrosion",
@@ -1440,52 +980,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 55,
-      "abilityId": "COSMICDOMINION",
-      "name": "Cosmic Dominion",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Cosmic Dominion",
-        "Description": "Moves used by this Pok\u00e9mon ignore abilities and protections that would hinder or negate their effects."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 56,
-      "abilityId": "COSMICDUST",
-      "name": "Cosmic Dust",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Cosmic Dust",
-        "Description": "This Pokemon is immune to Light-type moves."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 57,
+      "index": 37,
       "abilityId": "COSTAR",
       "name": "Costar",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Costar",
@@ -1494,16 +998,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 58,
+      "index": 38,
       "abilityId": "COTTONDOWN",
       "name": "Cotton Down",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Cotton Down",
@@ -1512,70 +1016,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 59,
-      "abilityId": "CRACKLINGKICK",
-      "name": "Crackling Kick",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Crackling Kick",
-        "Description": "On switch-in, this Pokemon lowers the target's Defense."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 60,
-      "abilityId": "CRYOHEALING",
-      "name": "Cryo Healing",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Cryo Healing",
-        "Description": "Restores HP if the Pok\u00e9mon is frostbiten."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 61,
-      "abilityId": "CRYSTALLIZE",
-      "name": "Crystallize",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Crystallize",
-        "Description": "Rock-type moves become Ice-type and powered up."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 62,
+      "index": 39,
       "abilityId": "CUDCHEW",
       "name": "Cud Chew",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Cud Chew",
@@ -1584,16 +1034,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 63,
+      "index": 40,
       "abilityId": "CURIOUSMEDICINE",
       "name": "Curious Medicine",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Curious Medicine",
@@ -1602,142 +1052,124 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 64,
+      "index": 41,
       "abilityId": "CURSEDBODY",
       "name": "Cursed Body",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Cursed Body",
-        "Description": "May disable a move used on the Pok\u00e9mon."
+        "Description": "May disable a move used on the Pokémon."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 65,
-      "abilityId": "CURSEDDEPTHS",
-      "name": "Cursed Depths",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Cursed Depths",
-        "Description": "Opponents that make contact with the user have a chance of being afflicted with a random status condition."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 66,
+      "index": 42,
       "abilityId": "CUTECHARM",
       "name": "Cute Charm",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Cute Charm",
-        "Description": "Contact with the Pok\u00e9mon may cause infatuation."
+        "Description": "Contact with the Pokémon may cause infatuation."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 67,
+      "index": 43,
       "abilityId": "DAMP",
       "name": "Damp",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Damp",
-        "Description": "Prevents the use of self-destructing moves. Negates the reduction of Water-type power in Harsh Sun."
+        "Description": "Prevents the use of self-destructing moves."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 68,
+      "index": 44,
       "abilityId": "DANCER",
       "name": "Dancer",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Dancer",
-        "Description": "Repeats another Pok\u00e9mon's dance move immediately."
+        "Description": "Repeats another Pokémon's dance move immediately."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 69,
+      "index": 45,
       "abilityId": "DARKAURA",
       "name": "Dark Aura",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Dark Aura",
-        "Description": "Powers up each Pok\u00e9mon's Dark-type moves."
+        "Description": "Powers up each Pokémon's Dark-type moves."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 70,
+      "index": 46,
       "abilityId": "DAUNTLESSSHIELD",
       "name": "Dauntless Shield",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Dauntless Shield",
-        "Description": "Boosts Defense when entering a battle."
+        "Description": "Boosts Defense when entering battle one time."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 71,
+      "index": 47,
       "abilityId": "DAZZLING",
       "name": "Dazzling",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Dazzling",
@@ -1746,16 +1178,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 72,
+      "index": 48,
       "abilityId": "DEFEATIST",
       "name": "Defeatist",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Defeatist",
@@ -1764,16 +1196,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 73,
+      "index": 49,
       "abilityId": "DEFIANT",
       "name": "Defiant",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Defiant",
@@ -1782,16 +1214,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 74,
+      "index": 50,
       "abilityId": "DELTASTREAM",
       "name": "Delta Stream",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Delta Stream",
@@ -1800,16 +1232,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 75,
+      "index": 51,
       "abilityId": "DESOLATELAND",
       "name": "Desolate Land",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Desolate Land",
@@ -1818,34 +1250,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 76,
-      "abilityId": "DIMENSIONALRIFT",
-      "name": "Dimensional Rift",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Dimensional Rift",
-        "Description": "The user's presence destabilizes the battlefield, nullifying all weather effects and terrain. Moves that rely on these conditions fail."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 77,
+      "index": 52,
       "abilityId": "DISGUISE",
       "name": "Disguise",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Disguise",
@@ -1854,34 +1268,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 78,
-      "abilityId": "DOUBLECROSS",
-      "name": "Double Cross",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Double Cross",
-        "Description": "Random chance to attack a second time."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 79,
+      "index": 53,
       "abilityId": "DOWNLOAD",
       "name": "Download",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Download",
@@ -1890,16 +1286,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 80,
+      "index": 54,
       "abilityId": "DRAGONSMAW",
       "name": "Dragon's Maw",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Dragon's Maw",
@@ -1908,70 +1304,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 81,
-      "abilityId": "DRAGONIZE",
-      "name": "Dragonize",
-      "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
-      ],
-      "fields": {
-        "Name": "Dragonize",
-        "Description": "Normal-type moves become Dragon-type and powered."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Gen 9 Pack"
-        ]
-      }
-    },
-    {
-      "index": 82,
+      "index": 55,
       "abilityId": "DRIZZLE",
       "name": "Drizzle",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Drizzle",
-        "Description": "The Pok\u00e9mon makes it rain if it appears in battle."
+        "Description": "The Pokémon makes it rain if it appears in battle."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 83,
-      "abilityId": "DRONINGNOISE",
-      "name": "Droning Noise",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Droning Noise",
-        "Description": "Torments all other Pok\u00e9mon on the field on switch-in."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 84,
+      "index": 56,
       "abilityId": "DROUGHT",
       "name": "Drought",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Drought",
@@ -1980,16 +1340,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 85,
+      "index": 57,
       "abilityId": "DRYSKIN",
       "name": "Dry Skin",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Dry Skin",
@@ -1998,52 +1358,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 86,
-      "abilityId": "DUALWIELD",
-      "name": "Dual Wield",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Dual Wield",
-        "Description": "Slicing and Pulse moves hit twice"
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 87,
+      "index": 58,
       "abilityId": "EARLYBIRD",
       "name": "Early Bird",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Early Bird",
-        "Description": "The Pok\u00e9mon awakens quickly from sleep."
+        "Description": "The Pokémon awakens quickly from sleep."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 88,
+      "index": 59,
       "abilityId": "EARTHEATER",
       "name": "Earth Eater",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Earth Eater",
@@ -2052,34 +1394,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 89,
-      "abilityId": "EELEVATE",
-      "name": "Eelevate",
-      "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
-      ],
-      "fields": {
-        "Name": "Eelevate",
-        "Description": "The Pok\u00e9mon is immune to Ground-type moves along with Spikes, Toxic Spikes, and Webs. When the Pok\u00e9mon KOs a target, it's highest stat is boosted."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Gen 9 Pack"
-        ]
-      }
-    },
-    {
-      "index": 90,
+      "index": 60,
       "abilityId": "EFFECTSPORE",
       "name": "Effect Spore",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Effect Spore",
@@ -2088,34 +1412,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 91,
-      "abilityId": "ELECTRICGUARDIAN",
-      "name": "Electric Guardian",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Electric Guardian",
-        "Description": "Summons Electric terrain on switch-in. While Electric terrain is active, Electric-type moves have an additive 10% chance to paralyze."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 92,
+      "index": 61,
       "abilityId": "ELECTRICSURGE",
       "name": "Electric Surge",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Electric Surge",
@@ -2124,52 +1430,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 93,
-      "abilityId": "ELECTRIFIEDFORCE",
-      "name": "Electrified Force",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Electrified Force",
-        "Description": "This Pokemon's Electric-type moves hit twice."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 94,
+      "index": 62,
       "abilityId": "ELECTROMORPHOSIS",
       "name": "Electromorphosis",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Electromorphosis",
-        "Description": "The Pok\u00e9mon becomes charged upon taking damage."
+        "Description": "The Pokémon becomes charged upon taking damage."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 95,
+      "index": 63,
       "abilityId": "EMBODYASPECT",
       "name": "Embody Aspect",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Embody Aspect",
@@ -2178,16 +1466,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 96,
+      "index": 64,
       "abilityId": "EMBODYASPECT_1",
       "name": "Embody Aspect",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Embody Aspect",
@@ -2196,16 +1484,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 97,
+      "index": 65,
       "abilityId": "EMBODYASPECT_2",
       "name": "Embody Aspect",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Embody Aspect",
@@ -2214,16 +1502,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 98,
+      "index": 66,
       "abilityId": "EMBODYASPECT_3",
       "name": "Embody Aspect",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Embody Aspect",
@@ -2232,16 +1520,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 99,
+      "index": 67,
       "abilityId": "EMERGENCYEXIT",
       "name": "Emergency Exit",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Emergency Exit",
@@ -2250,124 +1538,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 100,
-      "abilityId": "ETERNALPOWER",
-      "name": "Eternal Power",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Eternal Power",
-        "Description": "The Pok\u00e9mon's non-contact moves ignore protections and deal double damage."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 101,
-      "abilityId": "EXTERNALDEPENDANCY",
-      "name": "External Dependency",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "External Dependency",
-        "Description": "The Pok\u00e9mon relies on it's drive to boost its stats and the power of certain types of moves."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 102,
-      "abilityId": "EXTREMEFOCUS",
-      "name": "Extreme Focus",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Extreme Focus",
-        "Description": "Boosts Special Attack if there is a status problem."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 103,
+      "index": 68,
       "abilityId": "FAIRYAURA",
       "name": "Fairy Aura",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Fairy Aura",
-        "Description": "Powers up each Pok\u00e9mon's Fairy-type moves."
+        "Description": "Powers up each Pokémon's Fairy-type moves."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 104,
-      "abilityId": "FAULTYRECEIVER",
-      "name": "Faulty Receiver",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Faulty Receiver",
-        "Description": "Protects the Pok\u00e9mon from some aura and pulse moves."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 105,
-      "abilityId": "FIERYSPIRIT",
-      "name": "Fiery Spirit",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Fiery Spirit",
-        "Description": "Gains the Fire-type on Switch in."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 106,
+      "index": 69,
       "abilityId": "FILTER",
       "name": "Filter",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Filter",
@@ -2376,59 +1574,20 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 107,
-      "abilityId": "FIREMANE",
-      "name": "Fire Mane",
-      "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
-      ],
-      "fields": {
-        "Name": "Fire Mane",
-        "Description": "Boosts the power of the Pok\u00e9mon's Fire-type moves by 50%."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Gen 9 Pack"
-        ]
-      }
-    },
-    {
-      "index": 108,
-      "abilityId": "FLAMEABSORB",
-      "name": "Flame Absorb",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Flame Absorb",
-        "Description": "Restores HP if hit by a Fire-type move.",
-        "Flags": "FasterEggHatching"
-      },
-      "flags": [
-        "FasterEggHatching"
-      ],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 109,
+      "index": 70,
       "abilityId": "FLAMEBODY",
       "name": "Flame Body",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Flame Body",
-        "Description": "Contact with the Pok\u00e9mon may burn the attacker.",
+        "Description": "Contact with the Pokémon may burn the attacker.",
         "Flags": "FasterEggHatching"
       },
       "flags": [
@@ -2436,37 +1595,16 @@ window.dragonscaleData.abilityIndex = {
       ],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 110,
-      "abilityId": "FLAMEWING",
-      "name": "Flame Wing",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Flame Wing",
-        "Description": "Flying-type moves become Fire-type and powered up.",
-        "Flags": "FasterEggHatching"
-      },
-      "flags": [
-        "FasterEggHatching"
-      ],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 111,
+      "index": 71,
       "abilityId": "FLAREBOOST",
       "name": "Flare Boost",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Flare Boost",
@@ -2475,37 +1613,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 112,
-      "abilityId": "FLAREFLIGHT",
-      "name": "Flare Flight",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Flare Flight",
-        "Description": "This Pokemon's flying type moves have a chance to cause Burn.",
-        "Flags": "FasterEggHatching"
-      },
-      "flags": [
-        "FasterEggHatching"
-      ],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 113,
+      "index": 72,
       "abilityId": "FLASHFIRE",
       "name": "Flash Fire",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Flash Fire",
@@ -2514,34 +1631,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 114,
+      "index": 73,
       "abilityId": "FLOWERGIFT",
       "name": "Flower Gift",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Flower Gift",
-        "Description": "Powers up party Pok\u00e9mon when it is sunny."
+        "Description": "Powers up party Pokémon when it is sunny."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 115,
+      "index": 74,
       "abilityId": "FLOWERVEIL",
       "name": "Flower Veil",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Flower Veil",
@@ -2550,16 +1667,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 116,
+      "index": 75,
       "abilityId": "FLUFFY",
       "name": "Fluffy",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Fluffy",
@@ -2568,16 +1685,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 117,
+      "index": 76,
       "abilityId": "FORECAST",
       "name": "Forecast",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Forecast",
@@ -2586,16 +1703,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 118,
+      "index": 77,
       "abilityId": "FOREWARN",
       "name": "Forewarn",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Forewarn",
@@ -2604,37 +1721,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 119,
-      "abilityId": "FOUNDRY",
-      "name": "Foundry",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Foundry",
-        "Description": "Rock-type moves, when used, melt and become Fire Type.",
-        "Flags": "FasterEggHatching"
-      },
-      "flags": [
-        "FasterEggHatching"
-      ],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 120,
+      "index": 78,
       "abilityId": "FRIENDGUARD",
       "name": "Friend Guard",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Friend Guard",
@@ -2643,145 +1739,52 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 121,
+      "index": 79,
       "abilityId": "FRISK",
       "name": "Frisk",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Frisk",
-        "Description": "The Pok\u00e9mon can check a foe's held item."
+        "Description": "The Pokémon can check a foe's held item."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 122,
-      "abilityId": "FROSTFLIGHT",
-      "name": "Frost Flight",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Frost Flight",
-        "Description": "This Pokemon's flying type moves have a chance to cause Frostbite."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 123,
-      "abilityId": "FROZENYANG",
-      "name": "Frozen Yang",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Frozen Yang",
-        "Description": "Combo of Turboblaze and Overwhelming Frost."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 124,
-      "abilityId": "FROZENYIN",
-      "name": "Frozen Yin",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Frozen Yin",
-        "Description": "Combo of Teravolt and Overwhelming Frost."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 125,
-      "abilityId": "FUELLEDBLAZE",
-      "name": "Fuelled Blaze",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Fuelled Blaze",
-        "Description": "Always crit if the target burnt.",
-        "Flags": "FasterEggHatching"
-      },
-      "flags": [
-        "FasterEggHatching"
-      ],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 126,
+      "index": 80,
       "abilityId": "FULLMETALBODY",
       "name": "Full Metal Body",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Full Metal Body",
-        "Description": "Prevents other Pok\u00e9mon from lowering its stats."
+        "Description": "Prevents other Pokémon from lowering its stats."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 127,
-      "abilityId": "FULLMOON",
-      "name": "Full Moon",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Full Moon",
-        "Description": "Draws in Light-type moves to raise this Pokemon's Special Attack. Recieves half damage when at full health."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 128,
+      "index": 81,
       "abilityId": "FURCOAT",
       "name": "Fur Coat",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Fur Coat",
@@ -2790,16 +1793,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 129,
+      "index": 82,
       "abilityId": "GALEWINGS",
       "name": "Gale Wings",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Gale Wings",
@@ -2808,16 +1811,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 130,
+      "index": 83,
       "abilityId": "GALVANIZE",
       "name": "Galvanize",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Galvanize",
@@ -2826,52 +1829,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 131,
-      "abilityId": "GLACIALBODY",
-      "name": "Glacial Body",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Glacial Body",
-        "Description": "A Snowstorm brews when this Pokemon enters battle. Fire-type moves have no effect on this Pokemon while Snow is active."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 132,
-      "abilityId": "GLAREOFJUSTICE",
-      "name": "Glare of Justice",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Glare of Justice",
-        "Description": "When landing a physical move, this Pokemon has an additive 30% chance to cause the target to flinch."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 133,
+      "index": 84,
       "abilityId": "GLUTTONY",
       "name": "Gluttony",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Gluttony",
@@ -2880,34 +1847,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 134,
+      "index": 85,
       "abilityId": "GOODASGOLD",
       "name": "Good as Gold",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Good as Gold",
-        "Description": "The Pok\u00e9mon becomes immune to status moves."
+        "Description": "The Pokémon becomes immune to status moves."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 135,
+      "index": 86,
       "abilityId": "GOOEY",
       "name": "Gooey",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Gooey",
@@ -2916,16 +1883,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 136,
+      "index": 87,
       "abilityId": "GORILLATACTICS",
       "name": "Gorilla Tactics",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Gorilla Tactics",
@@ -2934,16 +1901,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 137,
+      "index": 88,
       "abilityId": "GRASSPELT",
       "name": "Grass Pelt",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Grass Pelt",
@@ -2952,34 +1919,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 138,
-      "abilityId": "GRASSYGUARDIAN",
-      "name": "Grassy Guardian",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Grassy Guardian",
-        "Description": "Summons Grassy terrain on switch-in. While Grassy terrain is active, Grass-type moves have a 10% chance to seed the target."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 139,
+      "index": 89,
       "abilityId": "GRASSYSURGE",
       "name": "Grassy Surge",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Grassy Surge",
@@ -2988,16 +1937,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 140,
+      "index": 90,
       "abilityId": "GRIMNEIGH",
       "name": "Grim Neigh",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Grim Neigh",
@@ -3006,16 +1955,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 141,
+      "index": 91,
       "abilityId": "GUARDDOG",
       "name": "Guard Dog",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Guard Dog",
@@ -3024,16 +1973,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 142,
+      "index": 92,
       "abilityId": "GULPMISSILE",
       "name": "Gulp Missile",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Gulp Missile",
@@ -3042,16 +1991,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 143,
+      "index": 93,
       "abilityId": "GUTS",
       "name": "Guts",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Guts",
@@ -3060,16 +2009,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 144,
+      "index": 94,
       "abilityId": "HADRONENGINE",
       "name": "Hadron Engine",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Hadron Engine",
@@ -3078,16 +2027,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 145,
+      "index": 95,
       "abilityId": "HARVEST",
       "name": "Harvest",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Harvest",
@@ -3096,16 +2045,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 146,
+      "index": 96,
       "abilityId": "HEALER",
       "name": "Healer",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Healer",
@@ -3114,91 +2063,70 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 147,
+      "index": 97,
       "abilityId": "HEATPROOF",
       "name": "Heatproof",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Heatproof",
-        "Description": "Weakens the power of Fire-type moves. Immune to burn."
+        "Description": "Weakens the power of Fire-type moves."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 148,
+      "index": 98,
       "abilityId": "HEAVYMETAL",
       "name": "Heavy Metal",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Heavy Metal",
-        "Description": "Doubles the Pok\u00e9mon's weight. The Pok\u00e9mon's speed is reduced."
+        "Description": "Doubles the Pokémon's weight."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 149,
-      "abilityId": "HELLSBLAZE",
-      "name": "Hell's Blaze",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Hell's Blaze",
-        "Description": "Priorty to Fire-type moves.",
-        "Flags": "FasterEggHatching"
-      },
-      "flags": [
-        "FasterEggHatching"
-      ],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 150,
+      "index": 99,
       "abilityId": "HONEYGATHER",
       "name": "Honey Gather",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Honey Gather",
-        "Description": "The Pok\u00e9mon may gather Honey from somewhere."
+        "Description": "The Pokémon may gather Honey from somewhere."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 151,
+      "index": 100,
       "abilityId": "HOSPITALITY",
       "name": "Hospitality",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Hospitality",
@@ -3207,52 +2135,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 152,
-      "abilityId": "HUBRIS",
-      "name": "Hubris",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Hubris",
-        "Description": "Boosts the Special Attack stat after knocking out any Pok\u00e9mon."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 153,
+      "index": 101,
       "abilityId": "HUGEPOWER",
       "name": "Huge Power",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Huge Power",
-        "Description": "Raises the Pok\u00e9mon's Attack stat."
+        "Description": "Raises the Pokémon's Attack stat."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 154,
+      "index": 102,
       "abilityId": "HUNGERSWITCH",
       "name": "Hunger Switch",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Hunger Switch",
@@ -3261,16 +2171,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 155,
+      "index": 103,
       "abilityId": "HUSTLE",
       "name": "Hustle",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Hustle",
@@ -3279,16 +2189,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 156,
+      "index": 104,
       "abilityId": "HYDRATION",
       "name": "Hydration",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Hydration",
@@ -3297,52 +2207,52 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 157,
+      "index": 105,
       "abilityId": "HYPERCUTTER",
       "name": "Hyper Cutter",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Hyper Cutter",
-        "Description": "Prevents other Pok\u00e9mon from lowering Attack stat."
+        "Description": "Prevents other Pokémon from lowering Attack stat."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 158,
+      "index": 106,
       "abilityId": "ICEBODY",
       "name": "Ice Body",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Ice Body",
-        "Description": "The Pok\u00e9mon gradually regains HP in a hailstorm."
+        "Description": "The Pokémon gradually regains HP in a hailstorm."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 159,
+      "index": 107,
       "abilityId": "ICEFACE",
       "name": "Ice Face",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Ice Face",
@@ -3351,16 +2261,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 160,
+      "index": 108,
       "abilityId": "ICESCALES",
       "name": "Ice Scales",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Ice Scales",
@@ -3369,130 +2279,88 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 161,
+      "index": 109,
       "abilityId": "ILLUMINATE",
       "name": "Illuminate",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Illuminate",
-        "Description": "Raises the likelihood of meeting wild Pok\u00e9mon. Ups resistance to Bug-, Ghost-, and Dark-type moves."
+        "Description": "Prevents other Pokémon from lowering accuracy."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 162,
+      "index": 110,
       "abilityId": "ILLUSION",
       "name": "Illusion",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Illusion",
-        "Description": "Comes out disguised as the Pok\u00e9mon in back."
+        "Description": "Comes out disguised as the Pokémon in back."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 163,
+      "index": 111,
       "abilityId": "IMMUNITY",
       "name": "Immunity",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Immunity",
-        "Description": "Prevents the Pok\u00e9mon from getting poisoned."
+        "Description": "Prevents the Pokémon from getting poisoned."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 164,
+      "index": 112,
       "abilityId": "IMPOSTER",
       "name": "Imposter",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Imposter",
-        "Description": "It transforms itself into the Pok\u00e9mon it is facing."
+        "Description": "It transforms itself into the Pokémon it is facing."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 165,
-      "abilityId": "INFERNALSURGE",
-      "name": "Infernal Surge",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Infernal Surge",
-        "Description": "Upon entering battle, the battlefield becomes scorched, boosting all Fire-type moves and burning all opponents that are not Fire-type. It also increases the user's Special Attack when activated.",
-        "Flags": "FasterEggHatching"
-      },
-      "flags": [
-        "FasterEggHatching"
-      ],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 166,
-      "abilityId": "INFERNALTIDE",
-      "name": "Infernal Tide",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Infernal Tide",
-        "Description": "The user summons a sea of fire on the opposing side upon switch-in.",
-        "Flags": "FasterEggHatching"
-      },
-      "flags": [
-        "FasterEggHatching"
-      ],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 167,
+      "index": 113,
       "abilityId": "INFILTRATOR",
       "name": "Infiltrator",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Infiltrator",
@@ -3501,16 +2369,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 168,
+      "index": 114,
       "abilityId": "INNARDSOUT",
       "name": "Innards Out",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Innards Out",
@@ -3519,52 +2387,52 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 169,
+      "index": 115,
       "abilityId": "INNERFOCUS",
       "name": "Inner Focus",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Inner Focus",
-        "Description": "The Pok\u00e9mon is protected from flinching."
+        "Description": "The Pokémon is protected from flinching."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 170,
+      "index": 116,
       "abilityId": "INSOMNIA",
       "name": "Insomnia",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Insomnia",
-        "Description": "Prevents the Pok\u00e9mon from falling asleep."
+        "Description": "Prevents the Pokémon from falling asleep."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 171,
+      "index": 117,
       "abilityId": "INTIMIDATE",
       "name": "Intimidate",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Intimidate",
@@ -3573,52 +2441,52 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 172,
+      "index": 118,
       "abilityId": "INTREPIDSWORD",
       "name": "Intrepid Sword",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Intrepid Sword",
-        "Description": "Boosts Attack when entering a battle."
+        "Description": "Boosts Attack when entering battle one time."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 173,
+      "index": 119,
       "abilityId": "IRONBARBS",
       "name": "Iron Barbs",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Iron Barbs",
-        "Description": "Inflicts damage to the Pok\u00e9mon on contact."
+        "Description": "Inflicts damage to the Pokémon on contact."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 174,
+      "index": 120,
       "abilityId": "IRONFIST",
       "name": "Iron Fist",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Iron Fist",
@@ -3627,70 +2495,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 175,
-      "abilityId": "JETSTREAM",
-      "name": "Jetstream",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Jetstream",
-        "Description": "Boosts the Pok\u00e9mon's Sp. Atk if Tailwind takes effect or if the Pok\u00e9mon is hit by a wind move."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 176,
-      "abilityId": "JOAT",
-      "name": "Joat",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Joat",
-        "Description": "Removes STAB. Boosts all moves by 30%."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 177,
-      "abilityId": "JOLTFLIGHT",
-      "name": "Jolt Flight",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Jolt Flight",
-        "Description": "This Pokemon's flying type moves have a chance to cause Paralysis."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 178,
+      "index": 121,
       "abilityId": "JUSTIFIED",
       "name": "Justified",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Justified",
@@ -3699,106 +2513,70 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 179,
+      "index": 122,
       "abilityId": "KEENEYE",
       "name": "Keen Eye",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Keen Eye",
-        "Description": "Prevents other Pok\u00e9mon from lowering accuracy. Boosts accuracy by 1 stage on switch-in."
+        "Description": "Prevents other Pokémon from lowering accuracy."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 180,
-      "abilityId": "KINGLYORDER",
-      "name": "Kingly Order",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Kingly Order",
-        "Description": "On switch-in, this Pokemon generates a wonderous room."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 181,
+      "index": 123,
       "abilityId": "KLUTZ",
       "name": "Klutz",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Klutz",
-        "Description": "The Pok\u00e9mon can't use any held items."
+        "Description": "The Pokémon can't use any held items."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 182,
+      "index": 124,
       "abilityId": "LEAFGUARD",
       "name": "Leaf Guard",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Leaf Guard",
-        "Description": "Prevents problems with status in sunny weather. Boosts defenses in sunny weather."
+        "Description": "Prevents problems with status in sunny weather."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 183,
-      "abilityId": "LERNEAN",
-      "name": "Lernean",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Lernean",
-        "Description": "Grows more heads as it loses HP."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 184,
+      "index": 125,
       "abilityId": "LEVITATE",
       "name": "Levitate",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Levitate",
@@ -3807,70 +2585,52 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 185,
+      "index": 126,
       "abilityId": "LIBERO",
       "name": "Libero",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Libero",
-        "Description": "It changes type to that of the move it's about to use."
+        "Description": "Changes type to the first selected move."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 186,
+      "index": 127,
       "abilityId": "LIGHTMETAL",
       "name": "Light Metal",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Light Metal",
-        "Description": "Halves the Pok\u00e9mon's weight. The Pok\u00e9mon's speed is boosted."
+        "Description": "Halves the Pokémon's weight."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 187,
-      "abilityId": "LIGHTSIPHON",
-      "name": "Light Siphon",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Light Siphon",
-        "Description": "Draws in Light-type moves to restore HP. Reduces the damage taken from super-effective moves."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 188,
+      "index": 128,
       "abilityId": "LIGHTNINGROD",
       "name": "Lightning Rod",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Lightning Rod",
@@ -3879,70 +2639,70 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 189,
+      "index": 129,
       "abilityId": "LIMBER",
       "name": "Limber",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Limber",
-        "Description": "The Pok\u00e9mon is protected from paralysis."
+        "Description": "The Pokémon is protected from paralysis."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 190,
+      "index": 130,
       "abilityId": "LINGERINGAROMA",
       "name": "Lingering Aroma",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Lingering Aroma",
-        "Description": "Contact with this Pok\u00e9mon spreads this Ability."
+        "Description": "Contact with this Pokémon spreads this Ability."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 191,
+      "index": 131,
       "abilityId": "LIQUIDOOZE",
       "name": "Liquid Ooze",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Liquid Ooze",
-        "Description": "Damages attackers using any draining move. Contact with the Pok\u00e9mon may trap the attacker."
+        "Description": "Damages attackers using any draining move."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 192,
+      "index": 132,
       "abilityId": "LIQUIDVOICE",
       "name": "Liquid Voice",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Liquid Voice",
@@ -3951,16 +2711,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 193,
+      "index": 133,
       "abilityId": "LONGREACH",
       "name": "Long Reach",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Long Reach",
@@ -3969,34 +2729,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 194,
-      "abilityId": "LOVINGFORCE",
-      "name": "Loving Force",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Loving Force",
-        "Description": "This Pokemon's Fairy-type moves hit twice."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 195,
+      "index": 134,
       "abilityId": "MAGICBOUNCE",
       "name": "Magic Bounce",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Magic Bounce",
@@ -4005,56 +2747,56 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 196,
+      "index": 135,
       "abilityId": "MAGICGUARD",
       "name": "Magic Guard",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Magic Guard",
-        "Description": "The Pok\u00e9mon only takes damage from attacks."
+        "Description": "The Pokémon only takes damage from attacks."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 197,
+      "index": 136,
       "abilityId": "MAGICIAN",
       "name": "Magician",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Magician",
-        "Description": "Steals the held item of a Pok\u00e9mon it hits."
+        "Description": "Steals the held item of a Pokémon it hits."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 198,
+      "index": 137,
       "abilityId": "MAGMAARMOR",
       "name": "Magma Armor",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Magma Armor",
-        "Description": "Prevents the Pok\u00e9mon from becoming frozen. Contact with the Pok\u00e9mon may burn the attacker.",
+        "Description": "Prevents the Pokémon from becoming frozen.",
         "Flags": "FasterEggHatching"
       },
       "flags": [
@@ -4062,34 +2804,34 @@ window.dragonscaleData.abilityIndex = {
       ],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 199,
+      "index": 138,
       "abilityId": "MAGNETPULL",
       "name": "Magnet Pull",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Magnet Pull",
-        "Description": "Prevents Steel-type Pok\u00e9mon from escaping."
+        "Description": "Prevents Steel-type Pokémon from escaping."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 200,
+      "index": 139,
       "abilityId": "MARVELSCALE",
       "name": "Marvel Scale",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Marvel Scale",
@@ -4098,16 +2840,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 201,
+      "index": 140,
       "abilityId": "MEGALAUNCHER",
       "name": "Mega Launcher",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Mega Launcher",
@@ -4116,55 +2858,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 202,
-      "abilityId": "MEGASOL",
-      "name": "Mega Sol",
-      "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
-      ],
-      "fields": {
-        "Name": "Mega Sol",
-        "Description": "Moves used by this Pok\u00e9mon behave as if harsh sunlight were active.",
-        "Flags": "FasterEggHatching"
-      },
-      "flags": [
-        "FasterEggHatching"
-      ],
-      "meta": {
-        "sourceLabels": [
-          "Gen 9 Pack"
-        ]
-      }
-    },
-    {
-      "index": 203,
-      "abilityId": "MENACING",
-      "name": "Menacing",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Menacing",
-        "Description": "Lowers the foe's Special Attack stat."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 204,
+      "index": 141,
       "abilityId": "MERCILESS",
       "name": "Merciless",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Merciless",
@@ -4173,52 +2876,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 205,
-      "abilityId": "METALLICBODY",
-      "name": "Metallic Body",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Metallic Body",
-        "Description": "This Pokemon has no weaknesses."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 206,
-      "abilityId": "METALLURGIC",
-      "name": "Metallurgic",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Metallurgic",
-        "Description": "Powers up Steel-type moves."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 207,
+      "index": 142,
       "abilityId": "MIMICRY",
       "name": "Mimicry",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Mimicry",
@@ -4227,16 +2894,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 208,
+      "index": 143,
       "abilityId": "MINDSEYE",
       "name": "Mind's Eye",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Mind's Eye",
@@ -4245,52 +2912,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 209,
-      "abilityId": "MINERALDEPOSIT",
-      "name": "Mineral Deposit",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Mineral Deposit",
-        "Description": "Powers up Rock-type moves."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 210,
+      "index": 144,
       "abilityId": "MINUS",
       "name": "Minus",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Minus",
-        "Description": "Ups Sp. Atk if another Pok\u00e9mon has Plus or Minus."
+        "Description": "Ups Sp. Atk if another Pokémon has Plus or Minus."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 211,
+      "index": 145,
       "abilityId": "MIRRORARMOR",
       "name": "Mirror Armor",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Mirror Armor",
@@ -4299,34 +2948,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 212,
-      "abilityId": "MISTYGUARDIAN",
-      "name": "Misty Guardian",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Misty Guardian",
-        "Description": "Summons Misty terrain on switch-in. While Misty terrain is active, Fairy-type moves have an additive 10% chance to lower the target's Sp. Atk."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 213,
+      "index": 146,
       "abilityId": "MISTYSURGE",
       "name": "Misty Surge",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Misty Surge",
@@ -4335,16 +2966,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 214,
+      "index": 147,
       "abilityId": "MOLDBREAKER",
       "name": "Mold Breaker",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Mold Breaker",
@@ -4353,52 +2984,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 215,
-      "abilityId": "MOLTENSPLASH",
-      "name": "Molten Splash",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Molten Splash",
-        "Description": "When hit, this Pokemon's magma-like body splashes onto the attacker."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 216,
-      "abilityId": "MONKEYBUSINESS",
-      "name": "Monkey Business",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Monkey Business",
-        "Description": "Boosts Special Attack, but allows only one move to be used."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 217,
+      "index": 148,
       "abilityId": "MOODY",
       "name": "Moody",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Moody",
@@ -4407,16 +3002,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 218,
+      "index": 149,
       "abilityId": "MOTORDRIVE",
       "name": "Motor Drive",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Motor Drive",
@@ -4425,52 +3020,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 219,
-      "abilityId": "MOUNTAINEER",
-      "name": "Mountaineer",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Mountaineer",
-        "Description": "The user is immune to Rock-type damage."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 220,
+      "index": 150,
       "abilityId": "MOXIE",
       "name": "Moxie",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Moxie",
-        "Description": "Boosts Attack after knocking out any Pok\u00e9mon."
+        "Description": "Boosts Attack after knocking out any Pokémon."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 221,
+      "index": 151,
       "abilityId": "MULTISCALE",
       "name": "Multiscale",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Multiscale",
@@ -4479,16 +3056,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 222,
+      "index": 152,
       "abilityId": "MULTITYPE",
       "name": "Multitype",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Multitype",
@@ -4497,52 +3074,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 223,
+      "index": 153,
       "abilityId": "MUMMY",
       "name": "Mummy",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Mummy",
-        "Description": "Contact with this Pok\u00e9mon spreads this Ability."
+        "Description": "Contact with this Pokémon spreads this Ability."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 224,
-      "abilityId": "MURKYWAKE",
-      "name": "Murky Wake",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Murky Wake",
-        "Description": "The user summons a swamp on the opposing side upon switch-in."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 225,
+      "index": 154,
       "abilityId": "MYCELIUMMIGHT",
       "name": "Mycelium Might",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Mycelium Might",
@@ -4551,34 +3110,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 226,
-      "abilityId": "MYSTICENERGY",
-      "name": "Mystic Energy",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Mystic Energy",
-        "Description": "On switch-in, this Pokemon lowers the target's Sp. Defense."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 227,
+      "index": 155,
       "abilityId": "NATURALCURE",
       "name": "Natural Cure",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Natural Cure",
@@ -4587,16 +3128,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 228,
+      "index": 156,
       "abilityId": "NEUROFORCE",
       "name": "Neuroforce",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Neuroforce",
@@ -4605,16 +3146,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 229,
+      "index": 157,
       "abilityId": "NEUTRALIZINGGAS",
       "name": "Neutralizing Gas",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Neutralizing Gas",
@@ -4623,52 +3164,52 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 230,
+      "index": 158,
       "abilityId": "NOGUARD",
       "name": "No Guard",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "No Guard",
-        "Description": "Ensures attacks by or against the Pok\u00e9mon land."
+        "Description": "Ensures attacks by or against the Pokémon land."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 231,
+      "index": 159,
       "abilityId": "NORMALIZE",
       "name": "Normalize",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Normalize",
-        "Description": "All the Pok\u00e9mon's moves become the Normal type."
+        "Description": "All the Pokémon's moves become the Normal type."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 232,
+      "index": 160,
       "abilityId": "OBLIVIOUS",
       "name": "Oblivious",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Oblivious",
@@ -4677,16 +3218,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 233,
+      "index": 161,
       "abilityId": "OPPORTUNIST",
       "name": "Opportunist",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Opportunist",
@@ -4695,16 +3236,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 234,
+      "index": 162,
       "abilityId": "ORICHALCUMPULSE",
       "name": "Orichalcum Pulse",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Orichalcum Pulse",
@@ -4713,52 +3254,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 235,
-      "abilityId": "OVERCHARGE",
-      "name": "Overcharge",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Overcharge",
-        "Description": "Powers up Electric-type moves when this Pok\u00e9mon's health is below half. Takes recoil on boosted moves."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 236,
+      "index": 163,
       "abilityId": "OVERCOAT",
       "name": "Overcoat",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Overcoat",
-        "Description": "Protects the Pok\u00e9mon from damage from weather."
+        "Description": "Protects the Pokémon from damage from weather."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 237,
+      "index": 164,
       "abilityId": "OVERGROW",
       "name": "Overgrow",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Overgrow",
@@ -4767,88 +3290,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 238,
-      "abilityId": "OVERWHELMINGBLAZE",
-      "name": "Overwhelming Blaze",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Overwhelming Blaze",
-        "Description": "Once per battle, the user Burns everything on switch in."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 239,
-      "abilityId": "OVERWHELMINGFROST",
-      "name": "Overwhelming Frost",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Overwhelming Frost",
-        "Description": "Once per battle, the user Frostbites everything on switch in."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 240,
-      "abilityId": "OVERWHELMINGVOLTAGE",
-      "name": "Overwhelming Voltage",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Overwhelming Voltage",
-        "Description": "Once per battle, the user Paralyzes everything on switch in."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 241,
+      "index": 165,
       "abilityId": "OWNTEMPO",
       "name": "Own Tempo",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Own Tempo",
-        "Description": "Prevents the Pok\u00e9mon from becoming confused."
+        "Description": "Prevents the Pokémon from becoming confused."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 242,
+      "index": 166,
       "abilityId": "PARENTALBOND",
       "name": "Parental Bond",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Parental Bond",
@@ -4857,142 +3326,88 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 243,
+      "index": 167,
       "abilityId": "PASTELVEIL",
       "name": "Pastel Veil",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Pastel Veil",
-        "Description": "Protects the Pok\u00e9mon and its allies from poisoning."
+        "Description": "Protects the Pokémon and its allies from poisoning."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 244,
+      "index": 168,
       "abilityId": "PERISHBODY",
       "name": "Perish Body",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Perish Body",
-        "Description": "Both Pok\u00e9mon faint 3 turns after taking a contact hit."
+        "Description": "Both Pokémon faint 3 turns after taking a contact hit."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 245,
-      "abilityId": "PETRIFY",
-      "name": "Petrify",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Petrify",
-        "Description": "On switch-in, this Pokemon lowers the target's Speed."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 246,
-      "abilityId": "PHANTOMCURRENT",
-      "name": "Phantom Current",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Phantom Current",
-        "Description": "Increases Speed in rain and restores a bit of its HP at the end of each turn during rain. Water-type moves also have a chance to cause flinching while this ability is active."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 247,
+      "index": 169,
       "abilityId": "PICKPOCKET",
       "name": "Pickpocket",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Pickpocket",
-        "Description": "Steals an item when hit by another Pok\u00e9mon."
+        "Description": "Steals an item when hit by another Pokémon."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 248,
+      "index": 170,
       "abilityId": "PICKUP",
       "name": "Pickup",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Pickup",
-        "Description": "The Pok\u00e9mon may pick up items."
+        "Description": "The Pokémon may pick up items."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 249,
-      "abilityId": "PIERCINGDRILL",
-      "name": "Piercing Drill",
-      "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
-      ],
-      "fields": {
-        "Name": "Piercing Drill",
-        "Description": "Contact moves hit targets through protections for partial damage."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Gen 9 Pack"
-        ]
-      }
-    },
-    {
-      "index": 250,
+      "index": 171,
       "abilityId": "PIXILATE",
       "name": "Pixilate",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Pixilate",
@@ -5001,88 +3416,70 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 251,
+      "index": 172,
       "abilityId": "PLUS",
       "name": "Plus",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Plus",
-        "Description": "Ups Sp. Atk if another Pok\u00e9mon has Plus or Minus."
+        "Description": "Ups Sp. Atk if another Pokémon has Plus or Minus."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 252,
-      "abilityId": "POISONABSORB",
-      "name": "Poison Absorb",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Poison Absorb",
-        "Description": "Restores HP if hit by a Poison-type move."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 253,
+      "index": 173,
       "abilityId": "POISONHEAL",
       "name": "Poison Heal",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Poison Heal",
-        "Description": "Restores HP if the Pok\u00e9mon is poisoned."
+        "Description": "Restores HP if the Pokémon is poisoned."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 254,
+      "index": 174,
       "abilityId": "POISONPOINT",
       "name": "Poison Point",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Poison Point",
-        "Description": "Contact with the Pok\u00e9mon may poison the attacker."
+        "Description": "Contact with the Pokémon may poison the attacker."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 255,
+      "index": 175,
       "abilityId": "POISONPUPPETEER",
       "name": "Poison Puppeteer",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Poison Puppeteer",
@@ -5091,52 +3488,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 256,
+      "index": 176,
       "abilityId": "POISONTOUCH",
       "name": "Poison Touch",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Poison Touch",
-        "Description": "May poison targets when a Pok\u00e9mon makes contact."
+        "Description": "May poison targets when a Pokémon makes contact."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 257,
-      "abilityId": "POTENTPOISON",
-      "name": "Potent Poison",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Potent Poison",
-        "Description": "Restores HP if hit by a Poison-type move."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 258,
+      "index": 177,
       "abilityId": "POWERCONSTRUCT",
       "name": "Power Construct",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Power Construct",
@@ -5145,16 +3524,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 259,
+      "index": 178,
       "abilityId": "POWEROFALCHEMY",
       "name": "Power of Alchemy",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Power of Alchemy",
@@ -5163,52 +3542,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 260,
+      "index": 179,
       "abilityId": "POWERSPOT",
       "name": "Power Spot",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Power Spot",
-        "Description": "Just being next to the Pok\u00e9mon powers up moves."
+        "Description": "Just being next to the Pokémon powers up moves."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 261,
-      "abilityId": "POWERSURGE",
-      "name": "Power Surge",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Power Surge",
-        "Description": "Electric moves hit the targets allies."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 262,
+      "index": 180,
       "abilityId": "PRANKSTER",
       "name": "Prankster",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Prankster",
@@ -5217,34 +3578,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 263,
+      "index": 181,
       "abilityId": "PRESSURE",
       "name": "Pressure",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Pressure",
-        "Description": "The Pok\u00e9mon raises the foe's PP usage."
+        "Description": "The Pokémon raises the foe's PP usage."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 264,
+      "index": 182,
       "abilityId": "PRIMORDIALSEA",
       "name": "Primordial Sea",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Primordial Sea",
@@ -5253,16 +3614,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 265,
+      "index": 183,
       "abilityId": "PRISMARMOR",
       "name": "Prism Armor",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Prism Armor",
@@ -5271,70 +3632,52 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 266,
-      "abilityId": "PRISMGUARD",
-      "name": "Prism Guard",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Prism Guard",
-        "Description": "Inflicts damage to the foe from non-contact moves."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 267,
+      "index": 184,
       "abilityId": "PROPELLERTAIL",
       "name": "Propeller Tail",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Propeller Tail",
-        "Description": "This Pok\u00e9mon's moves cannot be redirected."
+        "Description": "This Pokémon's moves cannot be redirected."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 268,
+      "index": 185,
       "abilityId": "PROTEAN",
       "name": "Protean",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Protean",
-        "Description": "It changes type to that of the move it's about to use."
+        "Description": "Changes type to the first selected move."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 269,
+      "index": 186,
       "abilityId": "PROTOSYNTHESIS",
       "name": "Protosynthesis",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Protosynthesis",
@@ -5343,34 +3686,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 270,
-      "abilityId": "PSYCHICGUARDIAN",
-      "name": "Psychic Guardian",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Psychic Guardian",
-        "Description": "Summons Psychic terrain on switch-in. While Psychic terrain is active, Psychic-type moves have an additive 10% chance to lower the target's Sp. Def."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 271,
+      "index": 187,
       "abilityId": "PSYCHICSURGE",
       "name": "Psychic Surge",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Psychic Surge",
@@ -5379,16 +3704,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 272,
+      "index": 188,
       "abilityId": "PUNKROCK",
       "name": "Punk Rock",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Punk Rock",
@@ -5397,52 +3722,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 273,
+      "index": 189,
       "abilityId": "PUREPOWER",
       "name": "Pure Power",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Pure Power",
-        "Description": "Raises the Pok\u00e9mon's Attack stat."
+        "Description": "Raises the Pokémon's Attack stat."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 274,
-      "abilityId": "PURIFYINGBARK",
-      "name": "Purifying Bark",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Purifying Bark",
-        "Description": "Restores HP and raises the user's Sp. Attack when hit by an Water-type move."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 275,
+      "index": 190,
       "abilityId": "PURIFYINGSALT",
       "name": "Purifying Salt",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Purifying Salt",
@@ -5451,16 +3758,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 276,
+      "index": 191,
       "abilityId": "QUARKDRIVE",
       "name": "Quark Drive",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Quark Drive",
@@ -5469,16 +3776,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 277,
+      "index": 192,
       "abilityId": "QUEENLYMAJESTY",
       "name": "Queenly Majesty",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Queenly Majesty",
@@ -5487,34 +3794,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 278,
+      "index": 193,
       "abilityId": "QUICKDRAW",
       "name": "Quick Draw",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Quick Draw",
-        "Description": "Enables the Pok\u00e9mon to move first occasionally."
+        "Description": "Enables the Pokémon to move first occasionally."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 279,
+      "index": 194,
       "abilityId": "QUICKFEET",
       "name": "Quick Feet",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Quick Feet",
@@ -5523,52 +3830,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 280,
-      "abilityId": "RADIANTSUN",
-      "name": "Radiant Sun",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Radiant Sun",
-        "Description": "Draws in Light-type moves to raise this Pokemon's Attack. It's stats cannot be lowered."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 281,
+      "index": 195,
       "abilityId": "RAINDISH",
       "name": "Rain Dish",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Rain Dish",
-        "Description": "The Pok\u00e9mon gradually regains HP in rain."
+        "Description": "The Pokémon gradually regains HP in rain."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 282,
+      "index": 196,
       "abilityId": "RATTLED",
       "name": "Rattled",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Rattled",
@@ -5577,34 +3866,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 283,
-      "abilityId": "REALITYSHATTER",
-      "name": "Reality Shatter",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Reality Shatter",
-        "Description": "On switch in, this Pok\u00e9mon causes the battlefield to fracture into chaotic fragments for 5 turns."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 284,
+      "index": 197,
       "abilityId": "RECEIVER",
       "name": "Receiver",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Receiver",
@@ -5613,16 +3884,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 285,
+      "index": 198,
       "abilityId": "RECKLESS",
       "name": "Reckless",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Reckless",
@@ -5631,16 +3902,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 286,
+      "index": 199,
       "abilityId": "REFRIGERATE",
       "name": "Refrigerate",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Refrigerate",
@@ -5649,16 +3920,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 287,
+      "index": 200,
       "abilityId": "REGENERATOR",
       "name": "Regenerator",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Regenerator",
@@ -5667,16 +3938,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 288,
+      "index": 201,
       "abilityId": "RIPEN",
       "name": "Ripen",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Ripen",
@@ -5685,34 +3956,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 289,
+      "index": 202,
       "abilityId": "RIVALRY",
       "name": "Rivalry",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Rivalry",
-        "Description": "Deals more damage to a foe of the same gender and type."
+        "Description": "Deals more damage to a foe of the same gender."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 290,
+      "index": 203,
       "abilityId": "RKSSYSTEM",
       "name": "RKS System",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "RKS System",
@@ -5721,34 +3992,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 291,
+      "index": 204,
       "abilityId": "ROCKHEAD",
       "name": "Rock Head",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Rock Head",
-        "Description": "Protects the Pok\u00e9mon from recoil damage."
+        "Description": "Protects the Pokémon from recoil damage."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 292,
+      "index": 205,
       "abilityId": "ROCKYPAYLOAD",
       "name": "Rocky Payload",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Rocky Payload",
@@ -5757,16 +4028,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 293,
+      "index": 206,
       "abilityId": "ROUGHSKIN",
       "name": "Rough Skin",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Rough Skin",
@@ -5775,34 +4046,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 294,
+      "index": 207,
       "abilityId": "RUNAWAY",
       "name": "Run Away",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Run Away",
-        "Description": "Enables a sure getaway from wild Pok\u00e9mon."
+        "Description": "Enables a sure getaway from wild Pokémon."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 295,
+      "index": 208,
       "abilityId": "SANDFORCE",
       "name": "Sand Force",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Sand Force",
@@ -5811,34 +4082,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 296,
+      "index": 209,
       "abilityId": "SANDRUSH",
       "name": "Sand Rush",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Sand Rush",
-        "Description": "Boosts the Pok\u00e9mon's Speed in a sandstorm."
+        "Description": "Boosts the Pokémon's Speed in a sandstorm."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 297,
+      "index": 210,
       "abilityId": "SANDSPIT",
       "name": "Sand Spit",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Sand Spit",
@@ -5847,52 +4118,52 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 298,
+      "index": 211,
       "abilityId": "SANDSTREAM",
       "name": "Sand Stream",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Sand Stream",
-        "Description": "The Pok\u00e9mon summons a sandstorm in battle."
+        "Description": "The Pokémon summons a sandstorm in battle."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 299,
+      "index": 212,
       "abilityId": "SANDVEIL",
       "name": "Sand Veil",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Sand Veil",
-        "Description": "Boosts the Pok\u00e9mon's evasion in a sandstorm."
+        "Description": "Boosts the Pokémon's evasion in a sandstorm."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 300,
+      "index": 213,
       "abilityId": "SAPSIPPER",
       "name": "Sap Sipper",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Sap Sipper",
@@ -5901,16 +4172,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 301,
+      "index": 214,
       "abilityId": "SCHOOLING",
       "name": "Schooling",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Schooling",
@@ -5919,34 +4190,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 302,
+      "index": 215,
       "abilityId": "SCRAPPY",
       "name": "Scrappy",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Scrappy",
-        "Description": "Enables moves to hit Ghost-type Pok\u00e9mon."
+        "Description": "Enables moves to hit Ghost-type Pokémon."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 303,
+      "index": 216,
       "abilityId": "SCREENCLEANER",
       "name": "Screen Cleaner",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Screen Cleaner",
@@ -5955,34 +4226,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 304,
-      "abilityId": "SEADIVER",
-      "name": "Sea Diver",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Sea Diver",
-        "Description": "Raises Speed and give Water-Type moves a damage increase in rain."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 305,
+      "index": 217,
       "abilityId": "SEEDSOWER",
       "name": "Seed Sower",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Seed Sower",
@@ -5991,52 +4244,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 306,
-      "abilityId": "SEISMICFORCE",
-      "name": "Seismic Force",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Seismic Force",
-        "Description": "This Pokemon's Ground-type moves hit twice."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 307,
-      "abilityId": "SERENEBLESSING",
-      "name": "Serene Blessing",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Serene Blessing",
-        "Description": "The user summons a rainbow on their side upon switch-in."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 308,
+      "index": 218,
       "abilityId": "SERENEGRACE",
       "name": "Serene Grace",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Serene Grace",
@@ -6045,16 +4262,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 309,
+      "index": 219,
       "abilityId": "SHADOWSHIELD",
       "name": "Shadow Shield",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Shadow Shield",
@@ -6063,16 +4280,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 310,
+      "index": 220,
       "abilityId": "SHADOWTAG",
       "name": "Shadow Tag",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Shadow Tag",
@@ -6081,70 +4298,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 311,
-      "abilityId": "SHADOWVEIL",
-      "name": "Shadow Veil",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Shadow Veil",
-        "Description": "Grants immunity to all opposing status moves. If a status move is used against this Pok\u00e9mon by an opponent, its Special Attack is raised by 1 stage."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 312,
-      "abilityId": "SHALLOWNESS",
-      "name": "Shallowness",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Shallowness",
-        "Description": "Immune to Infatuation, Taunt & Flinching."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 313,
-      "abilityId": "SHAPESHIFTER",
-      "name": "Shape-Shifter",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Shape-Shifter",
-        "Description": "The user changes form depending on the move they use."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 314,
+      "index": 221,
       "abilityId": "SHARPNESS",
       "name": "Sharpness",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Sharpness",
@@ -6153,34 +4316,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 315,
+      "index": 222,
       "abilityId": "SHEDSKIN",
       "name": "Shed Skin",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Shed Skin",
-        "Description": "The Pok\u00e9mon may heal its own status problems."
+        "Description": "The Pokémon may heal its own status problems."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 316,
+      "index": 223,
       "abilityId": "SHEERFORCE",
       "name": "Sheer Force",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Sheer Force",
@@ -6189,34 +4352,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 317,
+      "index": 224,
       "abilityId": "SHELLARMOR",
       "name": "Shell Armor",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Shell Armor",
-        "Description": "The Pok\u00e9mon is protected against critical hits."
+        "Description": "The Pokémon is protected against critical hits."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 318,
+      "index": 225,
       "abilityId": "SHIELDDUST",
       "name": "Shield Dust",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Shield Dust",
@@ -6225,16 +4388,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 319,
+      "index": 226,
       "abilityId": "SHIELDSDOWN",
       "name": "Shields Down",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Shields Down",
@@ -6243,52 +4406,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 320,
+      "index": 227,
       "abilityId": "SIMPLE",
       "name": "Simple",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Simple",
-        "Description": "The Pok\u00e9mon is prone to wild stat changes."
+        "Description": "The Pokémon is prone to wild stat changes."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 321,
-      "abilityId": "SINISTERAURA",
-      "name": "Sinister Aura",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Sinister Aura",
-        "Description": "On switch-in, this Pokemon lowers the target's Sp. Attack."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 322,
+      "index": 228,
       "abilityId": "SKILLLINK",
       "name": "Skill Link",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Skill Link",
@@ -6297,34 +4442,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 323,
-      "abilityId": "SKYFORCE",
-      "name": "Sky Force",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Sky Force",
-        "Description": "Doubles the power of Flying-type moves."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 324,
+      "index": 229,
       "abilityId": "SLOWSTART",
       "name": "Slow Start",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Slow Start",
@@ -6333,34 +4460,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 325,
+      "index": 230,
       "abilityId": "SLUSHRUSH",
       "name": "Slush Rush",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Slush Rush",
-        "Description": "Boosts the Pok\u00e9mon's Speed stat in a hailstorm."
+        "Description": "Boosts the Pokémon's Speed stat in a hailstorm."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 326,
+      "index": 231,
       "abilityId": "SNIPER",
       "name": "Sniper",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Sniper",
@@ -6369,16 +4496,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 327,
+      "index": 232,
       "abilityId": "SNOWCLOAK",
       "name": "Snow Cloak",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Snow Cloak",
@@ -6387,34 +4514,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 328,
+      "index": 233,
       "abilityId": "SNOWWARNING",
       "name": "Snow Warning",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Snow Warning",
-        "Description": "The Pok\u00e9mon summons a hailstorm in battle."
+        "Description": "The Pokémon summons a snowstorm in battle."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 329,
+      "index": 234,
       "abilityId": "SOLARPOWER",
       "name": "Solar Power",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Solar Power",
@@ -6423,16 +4550,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 330,
+      "index": 235,
       "abilityId": "SOLIDROCK",
       "name": "Solid Rock",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Solid Rock",
@@ -6441,34 +4568,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 331,
+      "index": 236,
       "abilityId": "SOULHEART",
       "name": "Soul-Heart",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Soul-Heart",
-        "Description": "Boosts Sp. Atk each time a Pok\u00e9mon faints."
+        "Description": "Boosts Sp. Atk each time a Pokémon faints."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 332,
+      "index": 237,
       "abilityId": "SOUNDPROOF",
       "name": "Soundproof",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Soundproof",
@@ -6477,52 +4604,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 333,
-      "abilityId": "SPACIALSHIFT",
-      "name": "Spacial Shift",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Spacial Shift",
-        "Description": "The user's attacks never miss."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 334,
-      "abilityId": "SPECTRALIZE",
-      "name": "Spectralize",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Spectralize",
-        "Description": "Gives the Ghost-type on switch in."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 335,
+      "index": 238,
       "abilityId": "SPEEDBOOST",
       "name": "Speed Boost",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Speed Boost",
@@ -6531,34 +4622,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 336,
-      "abilityId": "SPICYSPRAY",
-      "name": "Spicy Spray",
-      "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
-      ],
-      "fields": {
-        "Name": "Spicy Spray",
-        "Description": "Damaging the Pok\u00e9mon will burn the attacker."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Gen 9 Pack"
-        ]
-      }
-    },
-    {
-      "index": 337,
+      "index": 239,
       "abilityId": "STAKEOUT",
       "name": "Stakeout",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Stakeout",
@@ -6567,52 +4640,52 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 338,
+      "index": 240,
       "abilityId": "STALL",
       "name": "Stall",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Stall",
-        "Description": "The Pok\u00e9mon moves after all other Pok\u00e9mon do."
+        "Description": "The Pokémon moves after all other Pokémon do."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 339,
+      "index": 241,
       "abilityId": "STALWART",
       "name": "Stalwart",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Stalwart",
-        "Description": "This Pok\u00e9mon's moves cannot be redirected."
+        "Description": "This Pokémon's moves cannot be redirected."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 340,
+      "index": 242,
       "abilityId": "STAMINA",
       "name": "Stamina",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Stamina",
@@ -6621,16 +4694,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 341,
+      "index": 243,
       "abilityId": "STANCECHANGE",
       "name": "Stance Change",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Stance Change",
@@ -6639,70 +4712,52 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 342,
-      "abilityId": "STARLIGHT",
-      "name": "Starlight",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Starlight",
-        "Description": "This Pokemon restores HP when hit by Light-type moves."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 343,
+      "index": 244,
       "abilityId": "STATIC",
       "name": "Static",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Static",
-        "Description": "Contact with the Pok\u00e9mon may cause paralysis."
+        "Description": "Contact with the Pokémon may cause paralysis."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 344,
+      "index": 245,
       "abilityId": "STEADFAST",
       "name": "Steadfast",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Steadfast",
-        "Description": "Raises Speed each time the Pok\u00e9mon flinches."
+        "Description": "Raises Speed each time the Pokémon flinches."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 345,
+      "index": 246,
       "abilityId": "STEAMENGINE",
       "name": "Steam Engine",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Steam Engine",
@@ -6714,16 +4769,16 @@ window.dragonscaleData.abilityIndex = {
       ],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 346,
+      "index": 247,
       "abilityId": "STEELWORKER",
       "name": "Steelworker",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Steelworker",
@@ -6732,34 +4787,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 347,
+      "index": 248,
       "abilityId": "STEELYSPIRIT",
       "name": "Steely Spirit",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Steely Spirit",
-        "Description": "Powers up ally Pok\u00e9mon's Steel-type moves."
+        "Description": "Powers up ally Pokémon's Steel-type moves."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 348,
+      "index": 249,
       "abilityId": "STENCH",
       "name": "Stench",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Stench",
@@ -6768,34 +4823,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 349,
+      "index": 250,
       "abilityId": "STICKYHOLD",
       "name": "Sticky Hold",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Sticky Hold",
-        "Description": "Protects the Pok\u00e9mon from item theft. Contact with the Pok\u00e9mon may trap the attacker."
+        "Description": "Protects the Pokémon from item theft."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 350,
+      "index": 251,
       "abilityId": "STORMDRAIN",
       "name": "Storm Drain",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Storm Drain",
@@ -6804,52 +4859,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 351,
-      "abilityId": "STORMFRONT",
-      "name": "Storm Front",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Storm Front",
-        "Description": "Summons rain & electric terrain."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 352,
-      "abilityId": "STRIKINGFIST",
-      "name": "Striking Fist",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Striking Fist",
-        "Description": "If this Pokemon uses a contact move, it can attack the target through all manner of protections."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 353,
+      "index": 252,
       "abilityId": "STRONGJAW",
       "name": "Strong Jaw",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Strong Jaw",
@@ -6858,16 +4877,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 354,
+      "index": 253,
       "abilityId": "STURDY",
       "name": "Sturdy",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Sturdy",
@@ -6876,34 +4895,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 355,
+      "index": 254,
       "abilityId": "SUCTIONCUPS",
       "name": "Suction Cups",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Suction Cups",
-        "Description": "Negates all moves that force switching out. Contact with the Pok\u00e9mon may trap the attacker."
+        "Description": "Negates all moves that force switching out."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 356,
+      "index": 255,
       "abilityId": "SUPERLUCK",
       "name": "Super Luck",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Super Luck",
@@ -6912,16 +4931,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 357,
+      "index": 256,
       "abilityId": "SUPERSWEETSYRUP",
       "name": "Supersweet Syrup",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Supersweet Syrup",
@@ -6930,16 +4949,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 358,
+      "index": 257,
       "abilityId": "SUPREMEOVERLORD",
       "name": "Supreme Overlord",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Supreme Overlord",
@@ -6948,16 +4967,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 359,
+      "index": 258,
       "abilityId": "SURGESURFER",
       "name": "Surge Surfer",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Surge Surfer",
@@ -6966,16 +4985,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 360,
+      "index": 259,
       "abilityId": "SWARM",
       "name": "Swarm",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Swarm",
@@ -6984,34 +5003,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 361,
-      "abilityId": "SWEETDREAMS",
-      "name": "Sweet Dreams",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Sweet Dreams",
-        "Description": "Whenever the user or an ally is put to sleep, all of that Pokemon's stats raise."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 362,
+      "index": 260,
       "abilityId": "SWEETVEIL",
       "name": "Sweet Veil",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Sweet Veil",
@@ -7020,52 +5021,52 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 363,
+      "index": 261,
       "abilityId": "SWIFTSWIM",
       "name": "Swift Swim",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Swift Swim",
-        "Description": "Boosts the Pok\u00e9mon's Speed in rain."
+        "Description": "Boosts the Pokémon's Speed in rain."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 364,
+      "index": 262,
       "abilityId": "SWORDOFRUIN",
       "name": "Sword of Ruin",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Sword of Ruin",
-        "Description": "Lowers the Defense of all Pok\u00e9mon except the user."
+        "Description": "Lowers the Defense of all Pokémon except the user."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 365,
+      "index": 263,
       "abilityId": "SYMBIOSIS",
       "name": "Symbiosis",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Symbiosis",
@@ -7074,16 +5075,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 366,
+      "index": 264,
       "abilityId": "SYNCHRONIZE",
       "name": "Synchronize",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Synchronize",
@@ -7092,70 +5093,52 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 367,
+      "index": 265,
       "abilityId": "TABLETSOFRUIN",
       "name": "Tablets of Ruin",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Tablets of Ruin",
-        "Description": "Lowers the Attack of all Pok\u00e9mon except the user."
+        "Description": "Lowers the Attack of all Pokémon except the user."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 368,
+      "index": 266,
       "abilityId": "TANGLEDFEET",
       "name": "Tangled Feet",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Tangled Feet",
-        "Description": "Raises evasion if the Pok\u00e9mon is confused."
+        "Description": "Raises evasion if the Pokémon is confused."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 369,
-      "abilityId": "TANGLEDROOTS",
-      "name": "Tangled Roots",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Tangled Roots",
-        "Description": "Ingrains the user and Leech seeds the opposing side"
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 370,
+      "index": 267,
       "abilityId": "TANGLINGHAIR",
       "name": "Tangling Hair",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Tangling Hair",
@@ -7164,52 +5147,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 371,
-      "abilityId": "TANGLINGROOTS",
-      "name": "Tangling Roots",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Tangling Roots",
-        "Description": "Leech Seeds the target and ingrain."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 372,
+      "index": 268,
       "abilityId": "TECHNICIAN",
       "name": "Technician",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Technician",
-        "Description": "Powers up the Pok\u00e9mon's weaker moves."
+        "Description": "Powers up the Pokémon's weaker moves."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 373,
+      "index": 269,
       "abilityId": "TELEPATHY",
       "name": "Telepathy",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Telepathy",
@@ -7218,52 +5183,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 374,
-      "abilityId": "TEMPESTFORCE",
-      "name": "Tempest Force",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Tempest Force",
-        "Description": "This Pokemon's Flying-type moves hit twice."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 375,
-      "abilityId": "TEMPORALSHIFT",
-      "name": "Temporal Shift",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Temporal Shift",
-        "Description": "The user's attack priority shifts to it's favor."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 376,
+      "index": 270,
       "abilityId": "TERASHELL",
       "name": "Tera Shell",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Tera Shell",
@@ -7272,16 +5201,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 377,
+      "index": 271,
       "abilityId": "TERASHIFT",
       "name": "Tera Shift",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Tera Shift",
@@ -7290,16 +5219,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 378,
+      "index": 272,
       "abilityId": "TERAFORMZERO",
       "name": "Teraform Zero",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Teraform Zero",
@@ -7308,16 +5237,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 379,
+      "index": 273,
       "abilityId": "TERAVOLT",
       "name": "Teravolt",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Teravolt",
@@ -7326,16 +5255,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 380,
+      "index": 274,
       "abilityId": "THERMALEXCHANGE",
       "name": "Thermal Exchange",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Thermal Exchange",
@@ -7344,16 +5273,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 381,
+      "index": 275,
       "abilityId": "THICKFAT",
       "name": "Thick Fat",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Thick Fat",
@@ -7362,52 +5291,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 382,
-      "abilityId": "THUNDEROUSCRY",
-      "name": "Thunderous Cry",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Thunderous Cry",
-        "Description": "Restores HP and raises the user's Speed when hit by an Electric-type move."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 383,
-      "abilityId": "TIMELEAP",
-      "name": "Time Leap",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Time Leap",
-        "Description": "This Pokemon's two-turn moves only require one turn."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 384,
+      "index": 276,
       "abilityId": "TINTEDLENS",
       "name": "Tinted Lens",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Tinted Lens",
@@ -7416,34 +5309,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 385,
-      "abilityId": "TITANICGRIP",
-      "name": "Titanic Grip",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Titanic Grip",
-        "Description": "Powers up Normal-type moves."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 386,
+      "index": 277,
       "abilityId": "TORRENT",
       "name": "Torrent",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Torrent",
@@ -7452,16 +5327,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 387,
+      "index": 278,
       "abilityId": "TOUGHCLAWS",
       "name": "Tough Claws",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Tough Claws",
@@ -7470,16 +5345,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 388,
+      "index": 279,
       "abilityId": "TOXICBOOST",
       "name": "Toxic Boost",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Toxic Boost",
@@ -7488,16 +5363,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 389,
+      "index": 280,
       "abilityId": "TOXICCHAIN",
       "name": "Toxic Chain",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Toxic Chain",
@@ -7506,16 +5381,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 390,
+      "index": 281,
       "abilityId": "TOXICDEBRIS",
       "name": "Toxic Debris",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Toxic Debris",
@@ -7524,34 +5399,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 391,
+      "index": 282,
       "abilityId": "TRACE",
       "name": "Trace",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Trace",
-        "Description": "The Pok\u00e9mon copies a foe's Ability."
+        "Description": "The Pokémon copies a foe's Ability."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 392,
+      "index": 283,
       "abilityId": "TRANSISTOR",
       "name": "Transistor",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Transistor",
@@ -7560,34 +5435,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 393,
-      "abilityId": "TREACHORUSDROUGHT",
-      "name": "Treacherous Drought",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Treacherous Drought",
-        "Description": "The Pok\u00e9mon turns the sunlight harsh when it enters a battle. Water-type moves have no effect on this Pok\u00e9mon while intense sunlight is active."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 394,
+      "index": 284,
       "abilityId": "TRIAGE",
       "name": "Triage",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Triage",
@@ -7596,34 +5453,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 395,
+      "index": 285,
       "abilityId": "TRUANT",
       "name": "Truant",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Truant",
-        "Description": "Pok\u00e9mon can't attack on consecutive turns."
+        "Description": "Pokémon can't attack on consecutive turns."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 396,
+      "index": 286,
       "abilityId": "TURBOBLAZE",
       "name": "Turboblaze",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Turboblaze",
@@ -7632,52 +5489,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 397,
-      "abilityId": "UMBRALWALTZ",
-      "name": "Umbral Waltz",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Umbral Waltz",
-        "Description": "On switch-in all opposing Pok\u00e9mon have their accuracy lowered by 1 stage. The user's Shadow and Fairy-type moves gain a 50% damage boost during Umbral Waltz."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 398,
+      "index": 287,
       "abilityId": "UNAWARE",
       "name": "Unaware",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Unaware",
-        "Description": "Ignores any stat changes in the Pok\u00e9mon."
+        "Description": "Ignores any stat changes in the Pokémon."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 399,
+      "index": 288,
       "abilityId": "UNBURDEN",
       "name": "Unburden",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Unburden",
@@ -7686,52 +5525,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 400,
-      "abilityId": "UNDERWEATHER",
-      "name": "Under Weather",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Under Weather",
-        "Description": "Restores HP if hit by a Poison-type move."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 401,
-      "abilityId": "UNDERHANDED",
-      "name": "Underhanded",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Underhanded",
-        "Description": "Fighting type moves become Dark type with a boost"
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 402,
+      "index": 289,
       "abilityId": "UNNERVE",
       "name": "Unnerve",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Unnerve",
@@ -7740,202 +5543,88 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 403,
-      "abilityId": "UNPREDICTABLE",
-      "name": "Unpredictable",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Unpredictable",
-        "Description": "Resistance to Psychic-Types and STAB deals Super Effective against Psychic-Types."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 404,
+      "index": 290,
       "abilityId": "UNSEENFIST",
       "name": "Unseen Fist",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Unseen Fist",
-        "Description": "The Pok\u00e9mon's contact moves ignore protections."
+        "Description": "The Pokémon's contact moves ignore protections."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 405,
-      "abilityId": "VAMPIRICFANG",
-      "name": "Vampiric Fang",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Vampiric Fang",
-        "Description": "Bite moves heals the user. Stackable."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 406,
-      "abilityId": "VENGEFULSPIRIT",
-      "name": "Vengeful Spirit",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Vengeful Spirit",
-        "Description": "Restores HP if hit by a Poison-type move."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 407,
-      "abilityId": "VENGENCE",
-      "name": "Vengence",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Vengence",
-        "Description": "The user becomes Vengful if it's ally was knocked out the previous turn."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 408,
+      "index": 291,
       "abilityId": "VESSELOFRUIN",
       "name": "Vessel of Ruin",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Vessel of Ruin",
-        "Description": "Lowers the Sp. Atk of all Pok\u00e9mon except the user."
+        "Description": "Lowers the Sp. Atk of all Pokémon except the user."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 409,
+      "index": 292,
       "abilityId": "VICTORYSTAR",
       "name": "Victory Star",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Victory Star",
-        "Description": "Boosts the accuracy of its allies and itself. Raises one of this Pokemon's stats and one of its ally's stats at random at the end of each turn.",
-        "Flags": "PartiallyFunctional"
+        "Description": "Boosts the accuracy of its allies and itself."
       },
-      "flags": [
-        "PartiallyFunctional"
-      ],
+      "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 410,
+      "index": 293,
       "abilityId": "VITALSPIRIT",
       "name": "Vital Spirit",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Vital Spirit",
-        "Description": "Prevents the Pok\u00e9mon from falling asleep."
+        "Description": "Prevents the Pokémon from falling asleep."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 411,
-      "abilityId": "VOLCANICOVERDRIVE",
-      "name": "Volcanic Overdrive",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Volcanic Overdrive",
-        "Description": "At half health, the Pok\u00e9mon's molten body overheats, giving it a fiery aura that increases the damage of Fire-type moves, prevents its stats from being lowered by opponents, and adds a Burn effect to all of its contact moves. However, it also takes recoil damage with every attack.",
-        "Flags": "FasterEggHatching"
-      },
-      "flags": [
-        "FasterEggHatching"
-      ],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 412,
-      "abilityId": "VOLCANICROAR",
-      "name": "Volcanic Roar",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Volcanic Roar",
-        "Description": "Restores HP and raises the user's Attack when hit by an Fire-type move."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 413,
+      "index": 294,
       "abilityId": "VOLTABSORB",
       "name": "Volt Absorb",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Volt Absorb",
@@ -7944,52 +5633,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 414,
+      "index": 295,
       "abilityId": "WANDERINGSPIRIT",
       "name": "Wandering Spirit",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Wandering Spirit",
-        "Description": "Swaps Abilities with contact-making Pok\u00e9mon."
+        "Description": "Swaps Abilities with contact-making Pokémon."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 415,
-      "abilityId": "WARRIORDANCER",
-      "name": "Warrior Dancer",
-      "sourceFiles": [
-        "abilities_MAG.txt"
-      ],
-      "fields": {
-        "Name": "Warrior Dancer",
-        "Description": "Dance moves lowers the Attack of all Pok\u00e9mon."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "MAG"
-        ]
-      }
-    },
-    {
-      "index": 416,
+      "index": 296,
       "abilityId": "WATERABSORB",
       "name": "Water Absorb",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Water Absorb",
@@ -7998,16 +5669,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 417,
+      "index": 297,
       "abilityId": "WATERBUBBLE",
       "name": "Water Bubble",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Water Bubble",
@@ -8016,16 +5687,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 418,
+      "index": 298,
       "abilityId": "WATERCOMPACTION",
       "name": "Water Compaction",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Water Compaction",
@@ -8034,34 +5705,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 419,
+      "index": 299,
       "abilityId": "WATERVEIL",
       "name": "Water Veil",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Water Veil",
-        "Description": "Prevents the Pok\u00e9mon from getting a burn."
+        "Description": "Prevents the Pokémon from getting a burn."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 420,
+      "index": 300,
       "abilityId": "WEAKARMOR",
       "name": "Weak Armor",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Weak Armor",
@@ -8070,16 +5741,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 421,
+      "index": 301,
       "abilityId": "WELLBAKEDBODY",
       "name": "Well-Baked Body",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Well-Baked Body",
@@ -8088,70 +5759,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 422,
-      "abilityId": "WHIRLPOOLOFJUSTICE",
-      "name": "Whirlpool of Justice",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Whirlpool of Justice",
-        "Description": "When landing a special move, the Pokemon has a 30% chance of trapping the target in a whirlpool."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 423,
-      "abilityId": "WHIRLWINDOFJUSTICE",
-      "name": "Whirlwind of Justice",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Whirlwind of Justice",
-        "Description": "When landing a physical move, this Pokemon has a 30% chance to cause the Confusion."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 424,
+      "index": 302,
       "abilityId": "WHITESMOKE",
       "name": "White Smoke",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "White Smoke",
-        "Description": "Prevents other Pok\u00e9mon from lowering its stats."
+        "Description": "Prevents other Pokémon from lowering its stats."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 425,
+      "index": 303,
       "abilityId": "WIMPOUT",
       "name": "Wimp Out",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Wimp Out",
@@ -8160,34 +5795,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 426,
+      "index": 304,
       "abilityId": "WINDPOWER",
       "name": "Wind Power",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Wind Power",
-        "Description": "The Pok\u00e9mon becomes charged from taking wind damage."
+        "Description": "The Pokémon becomes charged from taking wind damage."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 427,
+      "index": 305,
       "abilityId": "WINDRIDER",
       "name": "Wind Rider",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Wind Rider",
@@ -8196,34 +5831,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 428,
-      "abilityId": "WISHMAKER",
-      "name": "Wish Maker",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Wish Maker",
-        "Description": "This Pokemon recieves double healing and stat raises."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 429,
+      "index": 306,
       "abilityId": "WONDERGUARD",
       "name": "Wonder Guard",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Wonder Guard",
@@ -8232,16 +5849,16 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 430,
+      "index": 307,
       "abilityId": "WONDERSKIN",
       "name": "Wonder Skin",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Wonder Skin",
@@ -8250,52 +5867,34 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 431,
-      "abilityId": "WONDEROUSWATERS",
-      "name": "Wonderous Waters",
-      "sourceFiles": [
-        "abilities_dragonscale.txt"
-      ],
-      "fields": {
-        "Name": "Wonderous Waters",
-        "Description": "In the rain, this Pokemon's Speed is doubled, cures itself of status conditions, and restores HP at the end of each turn."
-      },
-      "flags": [],
-      "meta": {
-        "sourceLabels": [
-          "Dragonscale"
-        ]
-      }
-    },
-    {
-      "index": 432,
+      "index": 308,
       "abilityId": "ZENMODE",
       "name": "Zen Mode",
       "sourceFiles": [
-        "abilities.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Zen Mode",
-        "Description": "Changes the Pok\u00e9mon's shape when HP is halved."
+        "Description": "Changes the Pokémon's shape when HP is halved."
       },
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Core"
+          "Mainline"
         ]
       }
     },
     {
-      "index": 433,
+      "index": 309,
       "abilityId": "ZEROTOHERO",
       "name": "Zero to Hero",
       "sourceFiles": [
-        "abilities_Gen_9_Pack.txt"
+        "canonical-mainline-snapshot"
       ],
       "fields": {
         "Name": "Zero to Hero",
@@ -8304,7 +5903,7 @@ window.dragonscaleData.abilityIndex = {
       "flags": [],
       "meta": {
         "sourceLabels": [
-          "Gen 9 Pack"
+          "Mainline"
         ]
       }
     }

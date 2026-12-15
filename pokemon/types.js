@@ -29,7 +29,7 @@
     ICE: {
       title: "Special Traits",
       entries: [
-        "Naturally immune to Frostbite and Freeze."
+        "Naturally immune to freezing."
       ]
     },
     POISON: {

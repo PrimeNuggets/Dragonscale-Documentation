@@ -25,7 +25,7 @@
     return entry;
   }
   function create(id, nationalDex) {
-    const fields = {Name: 'New Pokémon', Types: 'NORMAL', BaseStats: '50,50,50,50,50,50', Abilities: '', HiddenAbilities: '', Innates: '', Moves: '', TutorMoves: '', EggMoves: '', Evolutions: '', EggGroups: 'Undiscovered', GenderRatio: 'Genderless', GrowthRate: 'Medium', BaseExp: '100', CatchRate: '45', Happiness: '50', HatchSteps: '5120', Height: '1.0', Weight: '10.0', Category: '', Pokedex: '', Generation: '1'};
+    const fields = {Name: 'New Pokémon', Types: 'NORMAL', BaseStats: '50,50,50,50,50,50', Abilities: '', HiddenAbilities: '', Moves: '', TutorMoves: '', EggMoves: '', Evolutions: '', EggGroups: 'Undiscovered', GenderRatio: 'Genderless', GrowthRate: 'Medium', BaseExp: '100', CatchRate: '45', Happiness: '50', HatchSteps: '5120', Height: '1.0', Weight: '10.0', Category: '', Pokedex: '', Generation: '1'};
     return {speciesId: id, nationalDex, name: fields.Name, fields: clone(fields), sourceFiles: [], forms: [{rawFormIndex: 0, pokedexForm: 0, formName: 'Base', fields, innateSets: {}, sourceFiles: [], wildPopulation: {kind: 'infinite'}}], wildPopulation: {kind: 'infinite'}};
   }
   function updateFields(entry, index, fields) {

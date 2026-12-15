@@ -56,73 +56,17 @@
   var EGG_GROUP_SHEET_PATH = "../assets/graphics/Plugins/Pokedex Data Page/egg_groups.png";
   var EGG_GROUP_ICON_WIDTH = 62;
   var EGG_GROUP_ICON_HEIGHT = 28;
-  var EGG_GROUP_ROWS = [
-    "Unknown",
-    "Undiscovered",
-    "Monster",
-    "Water1",
-    "Bug",
-    "Flying",
-    "Field",
-    "Fairy",
-    "Grass",
-    "HumanLike",
-    "Water3",
-    "Mineral",
-    "Amorphous",
-    "Water2",
-    "Ditto",
-    "Dragon",
-    "Ancestor",
-    "SkyCrest",
-    "Bestial",
-    "Titan",
-    "Overlord",
-    "Nebulous",
-    "Enchanted",
-    "Ultra"
-  ];
-  var EGG_GROUP_DEFENSIVE_MODIFIERS = {
-    water1: [
-      { attackingTypeId: "WATER", multiplier: 2 / 3 }
-    ],
-    water2: [
-      { attackingTypeId: "WATER", multiplier: 2 / 3 }
-    ],
-    water3: [
-      { attackingTypeId: "WATER", multiplier: 2 / 3 }
-    ],
-    flying: [
-      { attackingTypeId: "GROUND", immunity: true }
-    ],
-    overlord: [
-      { attackingTypeId: "DRAGON", multiplier: 1 / 1.25 }
-    ],
-    skycrest: [
-      { attackingTypeId: "GROUND", immunity: true }
-    ]
-  };
+  var EGG_GROUP_ROWS = ["Unknown", "Undiscovered", "Monster", "Water1", "Bug", "Flying", "Field", "Fairy", "Grass", "HumanLike", "Water3", "Mineral", "Amorphous", "Water2", "Ditto", "Dragon"];
+  var EGG_GROUP_DEFENSIVE_MODIFIERS = {};
   var ABILITY_DEFENSIVE_MODIFIERS = {
-    ARCANEMAGE: { attackingTypeId: "POISON", immunity: true },
-    COSMICDUST: { attackingTypeId: "LIGHT", immunity: true },
     DRYSKIN: { attackingTypeId: "WATER", immunity: true },
     EARTHEATER: { attackingTypeId: "GROUND", immunity: true },
-    FLAMEABSORB: { attackingTypeId: "FIRE", immunity: true },
     FLASHFIRE: { attackingTypeId: "FIRE", immunity: true },
     LEVITATE: { attackingTypeId: "GROUND", immunity: true },
     LIGHTNINGROD: { attackingTypeId: "ELECTRIC", immunity: true },
     MOTORDRIVE: { attackingTypeId: "ELECTRIC", immunity: true },
-    MOUNTAINEER: { attackingTypeId: "ROCK", immunity: true },
-    POISONABSORB: { attackingTypeId: "POISON", immunity: true },
-    POTENTPOISON: { attackingTypeId: "POISON", immunity: true },
-    PURIFYINGBARK: { attackingTypeId: "WATER", immunity: true },
     SAPSIPPER: { attackingTypeId: "GRASS", immunity: true },
-    STARLIGHT: { attackingTypeId: "LIGHT", immunity: true },
     STORMDRAIN: { attackingTypeId: "WATER", immunity: true },
-    THUNDEROUSCRY: { attackingTypeId: "ELECTRIC", immunity: true },
-    UNDERWEATHER: { attackingTypeId: "POISON", immunity: true },
-    VENGEFULSPIRIT: { attackingTypeId: "POISON", immunity: true },
-    VOLCANICROAR: { attackingTypeId: "FIRE", immunity: true },
     VOLTABSORB: { attackingTypeId: "ELECTRIC", immunity: true },
     WATERABSORB: { attackingTypeId: "WATER", immunity: true },
     WELLBAKEDBODY: { attackingTypeId: "FIRE", immunity: true }
@@ -1642,6 +1586,7 @@
   }
 
   function formatLearnLevel(value) {
+    if (String(value) === "-1") return { text: "Reminder", title: "Available through the Move Reminder" };
     if (String(value) === "0") {
       return {
         text: "Evo",
@@ -2048,6 +1993,8 @@
   }
 
   function canShowHybridRanking(entry) {
+    return false; // Hybrid breeding is not a mainline mechanic.
+
     return !!entry &&
       !!(entry.fields && entry.fields.EggGroups) &&
       isFinalEvolutionEntry(entry) &&
@@ -4681,32 +4628,12 @@
     var groups = document.createElement("div");
     groups.className = "pokemon-detail__info-grid";
 
-    var populationCard = document.createElement("article");
-    populationCard.className = "pokemon-detail__info-card";
-
-    var populationLabel = document.createElement("h3");
-    populationLabel.className = "pokemon-detail__subsection-title";
-    populationLabel.textContent = "Wild Population";
-
-    var populationValue = document.createElement("p");
-    populationValue.className = "pokemon-detail__location-value";
-    populationValue.textContent = formatWildPopulationValue(getWildPopulation(entry));
-
-    var populationNote = document.createElement("p");
-    populationNote.className = "pokemon-detail__location-note";
-    populationNote.textContent = formatWildPopulationNote(getWildPopulation(entry));
-
-    populationCard.appendChild(populationLabel);
-    populationCard.appendChild(populationValue);
-    populationCard.appendChild(populationNote);
-    groups.appendChild(populationCard);
-
     var regionsCard = document.createElement("article");
     regionsCard.className = "pokemon-detail__info-card";
 
     var regionsLabel = document.createElement("h3");
     regionsLabel.className = "pokemon-detail__subsection-title";
-    regionsLabel.textContent = "Catchable Regions";
+    regionsLabel.textContent = "Regional Pokédex Membership";
 
     var catchableRegions = getCatchableRegions(entry);
     var regionsContent;
@@ -4880,7 +4807,7 @@
     var options = [{
       abilityId: null,
       label: "Base",
-      description: "Type and egg group matchups only."
+      description: "Type matchups only."
     }];
 
     parseIdList(entry.fields && entry.fields.Abilities)

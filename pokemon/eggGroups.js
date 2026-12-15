@@ -2,196 +2,10 @@
   var EGG_GROUP_SHEET_PATH = "../assets/graphics/Plugins/Pokedex Data Page/egg_groups.png";
   var EGG_GROUP_ICON_WIDTH = 62;
   var EGG_GROUP_ICON_HEIGHT = 28;
-  var EGG_GROUP_ROWS = [
-    "Unknown",
-    "Undiscovered",
-    "Monster",
-    "Water1",
-    "Bug",
-    "Flying",
-    "Field",
-    "Fairy",
-    "Grass",
-    "HumanLike",
-    "Water3",
-    "Mineral",
-    "Amorphous",
-    "Water2",
-    "Ditto",
-    "Dragon",
-    "Ancestor",
-    "SkyCrest",
-    "Bestial",
-    "Titan",
-    "Overlord",
-    "Nebulous",
-    "Enchanted",
-    "Ultra"
-  ];
-  var LEGENDARY_GROUPS = [
-    "Ancestor",
-    "Bestial",
-    "Enchanted",
-    "Nebulous",
-    "Overlord",
-    "SkyCrest",
-    "Titan",
-    "Ultra"
-  ];
-  var DISPLAY_LABELS = {
-    Unknown: "Unknown",
-    Undiscovered: "Undiscovered",
-    Monster: "Monster",
-    Water1: "Water 1",
-    Bug: "Bug",
-    Flying: "Flying",
-    Field: "Field",
-    Fairy: "Fairy",
-    Grass: "Grass",
-    HumanLike: "Human-like",
-    Water3: "Water 3",
-    Mineral: "Mineral",
-    Amorphous: "Amorphous",
-    Water2: "Water 2",
-    Ditto: "Ditto",
-    Dragon: "Dragon",
-    Ancestor: "Ancestor",
-    SkyCrest: "Skycrest",
-    Bestial: "Bestial",
-    Titan: "Titan",
-    Overlord: "Overlord",
-    Nebulous: "Nebulous",
-    Enchanted: "Enchanted",
-    Ultra: "Ultra"
-  };
-  var GROUP_NOTES = {
-    Unknown: {
-      breedingNote: "Unknown is a fallback display group for unmapped values. It does not define breeding compatibility.",
-      effects: []
-    },
-    Undiscovered: {
-      breedingNote: "Undiscovered Pokemon cannot breed.",
-      effects: []
-    },
-    Monster: {
-      effects: [
-        "1.1x offenses."
-      ]
-    },
-    Water1: {
-      effects: [
-        "x/1.5 when hit by a Water-type move (traditional resistance is x/2).",
-        "1.15x offenses in rain weathers."
-      ]
-    },
-    Bug: {
-      effects: [
-        "Immune to the confusion status."
-      ]
-    },
-    Flying: {
-      effects: [
-        "Considered airborne and naturally immune to Ground-type moves."
-      ]
-    },
-    Field: {
-      effects: [
-        "1.15x defenses."
-      ]
-    },
-    Fairy: {
-      effects: [
-        "1.3x special defense."
-      ]
-    },
-    Grass: {
-      effects: [
-        "1.3x offenses in sun weathers."
-      ]
-    },
-    HumanLike: {
-      effects: [
-        "1.1x offenses."
-      ]
-    },
-    Water3: {
-      effects: [
-        "x/1.5 when hit by a Water-type move.",
-        "1.15x special attack."
-      ]
-    },
-    Mineral: {
-      effects: [
-        "Immune to sandstorm damage.",
-        "1.3x offenses in sandstorm weather."
-      ]
-    },
-    Amorphous: {
-      effects: [
-        "1.3x physical defense."
-      ]
-    },
-    Water2: {
-      effects: [
-        "x/1.5 when hit by a Water-type move.",
-        "Granted Water-type STAB."
-      ]
-    },
-    Ditto: {
-      breedingNote: "Ditto can breed with any non-legendary egg group except Undiscovered. It does not breed with itself.",
-      effects: []
-    },
-    Dragon: {
-      effects: [
-        "1.1x offenses.",
-        "1.1x defenses."
-      ]
-    },
-    Ancestor: {
-      breedingNote: "Ancestor can breed with every defined egg group except Undiscovered. Ditto remains excluded by the Ditto breeding rule.",
-      effects: []
-    },
-    SkyCrest: {
-      effects: [
-        "Considered airborne and immune to Ground-type moves.",
-        "1.3x defenses in Strong Winds."
-      ]
-    },
-    Bestial: {
-      effects: [
-        "Takes no weather damage (for example hail or sandstorm).",
-        "1.15x defenses."
-      ]
-    },
-    Titan: {
-      effects: [
-        "1.15x offenses.",
-        "1.3x physical defense."
-      ]
-    },
-    Overlord: {
-      effects: [
-        "x/1.25 when hit by a Dragon-type move.",
-        "Deals 1.25x Dragon-type damage."
-      ]
-    },
-    Nebulous: {
-      effects: [
-        "Immune to indirect damage."
-      ]
-    },
-    Enchanted: {
-      effects: [
-        "Immunity to status effects."
-      ]
-    },
-    Ultra: {
-      effects: [
-        "1.15x defenses.",
-        "1.3x special defense. (effectively: Sp. Def * 1.15 * 1.3)"
-      ]
-    }
-  };
+  var EGG_GROUP_ROWS = ["Unknown", "Undiscovered", "Monster", "Water1", "Bug", "Flying", "Field", "Fairy", "Grass", "HumanLike", "Water3", "Mineral", "Amorphous", "Water2", "Ditto", "Dragon"];
+  var LEGENDARY_GROUPS = [];
+  var DISPLAY_LABELS = {"Unknown": "Unknown", "Undiscovered": "Undiscovered", "Monster": "Monster", "Water1": "Water 1", "Bug": "Bug", "Flying": "Flying", "Field": "Field", "Fairy": "Fairy", "Grass": "Grass", "HumanLike": "Human-like", "Water3": "Water 3", "Mineral": "Mineral", "Amorphous": "Amorphous", "Water2": "Water 2", "Ditto": "Ditto", "Dragon": "Dragon"};
+  var GROUP_NOTES = {"Unknown": {"effects": []}, "Undiscovered": {"effects": [], "breedingNote": "Pokemon in this group cannot breed."}, "Monster": {"effects": []}, "Water1": {"effects": []}, "Bug": {"effects": []}, "Flying": {"effects": []}, "Field": {"effects": []}, "Fairy": {"effects": []}, "Grass": {"effects": []}, "HumanLike": {"effects": []}, "Water3": {"effects": []}, "Mineral": {"effects": []}, "Amorphous": {"effects": []}, "Water2": {"effects": []}, "Ditto": {"effects": [], "breedingNote": "Ditto can breed with breedable Pokemon in other egg groups, including genderless Pokemon. Two Ditto cannot breed with each other."}, "Dragon": {"effects": []}};
 
   function getActualEggGroups() {
     return EGG_GROUP_ROWS.filter(function (groupKey) {
@@ -331,19 +145,12 @@
         compatibility[groupKey] = nonLegendaryGroups.slice();
         return;
       }
-      if (groupKey === "Ancestor") {
-        compatibility[groupKey] = actualGroups.filter(function (partnerKey) {
-          return partnerKey !== "Undiscovered" && partnerKey !== "Ditto";
-        });
-        return;
-      }
 
       var partners = [groupKey];
       if (groupKey !== "Ditto" && groupKey !== "Undiscovered") {
         if (nonLegendaryGroups.indexOf(groupKey) !== -1) {
           partners.push("Ditto");
         }
-        partners.push("Ancestor");
       }
       compatibility[groupKey] = partners.filter(function (partnerKey, index, array) {
         return array.indexOf(partnerKey) === index;
@@ -512,7 +319,7 @@
     note.className = "egg-group-browser__panel-copy";
     note.textContent = (GROUP_NOTES[groupKey] && GROUP_NOTES[groupKey].breedingNote)
       ? GROUP_NOTES[groupKey].breedingNote
-      : "Most groups can breed with themselves. Special compatibility is listed below.";
+      : "Compatible Pokemon generally need a shared egg group and opposite genders. Ditto provides an exception; individual species may have additional restrictions.";
 
     var tokenList = document.createElement("div");
     tokenList.className = "egg-group-browser__partner-list";
@@ -557,7 +364,7 @@
     } else {
       var empty = document.createElement("p");
       empty.className = "egg-group-browser__empty";
-      empty.textContent = "No special in-battle effects listed.";
+      empty.textContent = "Egg groups determine breeding compatibility and have no in-battle effects.";
       notes.appendChild(empty);
     }
 

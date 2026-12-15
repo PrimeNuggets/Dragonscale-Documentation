@@ -11,7 +11,7 @@
     FasterEggHatching: "Faster Egg Hatching"
   };
 
-  var ROLE_ORDER = ["primary", "hidden", "innate"];
+  var ROLE_ORDER = ["primary", "hidden"];
   var ROLE_LABELS = {
     primary: "Primary",
     hidden: "Hidden",
@@ -481,7 +481,6 @@
 
     meta.appendChild(buildChip("Primary " + usage.primary.length, "ability-chip--role"));
     meta.appendChild(buildChip("Hidden " + usage.hidden.length, "ability-chip--role"));
-    meta.appendChild(buildChip("Innate " + usage.innate.length, "ability-chip--role"));
 
     (ability.meta && ability.meta.sourceLabels ? ability.meta.sourceLabels : []).forEach(
       function (sourceLabel) {
@@ -653,7 +652,6 @@
     detail.appendChild(buildSummaryGrid(usage));
     detail.appendChild(buildRoleSection("primary", usage.primary));
     detail.appendChild(buildRoleSection("hidden", usage.hidden));
-    detail.appendChild(buildRoleSection("innate", usage.innate));
 
     return detail;
   }
