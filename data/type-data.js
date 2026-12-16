@@ -1,6 +1,6 @@
 window.dragonscaleData = window.dragonscaleData || {};
 window.dragonscaleData.typeIndex = {
-  "generatedAtUtc": "2026-12-15T18:46:04Z",
+  "generatedAtUtc": "2026-12-16T02:16:04Z",
   "sourceFiles": [
     "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/types.txt",
     "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/types_stellar.txt",
@@ -52,12 +52,12 @@ window.dragonscaleData.typeIndex = {
       "iconPosition": 0,
       "isPseudoType": false,
       "isSpecialType": false,
-      "immunities": [
-        "GHOST"
-      ],
-      "resistances": [],
       "weaknesses": [
         "FIGHTING"
+      ],
+      "resistances": [],
+      "immunities": [
+        "GHOST"
       ]
     },
     {
@@ -76,20 +76,20 @@ window.dragonscaleData.typeIndex = {
       "iconPosition": 1,
       "isPseudoType": false,
       "isSpecialType": false,
-      "immunities": [],
-      "resistances": [
-        "ROCK",
-        "BUG",
-        "DARK",
-        "CRYSTAL"
-      ],
       "weaknesses": [
         "FLYING",
         "PSYCHIC",
         "FAIRY",
         "SPACE",
         "TIME"
-      ]
+      ],
+      "resistances": [
+        "ROCK",
+        "BUG",
+        "DARK",
+        "CRYSTAL"
+      ],
+      "immunities": []
     },
     {
       "index": 2,
@@ -108,14 +108,6 @@ window.dragonscaleData.typeIndex = {
       "iconPosition": 2,
       "isPseudoType": false,
       "isSpecialType": false,
-      "immunities": [
-        "GROUND"
-      ],
-      "resistances": [
-        "FIGHTING",
-        "BUG",
-        "GRASS"
-      ],
       "weaknesses": [
         "ROCK",
         "ELECTRIC",
@@ -123,6 +115,14 @@ window.dragonscaleData.typeIndex = {
         "SPACE",
         "TIME",
         "SOUND"
+      ],
+      "resistances": [
+        "FIGHTING",
+        "BUG",
+        "GRASS"
+      ],
+      "immunities": [
+        "GROUND"
       ]
     },
     {
@@ -141,7 +141,10 @@ window.dragonscaleData.typeIndex = {
       "iconPosition": 3,
       "isPseudoType": false,
       "isSpecialType": false,
-      "immunities": [],
+      "weaknesses": [
+        "GROUND",
+        "PSYCHIC"
+      ],
       "resistances": [
         "FIGHTING",
         "POISON",
@@ -149,10 +152,7 @@ window.dragonscaleData.typeIndex = {
         "GRASS",
         "FAIRY"
       ],
-      "weaknesses": [
-        "GROUND",
-        "PSYCHIC"
-      ]
+      "immunities": []
     },
     {
       "index": 4,
@@ -171,17 +171,17 @@ window.dragonscaleData.typeIndex = {
       "iconPosition": 4,
       "isPseudoType": false,
       "isSpecialType": false,
-      "immunities": [
-        "ELECTRIC"
+      "weaknesses": [
+        "WATER",
+        "GRASS",
+        "ICE"
       ],
       "resistances": [
         "POISON",
         "ROCK"
       ],
-      "weaknesses": [
-        "WATER",
-        "GRASS",
-        "ICE"
+      "immunities": [
+        "ELECTRIC"
       ]
     },
     {
@@ -200,14 +200,6 @@ window.dragonscaleData.typeIndex = {
       "iconPosition": 5,
       "isPseudoType": false,
       "isSpecialType": false,
-      "immunities": [],
-      "resistances": [
-        "NORMAL",
-        "FLYING",
-        "POISON",
-        "FIRE",
-        "SOUND"
-      ],
       "weaknesses": [
         "FIGHTING",
         "GROUND",
@@ -216,7 +208,15 @@ window.dragonscaleData.typeIndex = {
         "GRASS",
         "CRYSTAL",
         "SPACE"
-      ]
+      ],
+      "resistances": [
+        "NORMAL",
+        "FLYING",
+        "POISON",
+        "FIRE",
+        "SOUND"
+      ],
+      "immunities": []
     },
     {
       "index": 6,
@@ -235,20 +235,20 @@ window.dragonscaleData.typeIndex = {
       "iconPosition": 6,
       "isPseudoType": false,
       "isSpecialType": false,
-      "immunities": [
-        "SOUND"
-      ],
-      "resistances": [
-        "FIGHTING",
-        "GROUND",
-        "GRASS"
-      ],
       "weaknesses": [
         "FLYING",
         "ROCK",
         "FIRE",
         "CRYSTAL",
         "TIME"
+      ],
+      "resistances": [
+        "FIGHTING",
+        "GROUND",
+        "GRASS"
+      ],
+      "immunities": [
+        "SOUND"
       ]
     },
     {
@@ -268,20 +268,20 @@ window.dragonscaleData.typeIndex = {
       "iconPosition": 7,
       "isPseudoType": false,
       "isSpecialType": false,
-      "immunities": [
-        "NORMAL",
-        "FIGHTING",
-        "TIME"
-      ],
-      "resistances": [
-        "POISON",
-        "BUG"
-      ],
       "weaknesses": [
         "GHOST",
         "DARK",
         "LIGHT",
         "SOUND"
+      ],
+      "resistances": [
+        "POISON",
+        "BUG"
+      ],
+      "immunities": [
+        "NORMAL",
+        "FIGHTING",
+        "TIME"
       ]
     },
     {
@@ -301,8 +301,11 @@ window.dragonscaleData.typeIndex = {
       "iconPosition": 8,
       "isPseudoType": false,
       "isSpecialType": false,
-      "immunities": [
-        "POISON"
+      "weaknesses": [
+        "FIGHTING",
+        "GROUND",
+        "FIRE",
+        "SOUND"
       ],
       "resistances": [
         "NORMAL",
@@ -319,11 +322,8 @@ window.dragonscaleData.typeIndex = {
         "LIGHT",
         "TIME"
       ],
-      "weaknesses": [
-        "FIGHTING",
-        "GROUND",
-        "FIRE",
-        "SOUND"
+      "immunities": [
+        "POISON"
       ]
     },
     {
@@ -341,9 +341,9 @@ window.dragonscaleData.typeIndex = {
       "iconPosition": 9,
       "isPseudoType": true,
       "isSpecialType": false,
-      "immunities": [],
+      "weaknesses": [],
       "resistances": [],
-      "weaknesses": []
+      "immunities": []
     },
     {
       "index": 10,
@@ -362,7 +362,11 @@ window.dragonscaleData.typeIndex = {
       "iconPosition": 10,
       "isPseudoType": false,
       "isSpecialType": true,
-      "immunities": [],
+      "weaknesses": [
+        "GROUND",
+        "ROCK",
+        "WATER"
+      ],
       "resistances": [
         "BUG",
         "STEEL",
@@ -372,11 +376,7 @@ window.dragonscaleData.typeIndex = {
         "FAIRY",
         "LIGHT"
       ],
-      "weaknesses": [
-        "GROUND",
-        "ROCK",
-        "WATER"
-      ]
+      "immunities": []
     },
     {
       "index": 11,
@@ -395,7 +395,10 @@ window.dragonscaleData.typeIndex = {
       "iconPosition": 11,
       "isPseudoType": false,
       "isSpecialType": true,
-      "immunities": [],
+      "weaknesses": [
+        "GRASS",
+        "ELECTRIC"
+      ],
       "resistances": [
         "STEEL",
         "FIRE",
@@ -404,10 +407,7 @@ window.dragonscaleData.typeIndex = {
         "SOUND",
         "SPACE"
       ],
-      "weaknesses": [
-        "GRASS",
-        "ELECTRIC"
-      ]
+      "immunities": []
     },
     {
       "index": 12,
@@ -426,7 +426,13 @@ window.dragonscaleData.typeIndex = {
       "iconPosition": 12,
       "isPseudoType": false,
       "isSpecialType": true,
-      "immunities": [],
+      "weaknesses": [
+        "FLYING",
+        "POISON",
+        "BUG",
+        "FIRE",
+        "ICE"
+      ],
       "resistances": [
         "GROUND",
         "WATER",
@@ -434,13 +440,7 @@ window.dragonscaleData.typeIndex = {
         "ELECTRIC",
         "LIGHT"
       ],
-      "weaknesses": [
-        "FLYING",
-        "POISON",
-        "BUG",
-        "FIRE",
-        "ICE"
-      ]
+      "immunities": []
     },
     {
       "index": 13,
@@ -459,16 +459,16 @@ window.dragonscaleData.typeIndex = {
       "iconPosition": 13,
       "isPseudoType": false,
       "isSpecialType": true,
-      "immunities": [],
+      "weaknesses": [
+        "GROUND"
+      ],
       "resistances": [
         "FLYING",
         "STEEL",
         "ELECTRIC",
         "SOUND"
       ],
-      "weaknesses": [
-        "GROUND"
-      ]
+      "immunities": []
     },
     {
       "index": 14,
@@ -487,18 +487,18 @@ window.dragonscaleData.typeIndex = {
       "iconPosition": 14,
       "isPseudoType": false,
       "isSpecialType": true,
-      "immunities": [],
-      "resistances": [
-        "FIGHTING",
-        "PSYCHIC"
-      ],
       "weaknesses": [
         "BUG",
         "GHOST",
         "DARK",
         "SHADOW",
         "TIME"
-      ]
+      ],
+      "resistances": [
+        "FIGHTING",
+        "PSYCHIC"
+      ],
+      "immunities": []
     },
     {
       "index": 15,
@@ -517,10 +517,6 @@ window.dragonscaleData.typeIndex = {
       "iconPosition": 15,
       "isPseudoType": false,
       "isSpecialType": true,
-      "immunities": [],
-      "resistances": [
-        "ICE"
-      ],
       "weaknesses": [
         "FIGHTING",
         "ROCK",
@@ -528,7 +524,11 @@ window.dragonscaleData.typeIndex = {
         "FIRE",
         "CRYSTAL",
         "SPACE"
-      ]
+      ],
+      "resistances": [
+        "ICE"
+      ],
+      "immunities": []
     },
     {
       "index": 16,
@@ -547,7 +547,12 @@ window.dragonscaleData.typeIndex = {
       "iconPosition": 16,
       "isPseudoType": false,
       "isSpecialType": true,
-      "immunities": [],
+      "weaknesses": [
+        "ICE",
+        "DRAGON",
+        "FAIRY",
+        "SOUND"
+      ],
       "resistances": [
         "FIRE",
         "WATER",
@@ -555,12 +560,7 @@ window.dragonscaleData.typeIndex = {
         "ELECTRIC",
         "TIME"
       ],
-      "weaknesses": [
-        "ICE",
-        "DRAGON",
-        "FAIRY",
-        "SOUND"
-      ]
+      "immunities": []
     },
     {
       "index": 17,
@@ -580,19 +580,19 @@ window.dragonscaleData.typeIndex = {
       "iconPosition": 17,
       "isPseudoType": false,
       "isSpecialType": true,
-      "immunities": [
-        "PSYCHIC"
-      ],
-      "resistances": [
-        "GHOST",
-        "DARK"
-      ],
       "weaknesses": [
         "FIGHTING",
         "BUG",
         "FAIRY",
         "LIGHT",
         "SOUND"
+      ],
+      "resistances": [
+        "GHOST",
+        "DARK"
+      ],
+      "immunities": [
+        "PSYCHIC"
       ]
     },
     {
@@ -613,8 +613,9 @@ window.dragonscaleData.typeIndex = {
       "iconPosition": 18,
       "isPseudoType": false,
       "isSpecialType": true,
-      "immunities": [
-        "DRAGON"
+      "weaknesses": [
+        "POISON",
+        "STEEL"
       ],
       "resistances": [
         "FIGHTING",
@@ -623,9 +624,8 @@ window.dragonscaleData.typeIndex = {
         "LIGHT",
         "TIME"
       ],
-      "weaknesses": [
-        "POISON",
-        "STEEL"
+      "immunities": [
+        "DRAGON"
       ]
     },
     {
@@ -642,9 +642,9 @@ window.dragonscaleData.typeIndex = {
       "iconPosition": 19,
       "isPseudoType": false,
       "isSpecialType": false,
-      "immunities": [],
+      "weaknesses": [],
       "resistances": [],
-      "weaknesses": []
+      "immunities": []
     },
     {
       "index": 20,
@@ -663,19 +663,19 @@ window.dragonscaleData.typeIndex = {
       "iconPosition": 20,
       "isPseudoType": false,
       "isSpecialType": false,
-      "immunities": [
-        "NORMAL",
-        "FIGHTING",
-        "PSYCHIC"
+      "weaknesses": [
+        "FAIRY",
+        "LIGHT"
       ],
       "resistances": [
         "POISON",
         "DARK",
         "SHADOW"
       ],
-      "weaknesses": [
-        "FAIRY",
-        "LIGHT"
+      "immunities": [
+        "NORMAL",
+        "FIGHTING",
+        "PSYCHIC"
       ]
     },
     {
@@ -695,8 +695,9 @@ window.dragonscaleData.typeIndex = {
       "iconPosition": 21,
       "isPseudoType": false,
       "isSpecialType": false,
-      "immunities": [
-        "GHOST"
+      "weaknesses": [
+        "DARK",
+        "SHADOW"
       ],
       "resistances": [
         "ELECTRIC",
@@ -705,9 +706,8 @@ window.dragonscaleData.typeIndex = {
         "FAIRY",
         "TIME"
       ],
-      "weaknesses": [
-        "DARK",
-        "SHADOW"
+      "immunities": [
+        "GHOST"
       ]
     },
     {
@@ -727,18 +727,18 @@ window.dragonscaleData.typeIndex = {
       "iconPosition": 22,
       "isPseudoType": false,
       "isSpecialType": false,
-      "immunities": [
-        "LIGHT"
+      "weaknesses": [
+        "FIRE",
+        "FIGHTING",
+        "STEEL"
       ],
       "resistances": [
         "WATER",
         "ICE",
         "FLYING"
       ],
-      "weaknesses": [
-        "FIRE",
-        "FIGHTING",
-        "STEEL"
+      "immunities": [
+        "LIGHT"
       ]
     },
     {
@@ -757,7 +757,12 @@ window.dragonscaleData.typeIndex = {
       "iconPosition": 23,
       "isPseudoType": false,
       "isSpecialType": false,
-      "immunities": [],
+      "weaknesses": [
+        "ELECTRIC",
+        "ROCK",
+        "ICE",
+        "FIRE"
+      ],
       "resistances": [
         "NORMAL",
         "PSYCHIC",
@@ -765,12 +770,7 @@ window.dragonscaleData.typeIndex = {
         "DRAGON",
         "GHOST"
       ],
-      "weaknesses": [
-        "ELECTRIC",
-        "ROCK",
-        "ICE",
-        "FIRE"
-      ]
+      "immunities": []
     },
     {
       "index": 24,
@@ -788,17 +788,17 @@ window.dragonscaleData.typeIndex = {
       "iconPosition": 24,
       "isPseudoType": false,
       "isSpecialType": false,
-      "immunities": [],
+      "weaknesses": [
+        "ICE",
+        "DARK"
+      ],
       "resistances": [
         "PSYCHIC",
         "GHOST",
         "SOUND",
         "STEEL"
       ],
-      "weaknesses": [
-        "ICE",
-        "DARK"
-      ]
+      "immunities": []
     },
     {
       "index": 25,
@@ -817,16 +817,16 @@ window.dragonscaleData.typeIndex = {
       "iconPosition": 25,
       "isPseudoType": false,
       "isSpecialType": false,
-      "immunities": [
-        "SOUND"
+      "weaknesses": [
+        "SHADOW",
+        "ELECTRIC"
       ],
       "resistances": [
         "FIGHTING",
         "FLYING"
       ],
-      "weaknesses": [
-        "SHADOW",
-        "ELECTRIC"
+      "immunities": [
+        "SOUND"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 window.dragonscaleData = window.dragonscaleData || {};
 window.dragonscaleData.moveIndex = {
-  "generatedAtUtc": "2026-12-15T18:46:04Z",
+  "generatedAtUtc": "2026-12-16T02:16:03Z",
   "sourceFiles": [
     "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/moves.txt",
     "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/moves_zpower.txt",
@@ -1617,7 +1617,7 @@ window.dragonscaleData.moveIndex = {
         "Type": "FLYING",
         "Category": "Special",
         "Power": "75",
-        "Accuracy": "95",
+        "Accuracy": "100",
         "TotalPP": "15",
         "Target": "Other",
         "FunctionCode": "FlinchTarget",
@@ -1630,7 +1630,7 @@ window.dragonscaleData.moveIndex = {
         "CanMirrorMove"
       ],
       "power": 75,
-      "accuracy": 95,
+      "accuracy": 100,
       "totalPP": 15,
       "priority": null,
       "effectChance": 30,

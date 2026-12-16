@@ -1,6 +1,6 @@
 window.dragonscaleData = window.dragonscaleData || {};
 window.dragonscaleData.itemIndex = {
-  "generatedAtUtc": "2026-12-15T18:46:04Z",
+  "generatedAtUtc": "2026-12-16T02:16:03Z",
   "sourceFiles": [
     "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/items.txt",
     "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/items_Gen_9_Pack.txt",

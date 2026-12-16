@@ -1499,11 +1499,13 @@
       })
       .filter(Boolean);
     if (parts.length !== 6) return [];
-    return parts.map(function (stat, index) {
+    // PBS stores HP, Attack, Defense, Speed, Sp. Atk, Sp. Def.
+    // Keep the display order HP, Attack, Defense, Sp. Atk, Sp. Def, Speed.
+    return [0, 1, 2, 4, 5, 3].map(function (sourceIndex, index) {
       return {
         className: BASE_STAT_CLASS_NAMES[index],
         label: BASE_STAT_LABELS[index],
-        value: Number(stat)
+        value: Number(parts[sourceIndex])
       };
     });
   }

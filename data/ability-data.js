@@ -1,6 +1,6 @@
 window.dragonscaleData = window.dragonscaleData || {};
 window.dragonscaleData.abilityIndex = {
-  "generatedAtUtc": "2026-12-15T18:46:03Z",
+  "generatedAtUtc": "2026-12-16T02:16:03Z",
   "sourceFiles": [
     "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/abilities.txt",
     "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/abilities_Gen_9_Pack.txt",
@@ -1904,7 +1904,7 @@ window.dragonscaleData.abilityIndex = {
       ],
       "fields": {
         "Name": "Dragon's Maw",
-        "Description": "Powers up Dragon-type moves."
+        "Description": "Powers up Dragon-type moves by 30%."
       },
       "flags": [],
       "meta": {
@@ -4727,7 +4727,7 @@ window.dragonscaleData.abilityIndex = {
       ],
       "fields": {
         "Name": "Overcharge",
-        "Description": "Powers up Electric-type moves when this Pok\u00e9mon's health is below half. Takes recoil on boosted moves."
+        "Description": "Powers up Electric-type moves by 50% when this Pok\u00e9mon's health is below half. Takes recoil on boosted moves."
       },
       "flags": [],
       "meta": {
@@ -7556,7 +7556,7 @@ window.dragonscaleData.abilityIndex = {
       ],
       "fields": {
         "Name": "Transistor",
-        "Description": "Powers up Electric-type moves."
+        "Description": "Powers up Electric-type moves by 30%."
       },
       "flags": [],
       "meta": {
@@ -7922,7 +7922,7 @@ window.dragonscaleData.abilityIndex = {
       ],
       "fields": {
         "Name": "Volcanic Overdrive",
-        "Description": "At half health, the Pok\u00e9mon's molten body overheats, giving it a fiery aura that increases the damage of Fire-type moves, prevents its stats from being lowered by opponents, and adds a Burn effect to all of its contact moves. However, it also takes recoil damage with every attack.",
+        "Description": "At half health, the Pok\u00e9mon's molten body overheats, giving it a fiery aura that increases the damage of Fire-type moves by 30%, prevents its stats from being lowered by opponents, and adds a Burn effect to all of its contact moves. However, it also takes recoil damage with every attack.",
         "Flags": "FasterEggHatching"
       },
       "flags": [

@@ -1,6 +1,6 @@
 window.dragonscaleData = window.dragonscaleData || {};
 window.dragonscaleData.pokemonIndex = {
-  "generatedAtUtc": "2026-12-15T18:46:04Z",
+  "generatedAtUtc": "2026-12-16T02:16:03Z",
   "sourceFiles": [
     "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/pokemon.txt",
     "C:/Users/xshad/OneDrive/Desktop/Pokemon-Dragonscale/PBS/pokemon_base_Gen_9_Pack.txt",
@@ -3730,7 +3730,7 @@ window.dragonscaleData.pokemonIndex = {
         "Evolutions": "RAICHU,Item,THUNDERSTONE",
         "CallRateSOS": "6",
         "Flags": "Beautiful",
-        "Innates": "ELECTRICSURGE"
+        "Innates": "TRANSISTOR"
       },
       "forms": [
         {
@@ -3765,11 +3765,11 @@ window.dragonscaleData.pokemonIndex = {
             "Evolutions": "RAICHU,Item,THUNDERSTONE",
             "CallRateSOS": "6",
             "Flags": "Beautiful",
-            "Innates": "ELECTRICSURGE"
+            "Innates": "TRANSISTOR"
           },
           "innateSets": {
             "1": [
-              "ELECTRICSURGE"
+              "TRANSISTOR"
             ]
           },
           "sourceFiles": [
@@ -3811,12 +3811,12 @@ window.dragonscaleData.pokemonIndex = {
             "Evolutions": "RAICHU,None",
             "CallRateSOS": "6",
             "Flags": "SOSForm_0,CannotDynamax,CannotTerastallize",
-            "Innates": "ELECTRICSURGE",
+            "Innates": "TRANSISTOR",
             "FormName": "Original Cap"
           },
           "innateSets": {
             "1": [
-              "ELECTRICSURGE"
+              "TRANSISTOR"
             ]
           },
           "sourceFiles": [
@@ -3858,12 +3858,12 @@ window.dragonscaleData.pokemonIndex = {
             "Evolutions": "RAICHU,None",
             "CallRateSOS": "6",
             "Flags": "SOSForm_0,CannotDynamax,CannotTerastallize",
-            "Innates": "ELECTRICSURGE",
+            "Innates": "TRANSISTOR",
             "FormName": "Hoenn Cap"
           },
           "innateSets": {
             "1": [
-              "ELECTRICSURGE"
+              "TRANSISTOR"
             ]
           },
           "sourceFiles": [
@@ -3905,12 +3905,12 @@ window.dragonscaleData.pokemonIndex = {
             "Evolutions": "RAICHU,None",
             "CallRateSOS": "6",
             "Flags": "SOSForm_0,CannotDynamax,CannotTerastallize",
-            "Innates": "ELECTRICSURGE",
+            "Innates": "TRANSISTOR",
             "FormName": "Sinnoh Cap"
           },
           "innateSets": {
             "1": [
-              "ELECTRICSURGE"
+              "TRANSISTOR"
             ]
           },
           "sourceFiles": [
@@ -3952,12 +3952,12 @@ window.dragonscaleData.pokemonIndex = {
             "Evolutions": "RAICHU,None",
             "CallRateSOS": "6",
             "Flags": "SOSForm_0,CannotDynamax,CannotTerastallize",
-            "Innates": "ELECTRICSURGE",
+            "Innates": "TRANSISTOR",
             "FormName": "Unova Cap"
           },
           "innateSets": {
             "1": [
-              "ELECTRICSURGE"
+              "TRANSISTOR"
             ]
           },
           "sourceFiles": [
@@ -3999,12 +3999,12 @@ window.dragonscaleData.pokemonIndex = {
             "Evolutions": "RAICHU,None",
             "CallRateSOS": "6",
             "Flags": "SOSForm_0,CannotDynamax,CannotTerastallize",
-            "Innates": "ELECTRICSURGE",
+            "Innates": "TRANSISTOR",
             "FormName": "Kalos Cap"
           },
           "innateSets": {
             "1": [
-              "ELECTRICSURGE"
+              "TRANSISTOR"
             ]
           },
           "sourceFiles": [
@@ -4046,12 +4046,12 @@ window.dragonscaleData.pokemonIndex = {
             "Evolutions": "RAICHU,None",
             "CallRateSOS": "6",
             "Flags": "SOSForm_0,CannotDynamax,CannotTerastallize",
-            "Innates": "ELECTRICSURGE",
+            "Innates": "TRANSISTOR",
             "FormName": "Alola Cap"
           },
           "innateSets": {
             "1": [
-              "ELECTRICSURGE"
+              "TRANSISTOR"
             ]
           },
           "sourceFiles": [
@@ -4093,12 +4093,12 @@ window.dragonscaleData.pokemonIndex = {
             "Evolutions": "RAICHU,None",
             "CallRateSOS": "6",
             "Flags": "SOSForm_0,CannotDynamax,CannotTerastallize",
-            "Innates": "ELECTRICSURGE",
+            "Innates": "TRANSISTOR",
             "FormName": "Partner Cap"
           },
           "innateSets": {
             "1": [
-              "ELECTRICSURGE"
+              "TRANSISTOR"
             ]
           },
           "sourceFiles": [
@@ -4140,12 +4140,12 @@ window.dragonscaleData.pokemonIndex = {
             "Evolutions": "RAICHU,None",
             "CallRateSOS": "6",
             "Flags": "SOSForm_0,CannotDynamax,CannotTerastallize",
-            "Innates": "ELECTRICSURGE",
+            "Innates": "TRANSISTOR",
             "FormName": "World Cap"
           },
           "innateSets": {
             "1": [
-              "ELECTRICSURGE"
+              "TRANSISTOR"
             ]
           },
           "sourceFiles": [
@@ -4187,13 +4187,13 @@ window.dragonscaleData.pokemonIndex = {
             "Evolutions": "RAICHU,Item,THUNDERSTONE",
             "CallRateSOS": "6",
             "Flags": "Beautiful",
-            "Innates": "ELECTRICSURGE",
+            "Innates": "TRANSISTOR",
             "FormName": "Gigantamax",
             "GmaxMove": "GMAXVOLTCRASH"
           },
           "innateSets": {
             "1": [
-              "ELECTRICSURGE"
+              "TRANSISTOR"
             ]
           },
           "sourceFiles": [
@@ -4235,12 +4235,12 @@ window.dragonscaleData.pokemonIndex = {
             "Evolutions": "RAICHU,None,",
             "CallRateSOS": "6",
             "Flags": "Beautiful",
-            "Innates": "ELECTRICSURGE",
+            "Innates": "TRANSISTOR",
             "FormName": "Partner"
           },
           "innateSets": {
             "1": [
-              "ELECTRICSURGE"
+              "TRANSISTOR"
             ]
           },
           "sourceFiles": [
@@ -4286,7 +4286,7 @@ window.dragonscaleData.pokemonIndex = {
         "Category": "Mouse",
         "Pokedex": "If it stores too much electricity, its behavior turns aggressive. To avoid this, it occasionally discharges excess energy and calms itself down.",
         "Generation": "1",
-        "Innates": "ELECTRICSURGE"
+        "Innates": "OVERCHARGE"
       },
       "forms": [
         {
@@ -4317,11 +4317,11 @@ window.dragonscaleData.pokemonIndex = {
             "Category": "Mouse",
             "Pokedex": "If it stores too much electricity, its behavior turns aggressive. To avoid this, it occasionally discharges excess energy and calms itself down.",
             "Generation": "1",
-            "Innates": "ELECTRICSURGE"
+            "Innates": "OVERCHARGE"
           },
           "innateSets": {
             "1": [
-              "ELECTRICSURGE"
+              "OVERCHARGE"
             ]
           },
           "sourceFiles": [
@@ -4400,16 +4400,18 @@ window.dragonscaleData.pokemonIndex = {
             "Shape": "BipedalTail",
             "Habitat": "Forest",
             "Category": "Mouse",
-            "Pokedex": "Raichu becomes much more aggressive than usual due to Mega Evolution boosting it's electric power.",
+            "Pokedex": "It resembles an X as it flies through the air with 50 million volts of electricity sparking from its ears and forked tail.",
             "Generation": "9",
-            "Innates": "ELECTRICSURGE",
+            "Innates": "ELECTROMORPHOSIS,OVERCHARGE,SURGESURFER",
             "FormName": "Mega Raichu X",
             "MegaStone": "RAICHUNITEX",
             "UnmegaForm": "0"
           },
           "innateSets": {
             "1": [
-              "ELECTRICSURGE"
+              "ELECTROMORPHOSIS",
+              "OVERCHARGE",
+              "SURGESURFER"
             ]
           },
           "sourceFiles": [
@@ -4425,7 +4427,7 @@ window.dragonscaleData.pokemonIndex = {
           "formName": "Mega Raichu Y",
           "fields": {
             "Name": "Raichu",
-            "Types": "ELECTRIC,DARK",
+            "Types": "ELECTRIC",
             "BaseStats": "60,100,55,130,175,80",
             "GenderRatio": "Female50Percent",
             "GrowthRate": "Medium",
@@ -4445,16 +4447,18 @@ window.dragonscaleData.pokemonIndex = {
             "Shape": "BipedalTail",
             "Habitat": "Forest",
             "Category": "Mouse",
-            "Pokedex": "Raichu becomes much more aggressive than usual due to Mega Evolution boosting it's electric power.",
+            "Pokedex": "It fires bolts of electricity from the tip of its tail and from the spiky tufts of fur growing out of its temples. This electricity forms the letter Y.",
             "Generation": "9",
-            "Innates": "ELECTRICSURGE",
+            "Innates": "TRANSISTOR,GALVANIZE,TERAVOLT",
             "FormName": "Mega Raichu Y",
             "MegaStone": "RAICHUNITEY",
             "UnmegaForm": "0"
           },
           "innateSets": {
             "1": [
-              "ELECTRICSURGE"
+              "TRANSISTOR",
+              "GALVANIZE",
+              "TERAVOLT"
             ]
           },
           "sourceFiles": [
@@ -19980,7 +19984,7 @@ window.dragonscaleData.pokemonIndex = {
         "Flags": "SOSForm_0",
         "SpeciesSOS": "PICHU,PIKACHU,HAPPINY",
         "CallRateSOS": "15",
-        "Innates": "ELECTRICSURGE"
+        "Innates": "TRANSISTOR"
       },
       "forms": [
         {
@@ -20016,11 +20020,11 @@ window.dragonscaleData.pokemonIndex = {
             "Flags": "SOSForm_0",
             "SpeciesSOS": "PICHU,PIKACHU,HAPPINY",
             "CallRateSOS": "15",
-            "Innates": "ELECTRICSURGE"
+            "Innates": "TRANSISTOR"
           },
           "innateSets": {
             "1": [
-              "ELECTRICSURGE"
+              "TRANSISTOR"
             ]
           },
           "sourceFiles": [
@@ -20063,12 +20067,12 @@ window.dragonscaleData.pokemonIndex = {
             "Flags": "SOSForm_0",
             "SpeciesSOS": "PICHU,PIKACHU,HAPPINY",
             "CallRateSOS": "0",
-            "Innates": "ELECTRICSURGE",
+            "Innates": "TRANSISTOR",
             "FormName": "Spiky-Eared"
           },
           "innateSets": {
             "1": [
-              "ELECTRICSURGE"
+              "TRANSISTOR"
             ]
           },
           "sourceFiles": [
@@ -38062,7 +38066,7 @@ window.dragonscaleData.pokemonIndex = {
         "WildItemUncommon": "MYSTICWATER",
         "WildItemRare": "MYSTICWATER",
         "Flags": "Beautiful",
-        "Innates": "ADAPTABILITY,DROUGHT"
+        "Innates": "LEVITATE,ADAPTABILITY,DROUGHT"
       },
       "forms": [
         {
@@ -38098,24 +38102,53 @@ window.dragonscaleData.pokemonIndex = {
             "WildItemUncommon": "MYSTICWATER",
             "WildItemRare": "MYSTICWATER",
             "Flags": "Beautiful",
-            "Innates": "ADAPTABILITY,DROUGHT"
+            "Innates": "LEVITATE,ADAPTABILITY,DROUGHT"
           },
           "innateSets": {
             "1": [
+              "LEVITATE",
               "ADAPTABILITY",
               "DROUGHT"
             ],
             "2": [
+              "LEVITATE",
               "ADAPTABILITY",
               "DRIZZLE"
             ],
             "3": [
+              "LEVITATE",
               "ADAPTABILITY",
               "SNOWWARNING"
             ],
             "4": [
+              "LEVITATE",
               "ADAPTABILITY",
               "SANDSTREAM"
+            ],
+            "5": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "ASSISTEDWINDS"
+            ],
+            "6": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "ELECTRICSURGE"
+            ],
+            "7": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "PSYCHICSURGE"
+            ],
+            "8": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "GRASSYSURGE"
+            ],
+            "9": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "MISTYSURGE"
             ]
           },
           "sourceFiles": [
@@ -38158,24 +38191,53 @@ window.dragonscaleData.pokemonIndex = {
             "WildItemUncommon": "MYSTICWATER",
             "WildItemRare": "MYSTICWATER",
             "Flags": "Beautiful",
-            "Innates": "ADAPTABILITY,DROUGHT"
+            "Innates": "LEVITATE,ADAPTABILITY,DROUGHT"
           },
           "innateSets": {
             "1": [
+              "LEVITATE",
               "ADAPTABILITY",
               "DROUGHT"
             ],
             "2": [
+              "LEVITATE",
               "ADAPTABILITY",
               "DRIZZLE"
             ],
             "3": [
+              "LEVITATE",
               "ADAPTABILITY",
               "SNOWWARNING"
             ],
             "4": [
+              "LEVITATE",
               "ADAPTABILITY",
               "SANDSTREAM"
+            ],
+            "5": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "ASSISTEDWINDS"
+            ],
+            "6": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "ELECTRICSURGE"
+            ],
+            "7": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "PSYCHICSURGE"
+            ],
+            "8": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "GRASSYSURGE"
+            ],
+            "9": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "MISTYSURGE"
             ]
           },
           "sourceFiles": [
@@ -38218,24 +38280,53 @@ window.dragonscaleData.pokemonIndex = {
             "WildItemUncommon": "MYSTICWATER",
             "WildItemRare": "MYSTICWATER",
             "Flags": "Beautiful",
-            "Innates": "ADAPTABILITY,DROUGHT"
+            "Innates": "LEVITATE,ADAPTABILITY,DROUGHT"
           },
           "innateSets": {
             "1": [
+              "LEVITATE",
               "ADAPTABILITY",
               "DROUGHT"
             ],
             "2": [
+              "LEVITATE",
               "ADAPTABILITY",
               "DRIZZLE"
             ],
             "3": [
+              "LEVITATE",
               "ADAPTABILITY",
               "SNOWWARNING"
             ],
             "4": [
+              "LEVITATE",
               "ADAPTABILITY",
               "SANDSTREAM"
+            ],
+            "5": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "ASSISTEDWINDS"
+            ],
+            "6": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "ELECTRICSURGE"
+            ],
+            "7": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "PSYCHICSURGE"
+            ],
+            "8": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "GRASSYSURGE"
+            ],
+            "9": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "MISTYSURGE"
             ]
           },
           "sourceFiles": [
@@ -38278,24 +38369,53 @@ window.dragonscaleData.pokemonIndex = {
             "WildItemUncommon": "MYSTICWATER",
             "WildItemRare": "MYSTICWATER",
             "Flags": "Beautiful",
-            "Innates": "ADAPTABILITY,DROUGHT"
+            "Innates": "LEVITATE,ADAPTABILITY,DROUGHT"
           },
           "innateSets": {
             "1": [
+              "LEVITATE",
               "ADAPTABILITY",
               "DROUGHT"
             ],
             "2": [
+              "LEVITATE",
               "ADAPTABILITY",
               "DRIZZLE"
             ],
             "3": [
+              "LEVITATE",
               "ADAPTABILITY",
               "SNOWWARNING"
             ],
             "4": [
+              "LEVITATE",
               "ADAPTABILITY",
               "SANDSTREAM"
+            ],
+            "5": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "ASSISTEDWINDS"
+            ],
+            "6": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "ELECTRICSURGE"
+            ],
+            "7": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "PSYCHICSURGE"
+            ],
+            "8": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "GRASSYSURGE"
+            ],
+            "9": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "MISTYSURGE"
             ]
           },
           "sourceFiles": [
@@ -38338,24 +38458,53 @@ window.dragonscaleData.pokemonIndex = {
             "WildItemUncommon": "MYSTICWATER",
             "WildItemRare": "MYSTICWATER",
             "Flags": "Beautiful",
-            "Innates": "ADAPTABILITY,DROUGHT"
+            "Innates": "LEVITATE,ADAPTABILITY,DROUGHT"
           },
           "innateSets": {
             "1": [
+              "LEVITATE",
               "ADAPTABILITY",
               "DROUGHT"
             ],
             "2": [
+              "LEVITATE",
               "ADAPTABILITY",
               "DRIZZLE"
             ],
             "3": [
+              "LEVITATE",
               "ADAPTABILITY",
               "SNOWWARNING"
             ],
             "4": [
+              "LEVITATE",
               "ADAPTABILITY",
               "SANDSTREAM"
+            ],
+            "5": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "ASSISTEDWINDS"
+            ],
+            "6": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "ELECTRICSURGE"
+            ],
+            "7": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "PSYCHICSURGE"
+            ],
+            "8": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "GRASSYSURGE"
+            ],
+            "9": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "MISTYSURGE"
             ]
           },
           "sourceFiles": [
@@ -38398,24 +38547,53 @@ window.dragonscaleData.pokemonIndex = {
             "WildItemUncommon": "MYSTICWATER",
             "WildItemRare": "MYSTICWATER",
             "Flags": "Beautiful",
-            "Innates": "ADAPTABILITY,DROUGHT"
+            "Innates": "LEVITATE,ADAPTABILITY,DROUGHT"
           },
           "innateSets": {
             "1": [
+              "LEVITATE",
               "ADAPTABILITY",
               "DROUGHT"
             ],
             "2": [
+              "LEVITATE",
               "ADAPTABILITY",
               "DRIZZLE"
             ],
             "3": [
+              "LEVITATE",
               "ADAPTABILITY",
               "SNOWWARNING"
             ],
             "4": [
+              "LEVITATE",
               "ADAPTABILITY",
               "SANDSTREAM"
+            ],
+            "5": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "ASSISTEDWINDS"
+            ],
+            "6": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "ELECTRICSURGE"
+            ],
+            "7": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "PSYCHICSURGE"
+            ],
+            "8": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "GRASSYSURGE"
+            ],
+            "9": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "MISTYSURGE"
             ]
           },
           "sourceFiles": [
@@ -38458,24 +38636,53 @@ window.dragonscaleData.pokemonIndex = {
             "WildItemUncommon": "MYSTICWATER",
             "WildItemRare": "MYSTICWATER",
             "Flags": "Beautiful",
-            "Innates": "ADAPTABILITY,DROUGHT"
+            "Innates": "LEVITATE,ADAPTABILITY,DROUGHT"
           },
           "innateSets": {
             "1": [
+              "LEVITATE",
               "ADAPTABILITY",
               "DROUGHT"
             ],
             "2": [
+              "LEVITATE",
               "ADAPTABILITY",
               "DRIZZLE"
             ],
             "3": [
+              "LEVITATE",
               "ADAPTABILITY",
               "SNOWWARNING"
             ],
             "4": [
+              "LEVITATE",
               "ADAPTABILITY",
               "SANDSTREAM"
+            ],
+            "5": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "ASSISTEDWINDS"
+            ],
+            "6": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "ELECTRICSURGE"
+            ],
+            "7": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "PSYCHICSURGE"
+            ],
+            "8": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "GRASSYSURGE"
+            ],
+            "9": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "MISTYSURGE"
             ]
           },
           "sourceFiles": [
@@ -38518,24 +38725,53 @@ window.dragonscaleData.pokemonIndex = {
             "WildItemUncommon": "MYSTICWATER",
             "WildItemRare": "MYSTICWATER",
             "Flags": "Beautiful",
-            "Innates": "ADAPTABILITY,DROUGHT"
+            "Innates": "LEVITATE,ADAPTABILITY,DROUGHT"
           },
           "innateSets": {
             "1": [
+              "LEVITATE",
               "ADAPTABILITY",
               "DROUGHT"
             ],
             "2": [
+              "LEVITATE",
               "ADAPTABILITY",
               "DRIZZLE"
             ],
             "3": [
+              "LEVITATE",
               "ADAPTABILITY",
               "SNOWWARNING"
             ],
             "4": [
+              "LEVITATE",
               "ADAPTABILITY",
               "SANDSTREAM"
+            ],
+            "5": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "ASSISTEDWINDS"
+            ],
+            "6": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "ELECTRICSURGE"
+            ],
+            "7": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "PSYCHICSURGE"
+            ],
+            "8": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "GRASSYSURGE"
+            ],
+            "9": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "MISTYSURGE"
             ]
           },
           "sourceFiles": [
@@ -38578,24 +38814,53 @@ window.dragonscaleData.pokemonIndex = {
             "WildItemUncommon": "MYSTICWATER",
             "WildItemRare": "MYSTICWATER",
             "Flags": "Beautiful",
-            "Innates": "ADAPTABILITY,DROUGHT"
+            "Innates": "LEVITATE,ADAPTABILITY,DROUGHT"
           },
           "innateSets": {
             "1": [
+              "LEVITATE",
               "ADAPTABILITY",
               "DROUGHT"
             ],
             "2": [
+              "LEVITATE",
               "ADAPTABILITY",
               "DRIZZLE"
             ],
             "3": [
+              "LEVITATE",
               "ADAPTABILITY",
               "SNOWWARNING"
             ],
             "4": [
+              "LEVITATE",
               "ADAPTABILITY",
               "SANDSTREAM"
+            ],
+            "5": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "ASSISTEDWINDS"
+            ],
+            "6": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "ELECTRICSURGE"
+            ],
+            "7": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "PSYCHICSURGE"
+            ],
+            "8": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "GRASSYSURGE"
+            ],
+            "9": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "MISTYSURGE"
             ]
           },
           "sourceFiles": [
@@ -38638,24 +38903,53 @@ window.dragonscaleData.pokemonIndex = {
             "WildItemUncommon": "MYSTICWATER",
             "WildItemRare": "MYSTICWATER",
             "Flags": "Beautiful",
-            "Innates": "ADAPTABILITY,DROUGHT"
+            "Innates": "LEVITATE,ADAPTABILITY,DROUGHT"
           },
           "innateSets": {
             "1": [
+              "LEVITATE",
               "ADAPTABILITY",
               "DROUGHT"
             ],
             "2": [
+              "LEVITATE",
               "ADAPTABILITY",
               "DRIZZLE"
             ],
             "3": [
+              "LEVITATE",
               "ADAPTABILITY",
               "SNOWWARNING"
             ],
             "4": [
+              "LEVITATE",
               "ADAPTABILITY",
               "SANDSTREAM"
+            ],
+            "5": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "ASSISTEDWINDS"
+            ],
+            "6": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "ELECTRICSURGE"
+            ],
+            "7": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "PSYCHICSURGE"
+            ],
+            "8": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "GRASSYSURGE"
+            ],
+            "9": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "MISTYSURGE"
             ]
           },
           "sourceFiles": [
@@ -38698,24 +38992,53 @@ window.dragonscaleData.pokemonIndex = {
             "WildItemUncommon": "MYSTICWATER",
             "WildItemRare": "MYSTICWATER",
             "Flags": "Beautiful",
-            "Innates": "ADAPTABILITY,DROUGHT"
+            "Innates": "LEVITATE,ADAPTABILITY,DROUGHT"
           },
           "innateSets": {
             "1": [
+              "LEVITATE",
               "ADAPTABILITY",
               "DROUGHT"
             ],
             "2": [
+              "LEVITATE",
               "ADAPTABILITY",
               "DRIZZLE"
             ],
             "3": [
+              "LEVITATE",
               "ADAPTABILITY",
               "SNOWWARNING"
             ],
             "4": [
+              "LEVITATE",
               "ADAPTABILITY",
               "SANDSTREAM"
+            ],
+            "5": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "ASSISTEDWINDS"
+            ],
+            "6": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "ELECTRICSURGE"
+            ],
+            "7": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "PSYCHICSURGE"
+            ],
+            "8": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "GRASSYSURGE"
+            ],
+            "9": [
+              "LEVITATE",
+              "ADAPTABILITY",
+              "MISTYSURGE"
             ]
           },
           "sourceFiles": [
@@ -51876,7 +52199,7 @@ window.dragonscaleData.pokemonIndex = {
       "fields": {
         "Name": "Heatran",
         "Types": "FIRE,STEEL",
-        "BaseStats": "101,100,116,87,180,116",
+        "BaseStats": "101,100,116,107,160,116",
         "GenderRatio": "Female50Percent",
         "GrowthRate": "Slow",
         "BaseExp": "300",
@@ -51908,7 +52231,7 @@ window.dragonscaleData.pokemonIndex = {
           "fields": {
             "Name": "Heatran",
             "Types": "FIRE,STEEL",
-            "BaseStats": "101,100,116,87,180,116",
+            "BaseStats": "101,100,116,107,160,116",
             "GenderRatio": "Female50Percent",
             "GrowthRate": "Slow",
             "BaseExp": "300",
@@ -51954,7 +52277,7 @@ window.dragonscaleData.pokemonIndex = {
           "fields": {
             "Name": "Heatran",
             "Types": "FIRE,STEEL",
-            "BaseStats": "101,130,116,77,225,151",
+            "BaseStats": "101,130,116,137,225,91",
             "GenderRatio": "Female50Percent",
             "GrowthRate": "Slow",
             "BaseExp": "300",
